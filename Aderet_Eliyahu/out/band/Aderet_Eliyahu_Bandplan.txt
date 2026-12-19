@@ -1,0 +1,43 @@
+﻿ADERET ELIYAHU · BANDPLAN (REIHEN NACH BUECHERN, FORMAT UND BANDGROESSE BEN ISH CHAI HALAKHA)
+
+Quelle: Aderet Eliyahu (Rabbi Yosef Chaim) · Aderet Eliyahu, Livorno 1864 · sha256 21d400ae29c9b1586378d89765a77c5f69202e1ed932d44d5452fad33634ca3b
+        1282 Segmente · 95 Abschnitte · 3 Reihen
+Format: 148 × 210 mm · Keter YG 10/12 pt · Cambria 9/10,8 pt (Ben Ish Chai v1.0.17)
+Kalibrierung: HE 1050 Zeichen/Seite · EN 2000 Zeichen/Seite · erwartete EN-Laenge 1.95 × HE (wie Ben Ish Chai / Ben Yehoyada)
+Grenzen: Ziel 540 Seiten (davon 12 Reserve) · Textseiten hoechstens 528 · absolute Sperre 800
+HE-Zeichen: 1274701 ohne Nikud/Teamim (Planung) · 1274879 mit Vokalzeichen
+Teilung: jede Reihe beginnt einen Band; innerhalb der Reihe gleichmaessig zwischen Abschnitten
+
+Plan: 3 Baende · ca. 1281 Seiten gesamt
+Band 01 · Bereshit – Shemot: ca. 540 Seiten (davon 12 Reserve) · 571 Segmente · AEL-0000001 bis AEL-0000571
+    שער הספר  →  פרשת פקודי
+    Title Page  →  Parashat Pekudei
+    HE 540799 Zeichen = 515.0 Seiten · EN geschaetzt 1054559 Zeichen = 527.3 Seiten · Reserve bis Ziel 540: 0 · bis Sperre 800: 260
+Band 02 · Vayikra – Bamidbar: ca. 475 Seiten (davon 12 Reserve) · 444 Segmente · AEL-0000572 bis AEL-0001015
+    פרשת ויקרא  →  הפטרת מסעי
+    Parashat Vayikra  →  Haftarah of Parashat Masei
+    HE 474169 Zeichen = 451.6 Seiten · EN geschaetzt 924630 Zeichen = 462.3 Seiten · Reserve bis Ziel 540: 65 · bis Sperre 800: 325
+Band 03 · Devarim: ca. 266 Seiten (davon 12 Reserve) · 267 Segmente · AEL-0001016 bis AEL-0001282
+    פרשת דברים  →  הפטרת שבת ראש חודש
+    Parashat Devarim  →  Haftarah for Shabbat Rosh Chodesh
+    HE 259733 Zeichen = 247.4 Seiten · EN geschaetzt 506480 Zeichen = 253.2 Seiten · Reserve bis Ziel 540: 274 · bis Sperre 800: 534
+
+REIHEN
+  I   BER+SHM       1 Band/Baende ·    540799 HE-Zeichen · ca.   540 Seiten · Titelblatt und Hakdama, Bereshit und Shemot
+  II  VAY+BAM       1 Band/Baende ·    474169 HE-Zeichen · ca.   475 Seiten · Vayikra und Bamidbar
+  III DEV           1 Band/Baende ·    259733 HE-Zeichen · ca.   266 Seiten · Devarim und die Haftarot fuer Shabbat Erev Rosh Chodesh und Shabbat Rosh Chodesh
+
+EMPFINDLICHKEIT
+  EN-Laenge 2.375 × HE (Planwert Rav Pe’alim, Responsen), bis Sperre 800: 01 655 · 02 576 · 03 321
+  Ziel 600 statt 540 Seiten: 3 Baende
+  Gesamtumfang (1274701 HE-Zeichen × 1.95 / 2000 + Reserve): ca. 1281 Seiten.
+
+HINWEISE
+  Master: <en_title> = Titel der Ausgabe (Parascha / Haftara), <en> leer; die Uebersetzung steht in uebersetzung/ und wird mit ae_uebersetzung.py zu *_EN_FERTIG.txt bzw. *_EN_STAND.txt zusammengefuehrt.
+  Haftarot: die Ueberschrift "הפטרת …" am Anfang des ersten Haftara-Absatzes ist Abschnittstitel; Wortlaut des Drucks in out/struktur/Aderet_Eliyahu_Abschnittsliste.tsv.
+  InDesign: indesign/Aderet_Eliyahu_Bilingual_Book_Manager_v1_0_0.jsx (Reiter 2/3), indesign/Aderet_Eliyahu_Running_Header_Manager_v1_0_0.jsx (Kolumnentitel = Parascha/Haftara) und indesign/Aderet_Eliyahu_Inhaltsverzeichnis_v1_0_0.jsx.
+
+Dateien:
+  Aderet_Eliyahu_Band_01_BILINGUAL.txt
+  Aderet_Eliyahu_Band_02_BILINGUAL.txt
+  Aderet_Eliyahu_Band_03_BILINGUAL.txt

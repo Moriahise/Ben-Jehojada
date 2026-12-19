@@ -1,0 +1,181 @@
+{
+ "_meta": {
+  "werk": "Aderet Eliyahu",
+  "zweck": "Haeufige Kuerzel der Drascha-/Musarsprache des Ben Ish Chai, die BY-, Halacha-, Kabbala- und LC-Glossar nicht kennen (aus den 60 haeufigsten NEU·AE-Formen, an den Kontexten in Aderet_Eliyahu_Glossar_NEU.json geprueft). ae_glossar.py: nach BY und glossar_halacha.json, vor glossar_kabbala.json; Praefixe ו ה ב ל מ כ ש ד werden abgetrennt.",
+  "status": "GEKLAERT = eindeutig · KONTEXT = Varianten mit \"|\", je Stelle entscheiden · SHEM = Gottesname, nicht ausschreiben (Anweisung AE 1.0, Regel 34 und 36)",
+  "stand": "2026-12-19",
+  "en": "leer – die englische Wiedergabe wird erst bei der Uebersetzung festgelegt (uebersetzung/glossar_geklaert.json)"
+ },
+ "eintraege": {
+  "ג\"כ": {
+   "he": "גם כן",
+   "en": "",
+   "status": "GEKLAERT"
+  },
+  "עו\"הז": {
+   "he": "עולם הזה",
+   "en": "",
+   "status": "GEKLAERT"
+  },
+  "עו\"הב": {
+   "he": "עולם הבא",
+   "en": "",
+   "status": "GEKLAERT"
+  },
+  "ע\"הב": {
+   "he": "עולם הבא",
+   "en": "",
+   "status": "GEKLAERT"
+  },
+  "אע\"ה": {
+   "he": "אבינו עליו השלום",
+   "en": "",
+   "status": "GEKLAERT"
+  },
+  "אח\"ך": {
+   "he": "אחר כך",
+   "en": "",
+   "status": "GEKLAERT"
+  },
+  "היצ\"הר": {
+   "he": "היצר הרע",
+   "en": "",
+   "status": "GEKLAERT"
+  },
+  "היצ\"הט": {
+   "he": "היצר הטוב",
+   "en": "",
+   "status": "GEKLAERT"
+  },
+  "אד\"הר": {
+   "he": "אדם הראשון",
+   "en": "",
+   "status": "GEKLAERT"
+  },
+  "כנז\"ל": {
+   "he": "כנזכר לעיל",
+   "en": "",
+   "status": "GEKLAERT"
+  },
+  "או\"הע": {
+   "he": "אומות העולם",
+   "en": "",
+   "status": "GEKLAERT"
+  },
+  "אכ\"יר": {
+   "he": "אמן כן יהי רצון",
+   "en": "",
+   "status": "GEKLAERT"
+  },
+  "הק\"בה": {
+   "he": "הקדוש ברוך הוא",
+   "en": "",
+   "status": "GEKLAERT"
+  },
+  "מע\"ט": {
+   "he": "מעשים טובים",
+   "en": "",
+   "status": "GEKLAERT"
+  },
+  "ב\"המק": {
+   "he": "בית המקדש",
+   "en": "",
+   "status": "GEKLAERT"
+  },
+  "הק\"ו": {
+   "he": "הקל וחומר",
+   "en": "",
+   "status": "GEKLAERT"
+  },
+  "לש\"ש": {
+   "he": "לשם שמים",
+   "en": "",
+   "status": "GEKLAERT"
+  },
+  "יה\"ר": {
+   "he": "יהי רצון",
+   "en": "",
+   "status": "GEKLAERT"
+  },
+  "עי\"ז": {
+   "he": "על ידי זה",
+   "en": "",
+   "status": "GEKLAERT"
+  },
+  "זו\"הק": {
+   "he": "זוהר הקדוש",
+   "en": "",
+   "status": "GEKLAERT"
+  },
+  "ח\"ל": {
+   "he": "חוץ לארץ",
+   "en": "",
+   "status": "GEKLAERT"
+  },
+  "לש\"הר": {
+   "he": "לשון הרע",
+   "en": "",
+   "status": "GEKLAERT"
+  },
+  "וז\"ס": {
+   "he": "וזהו סוד",
+   "en": "",
+   "status": "GEKLAERT"
+  },
+  "אע\"פי": {
+   "he": "אף על פי",
+   "en": "",
+   "status": "GEKLAERT"
+  },
+  "ב\"פ": {
+   "he": "ב׳ פעמים",
+   "en": "",
+   "status": "GEKLAERT"
+  },
+  "ג\"פ": {
+   "he": "ג׳ פעמים",
+   "en": "",
+   "status": "GEKLAERT"
+  },
+  "מנצ\"פך": {
+   "he": "מנצפ\"ך – חמש האותיות הכפולות",
+   "en": "",
+   "status": "GEKLAERT"
+  },
+  "יוד\"ין": {
+   "he": "יודי\"ן",
+   "en": "",
+   "status": "GEKLAERT"
+  },
+  "ו\"או": {
+   "he": "וא\"ו – האות ו",
+   "en": "",
+   "status": "GEKLAERT"
+  },
+  "הו\"יה": {
+   "he": "שם הוי\"ה",
+   "en": "",
+   "status": "SHEM"
+  },
+  "הוו\"יות": {
+   "he": "שמות הוי\"ה",
+   "en": "",
+   "status": "SHEM"
+  },
+  "אד\"ני": {
+   "he": "שם אדנ\"י",
+   "en": "",
+   "status": "SHEM"
+  },
+  "אה\"יה": {
+   "he": "שם אהי\"ה",
+   "en": "",
+   "status": "SHEM"
+  },
+  "כ\"א": {
+   "he": "כי אם | כ״א (21)",
+   "en": "",
+   "status": "KONTEXT"
+  }
+ }
+}

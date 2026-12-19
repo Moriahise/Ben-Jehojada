@@ -1,0 +1,116 @@
+ADERET ELIYAHU · GLOSSAR (BASIS: BEN JEHOJADA + DRASCHA + RP-HALACHA + KABBALA + LESHON CHAKHAMIM)
+
+Glossar: glossary_he.json · 315 Eintraege · sha256 1b6a2a15cf9e18b0cd903e194659132eb7512d327eae94dea91a177039b643ed
+Pipeline: ben-yehoyada-pipeline v3.2.1 (by_parse.find_abbrs, by_glossary.Glossary)
+Ergaenzungen: glossar_halacha.json (79 Kuerzel) · glossar_kabbala.json (17 Kuerzel, 62 Begriffe) · LC: 36 SHEM-Formen, 59 geklaerte Kuerzel
+
+Kuerzel (Gershajim) gesamt: 20862 Treffer · 1958 verschiedene
+aufgeloest (BY, RP, Drascha, Kabbala, LC, Kontext): 17750 Treffer = 85.1 %
+eingeordnet (zusaetzlich Stellenzahl, SHEM, REMEZ): 18880 Treffer = 90.5 %
+nach Mechanismus: UEBERNOMMEN 9851, ABGELEITET 3574, DRASCHA 2433, NEU·AE 1982, REMEZ 674, RP 639, ZAHLWERT 573, KONTEXT 483, SHEM 390, GEKLAERT·LC 191, STELLENZAHL 66, KABBALA 6
+Werk gesamt: 20862 Treffer, davon offen (NEU·AE) 1982
+
+NEUE KUERZEL (NEU·AE), haeufigste 60 (Treffer offen · Reihen · erste Stelle):
+     28  בש"ה         II 20 III 8                      Kedoshim 1
+     20  ח"י          I 3 II 9 III 8                   Vayeshev 7
+     19  מ"ר          I 3 II 16                        Vayechi 19
+     15  ט"ל          I 5 II 10                        Lech Lecha 35
+     14  נ"ר          I 5 II 7 III 2                   Miketz 21
+     13  אח"ד         I 2 II 9 III 2                   Lech Lecha 2
+     13  הרפ"ח        I 8 II 3 III 2                   Vayeshev 18
+     13  ח"ן          I 6 II 6 III 1                   Noach 1
+     13  יצ"הר        I 4 II 5 III 4                   Bereshit 5
+     13  ע"פי         I 5 II 6 III 2                   Yitro 17
+     12  אל"י         I 11 II 1                        Vayishlach 28
+     12  הבע"ח        II 12                            Balak 5
+     12  עי"הר        I 2 II 4 III 6                   Lech Lecha 1
+     11  בכ"ה         I 8 II 1 III 2                   Miketz 23
+     11  בע"הז        I 3 II 6 III 2                   Lech Lecha 29
+     11  י"ם          I 11                             Vayechi 10
+     11  שארז"ל       I 3 II 2 III 6                   Yitro 4
+     10  ארז"ל        I 1 II 7 III 2                   Miketz 31
+     10  ד"ו          I 2 III 8                        Bereshit 5
+     10  דהע"ה        I 1 II 9                         Ki Tisa 4
+     10  והול"ל       I 5 II 3 III 2                   Lech Lecha 7
+     10  נפ"ש         I 2 II 8                         Chayei Sara 8
+      9  אל"ה         I 7 III 2                        Vayishlach 13
+      9  י"ס          I 7 III 2                        Vayetzei 16
+      9  יה"י         II 5 III 4                       Korach 9
+      9  מא"ד         I 9                              Toldot 9
+      9  פיפי"ן       II 9                             Bechukotai 19
+      9  ש"ש          I 6 II 2 III 1                   Vayishlach 10
+      8  בב"המד       II 7 III 1                       Vayikra 6
+      8  הא"לף        I 5 III 3                        Vaera 14
+      8  ועד"ז        II 5 III 3                       Korach 23
+      8  יצ"הט        I 6 II 2                         Bereshit 5
+      8  ל"הר         I 8                              Tetzaveh 3
+      8  מר"עה        I 8                              Vayetzei 2
+      8  רד"ו         I 2 II 4 III 2                   Vayigash 14
+      7  אד"ם         I 5 III 2                        Chayei Sara 6
+      7  אמכ"ם        I 7                              Tetzaveh 2
+      7  אנ"י         I 7                              Miketz 16
+      7  ב"ו          I 3 II 3 III 1                   Lech Lecha 42
+      7  בעו"הר       I 6 II 1                         Chayei Sara 10
+      7  ג"ד          I 3 II 4                         Vayechi 13
+      7  הצ"די        II 2 III 5                       Korach 34
+      7  לרפ"ח        I 4 II 2 III 1                   Chayei Sara 6
+      7  מוהר"ם       I 6 II 1                         Vayera 1
+      7  מעי"הר       II 6 III 1                       Bamidbar 2
+      7  עזר"ת        III 7                            Nitzavim 11
+      6  את"ם         II 3 III 3                       Bechukotai 2
+      6  ב"המד        II 5 III 1                       Vayikra 6
+      6  ב"ר          II 6                             Balak 59
+      6  במ"ק         I 3 II 3                         Vayishlach 16
+      6  ג"ח          II 4 III 2                       Metzora 13
+      6  ג"ר          I 1 II 5                         Lech Lecha 36
+      6  ד"ן          I 1 II 2 III 3                   Lech Lecha 33
+      6  ד"ר          I 3 III 3                        Shemot 26
+      6  הי"ג         II 4 III 2                       Kedoshim 3
+      6  המ"ח         I 6                              Shemot 1
+      6  הס"טא        I 5 III 1                        Vayetzei 14
+      6  הר"ב         I 3 II 3                         Vayigash 14
+      6  זק"ן         II 6                             Kedoshim 8
+      6  חנ"ו         I 6                              Miketz 36
+  … insgesamt 933 neue Formen; vollstaendig in Aderet_Eliyahu_Glossar_NEU.json
+
+KABBALISTISCHE BEGRIFFE IM WERK (glossar_kabbala.json, Umschrift nach Regel 30; * = auch Allgemeinsprache):
+    374 * kavvanah / kavvanot                          כונה / כונות / כוונה / כוונות / הכונות
+    374 * nefesh                                       נפש
+    343 * neshamah                                     נשמה / נשמות
+    304   Zeir Anpin                                   זעיר אנפין / ז"א
+    274 * tikkun / tikkunim                            תיקון / תיקונים / תקון
+    251   gilgul (reincarnation)                       גלגול / גלגולים / בגלגול
+    231 * ruach                                        רוח
+    192   Shekhinah                                    שכינה / השכינה / שכינתיה
+    179   nitzotzot (sparks)                           ניצוצות / נצוצות / ניצוץ / נצוץ
+    155 * Malkhut                                      מלכות
+    153 * Chesed                                       חסד
+    151 * ibbur (impregnation of a soul)               עיבור / עבור
+    123 * Chokhmah                                     חכמה / חו"ב
+    117   the four-letter Name (Havayah) – Hebrew form הוי"ה / הויה / הויות
+    108   milui (spelling-out of a Name)               מילוי / מלוי / המילוי
+     80 * shefa (bounty)                               שפע / השפע
+     79   Sefirah / Sefirot                            ספירה / ספירות / הספירות / ספירת
+     79 * Da'at                                        דעת
+     79 * birur / birurim (sifting)                    בירור / בירורים / הבירורים / ברור
+     74   yichud / yichudim                            יחוד / יחודים / היחודים / ייחוד
+     74   the Name MaH (45)                            מ"ה
+     66   kelipah / kelipot                            קליפה / קליפות / הקליפות
+     56   the Name AB (72)                             ע"ב
+     54 * Binah                                        בינה
+     49 * Yesod                                        יסוד
+     45 * Tiferet                                      תפארת
+     42   the Name BaN (52)                            ב"ן
+     41 * Asiyah                                       עשיה / עשייה / דעשיה
+     37 * Gevurah                                      גבורה
+     36   partzuf / partzufim                          פרצוף / פרצופים / פרצופי
+     34   Atzilut                                      אצילות / האצילות / דאצילות
+     34 * chayah                                       חיה
+     33 * kelim (vessels)                              כלים / הכלים
+     31   he'arah (illumination)                       הארה / הארת / הארות
+     29   the Name SaG (63)                            ס"ג
+     27 * Beriah                                       בריאה / דבריאה
+     27   zivvug (union)                               זווג / זיווג / הזווג / זווגים
+     25   Arikh Anpin                                  אריך אנפין / אריך
+     25   or makif (surrounding light)                 אור מקיף / אורות מקיפים / מקיף
+     23 * Abba                                         אבא

@@ -1,0 +1,208 @@
+{
+ "repository": "Moriahise/Ben-Jehojada",
+ "basis_commit": "c122c4cddc305f71a6d2a00afd09e82322a53193",
+ "erzeugt": "2026-12-19",
+ "werk": "Aderet Eliyahu",
+ "werk_he": "אדרת אליהו (ר׳ יוסף חיים)",
+ "sefaria_url": "https://www.sefaria.org/Aderet_Eliyahu_(Rabbi_Yosef_Chaim)?tab=contents",
+ "export_url": "https://storage.googleapis.com/sefaria-export/json/Tanakh/Acharonim%20on%20Tanakh/Aderet%20Eliyahu%20(Rabbi%20Yosef%20Chaim)/Hebrew/Aderet%20Eliyahu%2C%20Livorno%201864.json",
+ "lizenz": "Public Domain",
+ "pipeline": "ben-yehoyada-pipeline v3.2.1 (nur by_parse/by_glossary)",
+ "buchmanager": "Ben_Ish_Chai_Bilingual_Book_Manager_v1_0_17 (Format, Dateiform); Ziel 540 / Sperre 800 Seiten, EN-Erweiterung 1.95",
+ "eingaben": [
+  {
+   "datei": "Aderet_Eliyahu/Aderet Eliyahu (Rabbi Yosef Chaim) - he - Aderet Eliyahu, Livorno 1864.json",
+   "git_blob_sha": "be6660076a8a9129596c0e371cc5960fa6ae2cd0",
+   "sha256": "21d400ae29c9b1586378d89765a77c5f69202e1ed932d44d5452fad33634ca3b"
+  },
+  {
+   "datei": "ben-yehoyada-pipeline-v3_2_1_2026-10-05.zip",
+   "git_blob_sha": "2eab4448a8e1e0beec0c9cc2304e6154f06d95f5",
+   "sha256": "47a42c16dc672cb967c1cbf3230b86b239973082e8871e3e54bdb4a1194ba357"
+  },
+  {
+   "datei": "glossary_he.json",
+   "git_blob_sha": "94ea03c0de16e3a4f96c7587b019b2cd1708ae0f",
+   "sha256": "1b6a2a15cf9e18b0cd903e194659132eb7512d327eae94dea91a177039b643ed"
+  },
+  {
+   "datei": "Ben_Ish_Chai_Bilingual_Book_Manager_v1_0_17-Milestone.jsx",
+   "git_blob_sha": "d13275d219777593dbba638cfc9e189af7d55321",
+   "sha256": "a43579952a04d79ae0a40bc1134f0e409fd93fa56433a11dd1abe544f054a869"
+  },
+  {
+   "datei": "Ben_Ish_Chai_Running_Header_Manager_v1_0_3.jsx",
+   "git_blob_sha": "ad3f733fb53b9270d9344a07ce89c6724e011aa8",
+   "sha256": "efd9fb6548406d9d60fcd896bd9a82c375abbc3972f322134e1aa60ac7462651"
+  },
+  {
+   "datei": "Aderet_Eliyahu/gliederung.json",
+   "git_blob_sha": "bab8f929eec0c7e0e3a82150d6fa2ff7b92717b8",
+   "sha256": "51a5328328ac25cce94e03da5a0b08f98b20a0eaec5d95284fdc65feaaabbcab"
+  },
+  {
+   "datei": "Aderet_Eliyahu/glossar_halacha.json",
+   "git_blob_sha": "de7df5941cb2709ce505de354b9523e37d45ba95",
+   "sha256": "a3d4e2ed16e666fed61f3f3c700392389e008307b82a0776073f2dfa6eaf0339"
+  },
+  {
+   "datei": "Aderet_Eliyahu/glossar_kabbala.json",
+   "git_blob_sha": "30da849ccece35a467dee4b6753d0e3b85d2b7a5",
+   "sha256": "a5289d9a981b1856c46d0d4b5788b8d3a33d4628b53b3218f4722518f921dd3d"
+  },
+  {
+   "datei": "Aderet_Eliyahu/glossar_drascha.json",
+   "git_blob_sha": "f534253dcb2b8bb25aa79da7c1df2f040090de01",
+   "sha256": "1386a704ca6e7ba91365e80a654c6127e1265c4b1d81ef4da6fe8b5ad316d245"
+  },
+  {
+   "datei": "Aderet_Eliyahu/werke_zitiert.json",
+   "git_blob_sha": "78e5c0f5685292d183d702e6ae597a57ca135848",
+   "sha256": "3e9386bed180cb6ed35204b37fed4c618c56ee7496332387d224d3f99a743e63"
+  },
+  {
+   "datei": "Aderet_Eliyahu/glossar_regeln.json",
+   "git_blob_sha": "1d155bf86586276065da926ada98ad43a4661585",
+   "sha256": "3abfcd42586c0ef0c42557d26fd648c658915c9a5fcfa17add8aca9c10e247d1"
+  },
+  {
+   "datei": "Aderet_Eliyahu/glossar_geklaert.json",
+   "git_blob_sha": "3e68ba5ab5d83f8c56d64743c60c51d55a65e031",
+   "sha256": "bf2c70ef47a7374622b835d0f18b868956fdc20219179e487c6e759d29091966"
+  },
+  {
+   "datei": "Aderet_Eliyahu/indesign/rh_abschnitte_bausteine.js",
+   "git_blob_sha": "a7ff4d0a2632e1c3b81de1701dbea1646b045106",
+   "sha256": "545d96e42c77ffb572bed1ab357674bd0769e7bc42edf55f3fed007120af0214"
+  },
+  {
+   "datei": "Aderet_Eliyahu/indesign/vorlage_Inhaltsverzeichnis.jsx",
+   "git_blob_sha": "37c6e793f167427f5a5d448d0d659fbf965fb932",
+   "sha256": "1b3ffe86e80203b81f362b39281c93bf45537430f5a3a53759135951bdb9673c"
+  },
+  {
+   "datei": "Ben_Yehoyada_Arbeitsanleitung_AKTUELL_Fassung1.5_20261005.txt",
+   "git_blob_sha": "e9f9b020e15c4b9d065bec795a58a686bb17ed08",
+   "sha256": "b1e4fdea8ad4b49c922dd53b5e96d20f118cb6133aa96d80cd3d4305aee7ff5b"
+  },
+  {
+   "datei": "Ben_Yehoyada_VERBINDLICHE_Uebersetzungsanweisung_EN_Fassung1.3_20260924.txt",
+   "git_blob_sha": "dee7ed31b94042495080ced1500673b7881d06eb",
+   "sha256": "f09b6474c6d93d034e39e42bcb309c0dee5599a613f2c0d9bf1173f354b01289"
+  },
+  {
+   "datei": "Aderet_Eliyahu/Aderet_Eliyahu_VERBINDLICHE_Uebersetzungsanweisung_EN_Fassung1.0_20261219.txt",
+   "git_blob_sha": "e64228ffd8c9bb2398e84c4072da8f5427865b77",
+   "sha256": "4dfe30d12b3ec3d1a1a4c21d20c9dfb2312fd62b8052b38b0fb94d583ee7c0fe"
+  },
+  {
+   "datei": "Aderet_Eliyahu/PROMPT_Uebersetzung_Aderet_Eliyahu.txt",
+   "git_blob_sha": "955e996c1b0cebf4174dfc1bbe3d57b0b792ece1",
+   "sha256": "48593e882c46c06acede58fd959928b959237e69f321d5b8f7870fbc5540c499"
+  }
+ ],
+ "struktur": {
+  "abschnitte": 95,
+  "segmente": 1282,
+  "parashot": 54,
+  "haftarot": 37,
+  "ohne_lemma": 6,
+  "fehler": 0
+ },
+ "band": {
+  "baende": 3,
+  "seiten": [
+   540,
+   475,
+   266
+  ],
+  "seiten_gesamt": 1281,
+  "seiten_bei_2_375": [
+   655,
+   576,
+   321
+  ],
+  "segmente": 1282,
+  "he_zeichen": 1274701,
+  "master": [
+   {
+    "datei": "Aderet_Eliyahu_Band_01_BILINGUAL.txt",
+    "sha256": "64fd48bd27eedd5b173b4573bac9a56481ba3437391be0110530809f377e6096"
+   },
+   {
+    "datei": "Aderet_Eliyahu_Band_02_BILINGUAL.txt",
+    "sha256": "9f9702fc1b7e95044c5b46ccb4d0f3d5895699e02e26a111d1dd50e727ad6967"
+   },
+   {
+    "datei": "Aderet_Eliyahu_Band_03_BILINGUAL.txt",
+    "sha256": "d0d921f1215f4deda40bb44c376c5663a507738d009f9898fc7361d7757d2001"
+   }
+  ]
+ },
+ "konkordanz": {
+  "zeilen": 95,
+  "stichworte": 1276
+ },
+ "glossar": {
+  "treffer": 20862,
+  "aufgeloest": 17750,
+  "eingeordnet": 18880,
+  "verschieden": 1958,
+  "neu": 933,
+  "glossar_eintraege": 315,
+  "glossar_sha256": "1b6a2a15cf9e18b0cd903e194659132eb7512d327eae94dea91a177039b643ed",
+  "kabbala_begriffe": 62,
+  "kabbala_treffer_sy": 4638
+ },
+ "werke": {
+  "werke": 71,
+  "zitiert": 37,
+  "treffer": 545,
+  "zitatketten": {
+   "I": 0,
+   "II": 4,
+   "III": 0
+  }
+ },
+ "abnahme": [
+  {
+   "datei": "Aderet_Eliyahu_Band_01_BILINGUAL.txt",
+   "fehler": 0,
+   "pruefen": 0
+  },
+  {
+   "datei": "Aderet_Eliyahu_Band_02_BILINGUAL.txt",
+   "fehler": 0,
+   "pruefen": 0
+  },
+  {
+   "datei": "Aderet_Eliyahu_Band_03_BILINGUAL.txt",
+   "fehler": 0,
+   "pruefen": 0
+  }
+ ],
+ "uebersetzung": [],
+ "indesign": [
+  {
+   "datei": "indesign/Aderet_Eliyahu_Bilingual_Book_Manager_v1_0_0.jsx",
+   "sha256": "ae5298eaad210666be0e26fc989b92ebfd79f139eb7c27b0c30715b66dbe76c9",
+   "reproduzierbar": true,
+   "quelle": "Ben_Ish_Chai_Bilingual_Book_Manager_v1_0_17-Milestone.jsx",
+   "quelle_sha256": "a43579952a04d79ae0a40bc1134f0e409fd93fa56433a11dd1abe544f054a869"
+  },
+  {
+   "datei": "indesign/Aderet_Eliyahu_Running_Header_Manager_v1_0_0.jsx",
+   "sha256": "dafcbbdd923641a33ba3149c95a726258f596c60270ed26784eee09b2281cfee",
+   "reproduzierbar": true,
+   "quelle": "Ben_Ish_Chai_Running_Header_Manager_v1_0_3.jsx",
+   "quelle_sha256": "efd9fb6548406d9d60fcd896bd9a82c375abbc3972f322134e1aa60ac7462651"
+  },
+  {
+   "datei": "indesign/Aderet_Eliyahu_Inhaltsverzeichnis_v1_0_0.jsx",
+   "sha256": "304beace3dc1c3fb813a399605b1c8be9916bbd8fd96e74738e2768d3191564a",
+   "reproduzierbar": true,
+   "quelle": "vorlage_Inhaltsverzeichnis.jsx",
+   "quelle_sha256": "1b3ffe86e80203b81f362b39281c93bf45537430f5a3a53759135951bdb9673c"
+  }
+ ]
+}

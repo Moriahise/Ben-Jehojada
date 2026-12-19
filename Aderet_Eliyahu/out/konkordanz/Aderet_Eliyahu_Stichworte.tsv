@@ -1,0 +1,1283 @@
+segment_id	band	n	ref	abschnitt_he	abschnitt_en	stichwort
+AEL-0000001	01	1	Title Page 1	שער הספר	Title Page	אנכי
+AEL-0000002	01	1	Introduction 1	הקדמה	Introduction	
+AEL-0000003	01	2	Introduction 2	הקדמה	Introduction	
+AEL-0000004	01	3	Introduction 3	הקדמה	Introduction	
+AEL-0000005	01	4	Introduction 4	הקדמה	Introduction	
+AEL-0000006	01	5	Introduction 5	הקדמה	Introduction	במה
+AEL-0000007	01	6	Introduction 6	הקדמה	Introduction	והנה
+AEL-0000008	01	7	Introduction 7	הקדמה	Introduction	ואנכי
+AEL-0000009	01	8	Introduction 8	הקדמה	Introduction	והנה
+AEL-0000010	01	9	Introduction 9	הקדמה	Introduction	ומעתה
+AEL-0000011	01	10	Introduction 10	הקדמה	Introduction	ואחרי
+AEL-0000012	01	11	Introduction 11	הקדמה	Introduction	כ"ד
+AEL-0000013	01	12	Introduction 12	הקדמה	Introduction	יוסף
+AEL-0000014	01	1	Bereshit 1	פרשת בראשית	Parashat Bereshit	בראשית ברא וכו'.
+AEL-0000015	01	2	Bereshit 2	פרשת בראשית	Parashat Bereshit	ויבדל אלהים בין האור ובין החשך.
+AEL-0000016	01	3	Bereshit 3	פרשת בראשית	Parashat Bereshit	והנה
+AEL-0000017	01	4	Bereshit 4	פרשת בראשית	Parashat Bereshit	ויהי ערב ויהי בקר יום אחד.
+AEL-0000018	01	5	Bereshit 5	פרשת בראשית	Parashat Bereshit	לא טוב היות האדם לבדו אעשה לו עזר כנגדו.
+AEL-0000019	01	6	Bereshit 6	פרשת בראשית	Parashat Bereshit	ואיתא
+AEL-0000020	01	7	Bereshit 7	פרשת בראשית	Parashat Bereshit	ויובן
+AEL-0000021	01	8	Bereshit 8	פרשת בראשית	Parashat Bereshit	האשה אשר נתת עמדי היא נתנה לי מן העץ ואוכל.
+AEL-0000022	01	9	Bereshit 9	פרשת בראשית	Parashat Bereshit	היא נתנה לי מן העץ.
+AEL-0000023	01	10	Bereshit 10	פרשת בראשית	Parashat Bereshit	ועתה פן ישלח ידו ולקח גם מעץ החיים ואכל וחי לעולם.
+AEL-0000024	01	11	Bereshit 11	פרשת בראשית	Parashat Bereshit	ובזה
+AEL-0000025	01	12	Bereshit 12	פרשת בראשית	Parashat Bereshit	ובזה
+AEL-0000026	01	13	Bereshit 13	פרשת בראשית	Parashat Bereshit	א"י הבל אחיך ויאמר לא ידעתי השומר וגו'.
+AEL-0000027	01	14	Bereshit 14	פרשת בראשית	Parashat Bereshit	ואד יעלה מן הארץ והשקה את כל פני האדמה
+AEL-0000028	01	1	Bereshit 15	הפטרת בראשית	Haftarah of Parashat Bereshit	ה' חפץ למען צדקו יגדיל תורה ויאדיר
+AEL-0000029	01	1	Noach 1	פרשת נח	Parashat Noach	אלה תולדות נח נח.
+AEL-0000030	01	2	Noach 2	פרשת נח	Parashat Noach	קץ כל בשר בא לפני כי מלאה הארץ חמס מפניהם.
+AEL-0000031	01	3	Noach 3	פרשת נח	Parashat Noach	או
+AEL-0000032	01	4	Noach 4	פרשת נח	Parashat Noach	או
+AEL-0000033	01	5	Noach 5	פרשת נח	Parashat Noach	או
+AEL-0000034	01	6	Noach 6	פרשת נח	Parashat Noach	או
+AEL-0000035	01	7	Noach 7	פרשת נח	Parashat Noach	או
+AEL-0000036	01	8	Noach 8	פרשת נח	Parashat Noach	ויסגור ה' בעדו.
+AEL-0000037	01	9	Noach 9	פרשת נח	Parashat Noach	ובזה
+AEL-0000038	01	10	Noach 10	פרשת נח	Parashat Noach	או
+AEL-0000039	01	11	Noach 11	פרשת נח	Parashat Noach	וישלח את העורב ויצא יצוא ושוב עד יבושת המים.
+AEL-0000040	01	12	Noach 12	פרשת נח	Parashat Noach	יפת אלהים ליפת וישכן באהלי שם ויהי כנען עבד למו.
+AEL-0000041	01	1	Lech Lecha 1	פרשת לך לך	Parashat Lech Lecha	ואברכך ואגדלה שמך והיה ברכה.
+AEL-0000042	01	2	Lech Lecha 2	פרשת לך לך	Parashat Lech Lecha	או
+AEL-0000043	01	3	Lech Lecha 3	פרשת לך לך	Parashat Lech Lecha	או
+AEL-0000044	01	4	Lech Lecha 4	פרשת לך לך	Parashat Lech Lecha	אי
+AEL-0000045	01	5	Lech Lecha 5	פרשת לך לך	Parashat Lech Lecha	ויאמר לזרעך אתן את הארץ הזאת ויבן שם מזבח לה' הנראה אליו.
+AEL-0000046	01	6	Lech Lecha 6	פרשת לך לך	Parashat Lech Lecha	ויסע אברהם הלוך ונסוע הנגבה.
+AEL-0000047	01	7	Lech Lecha 7	פרשת לך לך	Parashat Lech Lecha	ויהי כאשר הקריב לבא מצרימה ויאמר וגו' הנה נא ידעתי כי אשה יפת מראה את.
+AEL-0000048	01	8	Lech Lecha 8	פרשת לך לך	Parashat Lech Lecha	ויהי כבא אברם מצרימה ויראו המצרים את האשה כי יפה היא מאד ויראו אותה שרי פרעה וכו'.
+AEL-0000049	01	9	Lech Lecha 9	פרשת לך לך	Parashat Lech Lecha	ולאברם היטיב בעבורה ויהי לו צאן ובקר וכו'.
+AEL-0000050	01	10	Lech Lecha 10	פרשת לך לך	Parashat Lech Lecha	ויהי לו צאן ובקר וכו' ועבדים ושפחות וכו'.
+AEL-0000051	01	11	Lech Lecha 11	פרשת לך לך	Parashat Lech Lecha	ואברם כבד מאד במקנה בכסף ובזהב.
+AEL-0000052	01	12	Lech Lecha 12	פרשת לך לך	Parashat Lech Lecha	או
+AEL-0000053	01	13	Lech Lecha 13	פרשת לך לך	Parashat Lech Lecha	ולא נשא אותם הארץ לשבת יחדיו וכו'. ויהי ריב בין רועי מקנה אברם וכו'.
+AEL-0000054	01	14	Lech Lecha 14	פרשת לך לך	Parashat Lech Lecha	ויאמר אברם אל לוט אל נא תהי מריבה ביני וביניך וכו' כי אנשים אחים אנחנו.
+AEL-0000055	01	15	Lech Lecha 15	פרשת לך לך	Parashat Lech Lecha	או
+AEL-0000056	01	16	Lech Lecha 16	פרשת לך לך	Parashat Lech Lecha	או
+AEL-0000057	01	17	Lech Lecha 17	פרשת לך לך	Parashat Lech Lecha	או
+AEL-0000058	01	18	Lech Lecha 18	פרשת לך לך	Parashat Lech Lecha	או
+AEL-0000059	01	19	Lech Lecha 19	פרשת לך לך	Parashat Lech Lecha	או
+AEL-0000060	01	20	Lech Lecha 20	פרשת לך לך	Parashat Lech Lecha	עשו מלחמה את ברע מלך סדום ואת ברשע מלך עמורה וגו'.
+AEL-0000061	01	21	Lech Lecha 21	פרשת לך לך	Parashat Lech Lecha	ויברכהו ויאמר ברוך אברם לאל עליון קונה שמים וארץ וברוך אל עליון וגו'.
+AEL-0000062	01	22	Lech Lecha 22	פרשת לך לך	Parashat Lech Lecha	ובזה
+AEL-0000063	01	23	Lech Lecha 23	פרשת לך לך	Parashat Lech Lecha	או
+AEL-0000064	01	24	Lech Lecha 24	פרשת לך לך	Parashat Lech Lecha	תן לי הנפש והרכוש קח לך.
+AEL-0000065	01	25	Lech Lecha 25	פרשת לך לך	Parashat Lech Lecha	אל תירא אברם אנכי מגן לך שכרך הרבה מאד.
+AEL-0000066	01	26	Lech Lecha 26	פרשת לך לך	Parashat Lech Lecha	או
+AEL-0000067	01	27	Lech Lecha 27	פרשת לך לך	Parashat Lech Lecha	ובזה
+AEL-0000068	01	28	Lech Lecha 28	פרשת לך לך	Parashat Lech Lecha	ובזה
+AEL-0000069	01	29	Lech Lecha 29	פרשת לך לך	Parashat Lech Lecha	ויאמר אדני ה' מה תתן לי ואנכי הולך ערירי וכו'
+AEL-0000070	01	30	Lech Lecha 30	פרשת לך לך	Parashat Lech Lecha	ויאמר אברם הן לי לא נתת זרע.
+AEL-0000071	01	31	Lech Lecha 31	פרשת לך לך	Parashat Lech Lecha	היוצא ממעיך הוא יירשך.
+AEL-0000072	01	32	Lech Lecha 32	פרשת לך לך	Parashat Lech Lecha	ויאמר לו כה יהיה זרעך.
+AEL-0000073	01	33	Lech Lecha 33	פרשת לך לך	Parashat Lech Lecha	ויאמר הגר שפחת שרי אי מזה באת ואנה תלכי ותאמר מפני שרי גברתי אנכי בורחת
+AEL-0000074	01	34	Lech Lecha 34	פרשת לך לך	Parashat Lech Lecha	או
+AEL-0000075	01	35	Lech Lecha 35	פרשת לך לך	Parashat Lech Lecha	אני הנה בריתי אתך והיית לאב המון גוים.
+AEL-0000076	01	36	Lech Lecha 36	פרשת לך לך	Parashat Lech Lecha	והיה שמך אברהם כי אב המון גוים נתתיך.
+AEL-0000077	01	37	Lech Lecha 37	פרשת לך לך	Parashat Lech Lecha	לא תקרא את שמה שרי כי שרה שמה.
+AEL-0000078	01	1	Lech Lecha 38	הפטרת לך לך	Haftarah of Parashat Lech Lecha	ואתה ישראל עבדי יעקב אשר בחרתיך זרע אברהם אוהבי.
+AEL-0000079	01	2	Lech Lecha 39	הפטרת לך לך	Haftarah of Parashat Lech Lecha	אשר החזקתיך מקצות הארץ וכו'.
+AEL-0000080	01	3	Lech Lecha 40	הפטרת לך לך	Haftarah of Parashat Lech Lecha	אל תירא כי עמך אני אל תשתע כי אני אלהיך.
+AEL-0000081	01	4	Lech Lecha 41	הפטרת לך לך	Haftarah of Parashat Lech Lecha	אל תיראי תולעת יעקב וגו' אני עזרתיך וגו'.
+AEL-0000082	01	5	Lech Lecha 42	הפטרת לך לך	Haftarah of Parashat Lech Lecha	האומר לך אל תירא אני עזרתיך.
+AEL-0000083	01	1	Vayera 1	פרשת וירא	Parashat Vayera	וירא וירץ לקראתם מפתח האוהל.
+AEL-0000084	01	2	Vayera 2	פרשת וירא	Parashat Vayera	ותכחש שרה לאמר לא צחקתי וכו'.
+AEL-0000085	01	3	Vayera 3	פרשת וירא	Parashat Vayera	או
+AEL-0000086	01	4	Vayera 4	פרשת וירא	Parashat Vayera	זעקת סדום ועמורה כי רבה וחטאתם כי.
+AEL-0000087	01	5	Vayera 5	פרשת וירא	Parashat Vayera	ויאמר אליו האלהים בחלום גם אנכי ידעתי וכו'.
+AEL-0000088	01	6	Vayera 6	פרשת וירא	Parashat Vayera	או
+AEL-0000089	01	7	Vayera 7	פרשת וירא	Parashat Vayera	ויקרא אבימלך לאברהם ויאמר לו מה עשית לנו ומה חטאתי לך וכו'.
+AEL-0000090	01	8	Vayera 8	פרשת וירא	Parashat Vayera	ויאמר אבימלך לאברהם מה ראית כי עשית וכו'. ויאמר אברהם כי אמרתי רק אין יראת אלהים במקום הזה וכו'.
+AEL-0000091	01	9	Vayera 9	פרשת וירא	Parashat Vayera	ויהי אחר הדברים האלה והאלהים ניסה את אברהם וכו' ויאמר קח נא וכו'.
+AEL-0000092	01	10	Vayera 10	פרשת וירא	Parashat Vayera	ובזה
+AEL-0000093	01	11	Vayera 11	פרשת וירא	Parashat Vayera	או
+AEL-0000094	01	12	Vayera 12	פרשת וירא	Parashat Vayera	או
+AEL-0000095	01	1	Vayera 13	הפטרת וירא	Haftarah of Parashat Vayera	ואשה אחת מנשי בני הנביאים וגו'.
+AEL-0000096	01	2	Vayera 14	הפטרת וירא	Haftarah of Parashat Vayera	ויהי כמלאת הכלים ותאמר אל בנה.
+AEL-0000097	01	3	Vayera 15	הפטרת וירא	Haftarah of Parashat Vayera	ותבוא ותגד לאיש.
+AEL-0000098	01	1	Chayei Sara 1	פרשת חיי שרה	Parashat Chayei Sara	ארץ ארבע מאות שקל כסף ביני ובינך מה היא.
+AEL-0000099	01	2	Chayei Sara 2	פרשת חיי שרה	Parashat Chayei Sara	ובזה
+AEL-0000100	01	3	Chayei Sara 3	פרשת חיי שרה	Parashat Chayei Sara	ואברהם זקן בא בימים וה' ברך את אברהם בכל.
+AEL-0000101	01	4	Chayei Sara 4	פרשת חיי שרה	Parashat Chayei Sara	או
+AEL-0000102	01	5	Chayei Sara 5	פרשת חיי שרה	Parashat Chayei Sara	ויאמר בת מי את הגידי נא לי היש בית אביך מקום לנו ללין.
+AEL-0000103	01	6	Chayei Sara 6	פרשת חיי שרה	Parashat Chayei Sara	או
+AEL-0000104	01	7	Chayei Sara 7	פרשת חיי שרה	Parashat Chayei Sara	ולרבקה אח ושמו לבן וגו'.
+AEL-0000105	01	8	Chayei Sara 8	פרשת חיי שרה	Parashat Chayei Sara	בא ברוך ה' למה תעמוד בחוץ ואנכי פניתי הבית ומקום לגמלים.
+AEL-0000106	01	9	Chayei Sara 9	פרשת חיי שרה	Parashat Chayei Sara	או
+AEL-0000107	01	10	Chayei Sara 10	פרשת חיי שרה	Parashat Chayei Sara	או
+AEL-0000108	01	11	Chayei Sara 11	פרשת חיי שרה	Parashat Chayei Sara	או
+AEL-0000109	01	12	Chayei Sara 12	פרשת חיי שרה	Parashat Chayei Sara	ויאמר עבד אברהם אנכי.
+AEL-0000110	01	13	Chayei Sara 13	פרשת חיי שרה	Parashat Chayei Sara	וה' ברך את אדוני מאד ויגדל וכו'.
+AEL-0000111	01	14	Chayei Sara 14	פרשת חיי שרה	Parashat Chayei Sara	ויען לבן ובתואל ויאמרו מה' יצא הדבר לא נוכל דבר אליך רע או טוב הנה רבקה וכו'.
+AEL-0000112	01	15	Chayei Sara 15	פרשת חיי שרה	Parashat Chayei Sara	ובזה
+AEL-0000113	01	1	Chayei Sara 16	הפטרת חיי שרה	Haftarah of Parashat Chayei Sara	והמלך דוד זקן בא בימים וכו'.
+AEL-0000114	01	1	Toldot 1	פרשת תולדות	Parashat Toldot	אלה תולדות יצחק בן אברהם וגו'.
+AEL-0000115	01	2	Toldot 2	פרשת תולדות	Parashat Toldot	ובזה
+AEL-0000116	01	3	Toldot 3	פרשת תולדות	Parashat Toldot	ויתרוצצו הבנים בקרבה ותאמר אם כן למה זה אנכי וגו'.
+AEL-0000117	01	4	Toldot 4	פרשת תולדות	Parashat Toldot	או
+AEL-0000118	01	5	Toldot 5	פרשת תולדות	Parashat Toldot	ואחרי כן יצא אחיו וידו אוחזת בעקב עשו ויקרא שמו יעקב.
+AEL-0000119	01	6	Toldot 6	פרשת תולדות	Parashat Toldot	והנה
+AEL-0000120	01	7	Toldot 7	פרשת תולדות	Parashat Toldot	ויאהב יצחק את עשו כי ציד בפיו וכו'.
+AEL-0000121	01	8	Toldot 8	פרשת תולדות	Parashat Toldot	ויגדל האיש וילך הלוך וגדל עד כי גדל מאד.
+AEL-0000122	01	9	Toldot 9	פרשת תולדות	Parashat Toldot	או
+AEL-0000123	01	10	Toldot 10	פרשת תולדות	Parashat Toldot	ויאמר אבימלך ליצחק לך מעמנו כי עצמת ממנו מאד.
+AEL-0000124	01	11	Toldot 11	פרשת תולדות	Parashat Toldot	ויחפרו עבדי יצחק בנחל וגו' ויריבו רועי גרר וגו'.
+AEL-0000125	01	12	Toldot 12	פרשת תולדות	Parashat Toldot	ויריבו רועי גרר לאמר לנו המים.
+AEL-0000126	01	13	Toldot 13	פרשת תולדות	Parashat Toldot	ויהי כי זקן יצחק וגו'.
+AEL-0000127	01	14	Toldot 14	פרשת תולדות	Parashat Toldot	וצודה לי ציד ועשה לי מטעמים וגו' והביאה לי ואוכלה וגו'.
+AEL-0000128	01	15	Toldot 15	פרשת תולדות	Parashat Toldot	בשמוע עשו את דברי אביו וגו' ויאמר לאביו ברכני גם אני אבי.
+AEL-0000129	01	16	Toldot 16	פרשת תולדות	Parashat Toldot	את בכורתי לקח והנה עתה לקח ברכתי.
+AEL-0000130	01	17	Toldot 17	פרשת תולדות	Parashat Toldot	הן גביר שמתיו לך וגו' ודגן ותירוש סמכתיו וגו'.
+AEL-0000131	01	18	Toldot 18	פרשת תולדות	Parashat Toldot	ובזה
+AEL-0000132	01	1	Toldot 19	הפטרת תולדות	Haftarah of Parashat Toldot	בריתי היתה אתו החיים והשלום ואתנם לו מורא וייראני ומפני שמי נחת הוא
+AEL-0000133	01	2	Toldot 20	הפטרת תולדות	Haftarah of Parashat Toldot	תורת אמת היתה בפיהו וגו'.
+AEL-0000134	01	1	Vayetzei 1	פרשת ויצא	Parashat Vayetzei	והנה ה' נצב עליו.
+AEL-0000135	01	2	Vayetzei 2	פרשת ויצא	Parashat Vayetzei	והיה זרעך כעפר הארץ ופרצת וכו' והנה אנכי עמך ושמרתיך וכו'.
+AEL-0000136	01	3	Vayetzei 3	פרשת ויצא	Parashat Vayetzei	ויאמר לו לבן אך עצמי ובשרי אתה.
+AEL-0000137	01	4	Vayetzei 4	פרשת ויצא	Parashat Vayetzei	ויאמר לבן לא יעשה כן במקומנו לתת הצעירה לפני הבכירה.
+AEL-0000138	01	5	Vayetzei 5	פרשת ויצא	Parashat Vayetzei	ובזה
+AEL-0000139	01	6	Vayetzei 6	פרשת ויצא	Parashat Vayetzei	ובזה
+AEL-0000140	01	7	Vayetzei 7	פרשת ויצא	Parashat Vayetzei	או
+AEL-0000141	01	8	Vayetzei 8	פרשת ויצא	Parashat Vayetzei	ובזה
+AEL-0000142	01	9	Vayetzei 9	פרשת ויצא	Parashat Vayetzei	הבה את אשתי וגו' ואבואה אליה.
+AEL-0000143	01	10	Vayetzei 10	פרשת ויצא	Parashat Vayetzei	ויהי בבוקר והנה היא לאה.
+AEL-0000144	01	11	Vayetzei 11	פרשת ויצא	Parashat Vayetzei	ובזה
+AEL-0000145	01	12	Vayetzei 12	פרשת ויצא	Parashat Vayetzei	או
+AEL-0000146	01	13	Vayetzei 13	פרשת ויצא	Parashat Vayetzei	ויאמר נקבה שכרך עלי ואתנה לכאורה
+AEL-0000147	01	14	Vayetzei 14	פרשת ויצא	Parashat Vayetzei	ויצג את המקלות אשר פצל ברהטים בשקתות המים.
+AEL-0000148	01	15	Vayetzei 15	פרשת ויצא	Parashat Vayetzei	וישמע את דברי בני לבן לאמר לקח יעקב את כל אשר לאבינו ומאשר לאבינו עשה את כל הכבוד הזה
+AEL-0000149	01	16	Vayetzei 16	פרשת ויצא	Parashat Vayetzei	ואביכן התל בי והחליף את משכורתי עשרת מונים ולא נתנו אלהים להרע עמדי.
+AEL-0000150	01	17	Vayetzei 17	פרשת ויצא	Parashat Vayetzei	מה עשית ותגנוב את לבבי ותנהג את בנותי כשבויות חרב.
+AEL-0000151	01	18	Vayetzei 18	פרשת ויצא	Parashat Vayetzei	אי
+AEL-0000152	01	19	Vayetzei 19	פרשת ויצא	Parashat Vayetzei	ותגנוב אותי ולא הגדת לי.
+AEL-0000153	01	20	Vayetzei 20	פרשת ויצא	Parashat Vayetzei	ועתה הלוך הלכת כי נכסוף נכספת לבית אביך.
+AEL-0000154	01	21	Vayetzei 21	פרשת ויצא	Parashat Vayetzei	או
+AEL-0000155	01	22	Vayetzei 22	פרשת ויצא	Parashat Vayetzei	מה פשעי ומה חטאתי כי דלקת אחרי.
+AEL-0000156	01	23	Vayetzei 23	פרשת ויצא	Parashat Vayetzei	כי מששת את כל כלי מה מצאת מכל כלי ביתך.
+AEL-0000157	01	1	Vayetzei 24	הפטרת ויצא	Haftarah of Parashat Vayetzei	וישר אל מלאך ויוכל בכה ויתחנן לו בית אל ימצאנו ושם ידבר עמנו.
+AEL-0000158	01	1	Vayishlach 1	פרשת וישלח	Parashat Vayishlach	ושמתי את זרעך כחול הים אשר לא יספר מרוב.
+AEL-0000159	01	2	Vayishlach 2	פרשת וישלח	Parashat Vayishlach	או
+AEL-0000160	01	3	Vayishlach 3	פרשת וישלח	Parashat Vayishlach	ויקח מן הבא בידו מנחה לעשיו אחיו.
+AEL-0000161	01	4	Vayishlach 4	פרשת וישלח	Parashat Vayishlach	עזים מאתים ותיישים עשרים וכו'.
+AEL-0000162	01	5	Vayishlach 5	פרשת וישלח	Parashat Vayishlach	ומה
+AEL-0000163	01	6	Vayishlach 6	פרשת וישלח	Parashat Vayishlach	ואפשר
+AEL-0000164	01	7	Vayishlach 7	פרשת וישלח	Parashat Vayishlach	ואפשר
+AEL-0000165	01	8	Vayishlach 8	פרשת וישלח	Parashat Vayishlach	לא אשלחך כי אם ברכתני.
+AEL-0000166	01	9	Vayishlach 9	פרשת וישלח	Parashat Vayishlach	ויזרח לו השמש.
+AEL-0000167	01	10	Vayishlach 10	פרשת וישלח	Parashat Vayishlach	או
+AEL-0000168	01	11	Vayishlach 11	פרשת וישלח	Parashat Vayishlach	או
+AEL-0000169	01	12	Vayishlach 12	פרשת וישלח	Parashat Vayishlach	והוא עבר לפניהם וישתחו ארצה שבע פעמים וגו'.
+AEL-0000170	01	13	Vayishlach 13	פרשת וישלח	Parashat Vayishlach	וישא את עיניו וירא את הנשים ואת הילדי' ויאמר מי אלה לך ויאמר הילדים אשר חנן אלהים את עבדך.
+AEL-0000171	01	14	Vayishlach 14	פרשת וישלח	Parashat Vayishlach	והנה
+AEL-0000172	01	15	Vayishlach 15	פרשת וישלח	Parashat Vayishlach	ויאמר מי לך כל המחנה הזה אשר פגשתי ויאמר למצוא חן בעיני אדוני.
+AEL-0000173	01	16	Vayishlach 16	פרשת וישלח	Parashat Vayishlach	והנה
+AEL-0000174	01	17	Vayishlach 17	פרשת וישלח	Parashat Vayishlach	ואפשר
+AEL-0000175	01	18	Vayishlach 18	פרשת וישלח	Parashat Vayishlach	ויאמר עשו יש לי רב וגו'. ויאמר יעקב אל נא אם נא מצאתי חן בעיניך ולקחת מנחתי מידי.
+AEL-0000176	01	19	Vayishlach 19	פרשת וישלח	Parashat Vayishlach	קח נא את ברכתי אשר הובאת לך כי חנני אלהים וגו'.
+AEL-0000177	01	20	Vayishlach 20	פרשת וישלח	Parashat Vayishlach	והשתא
+AEL-0000178	01	21	Vayishlach 21	פרשת וישלח	Parashat Vayishlach	ויאמר נסעה ונלכה ואלכה לנגדך.
+AEL-0000179	01	22	Vayishlach 22	פרשת וישלח	Parashat Vayishlach	ויעקב נסע סכותה ויבן לו בית ולמקנהו עשה סכות.
+AEL-0000180	01	23	Vayishlach 23	פרשת וישלח	Parashat Vayishlach	ויקן את חלקת השדה אשר נטה שם אהלו מיד בני חמור וגו'.
+AEL-0000181	01	24	Vayishlach 24	פרשת וישלח	Parashat Vayishlach	לא יקרא שמך עוד יעקב כי אם ישראל יהיה שמך וגו'.
+AEL-0000182	01	25	Vayishlach 25	פרשת וישלח	Parashat Vayishlach	ובזה
+AEL-0000183	01	26	Vayishlach 26	פרשת וישלח	Parashat Vayishlach	והנה
+AEL-0000184	01	27	Vayishlach 27	פרשת וישלח	Parashat Vayishlach	ובזה
+AEL-0000185	01	28	Vayishlach 28	פרשת וישלח	Parashat Vayishlach	גם
+AEL-0000186	01	1	Vayishlach 29	הפטרת וישלח	Haftarah of Parashat Vayishlach	ובהר ציון תהיה פליטה והיה קדש וירשו בני ישראל את מורשיהם.
+AEL-0000187	01	2	Vayishlach 30	הפטרת וישלח	Haftarah of Parashat Vayishlach	או
+AEL-0000188	01	3	Vayishlach 31	הפטרת וישלח	Haftarah of Parashat Vayishlach	ובזה
+AEL-0000189	01	1	Vayeshev 1	פרשת וישב	Parashat Vayeshev	והנה אנחנו מאלמים אלמים בתוך השדה.
+AEL-0000190	01	2	Vayeshev 2	פרשת וישב	Parashat Vayeshev	ויאמרו לו אחיו המלך תמלך עלינו אם משל תמשל בנו.
+AEL-0000191	01	3	Vayeshev 3	פרשת וישב	Parashat Vayeshev	ויקנאו בו אחיו ואביו שמר את הדבר.
+AEL-0000192	01	4	Vayeshev 4	פרשת וישב	Parashat Vayeshev	או
+AEL-0000193	01	5	Vayeshev 5	פרשת וישב	Parashat Vayeshev	או
+AEL-0000194	01	6	Vayeshev 6	פרשת וישב	Parashat Vayeshev	ויהי ה' את יוסף ויהי איש מצליח.
+AEL-0000195	01	7	Vayeshev 7	פרשת וישב	Parashat Vayeshev	או
+AEL-0000196	01	8	Vayeshev 8	פרשת וישב	Parashat Vayeshev	וירא אדוניו כי ה' אתו וכל אשר הוא עושה ה' מצליח בידו.
+AEL-0000197	01	9	Vayeshev 9	פרשת וישב	Parashat Vayeshev	והנה
+AEL-0000198	01	10	Vayeshev 10	פרשת וישב	Parashat Vayeshev	ובזה
+AEL-0000199	01	11	Vayeshev 11	פרשת וישב	Parashat Vayeshev	או
+AEL-0000200	01	12	Vayeshev 12	פרשת וישב	Parashat Vayeshev	ותשא אשת אדוניו את עיניה אל יוסף ותאמר שכבה עמי.
+AEL-0000201	01	13	Vayeshev 13	פרשת וישב	Parashat Vayeshev	וימאן ויאמר הן אדוני וגו'.
+AEL-0000202	01	14	Vayeshev 14	פרשת וישב	Parashat Vayeshev	ותתפשהו בבגדו לאמר שככה עמי.
+AEL-0000203	01	15	Vayeshev 15	פרשת וישב	Parashat Vayeshev	ותקרא לאנשי ביתה לאמר הביא לנו איש עברי לצחק בנו בא אלי לשכב עמי ואקרא בקול גדול.
+AEL-0000204	01	16	Vayeshev 16	פרשת וישב	Parashat Vayeshev	ויקח אדוני יוסף אותו ויתנהו אל בית הסוהר מקום אשר אסירי המלך אסורים והיה שם בבית הסוהר ויהי ה' את יוסף וגו'.
+AEL-0000205	01	1	Vayeshev 17	הפטרת וישב	Haftarah of Parashat Vayeshev	רק אתכם ידעתי וכו'.
+AEL-0000206	01	2	Vayeshev 18	הפטרת וישב	Haftarah of Parashat Vayeshev	הישאג אריה ביער וטרף אין לו.
+AEL-0000207	01	3	Vayeshev 19	הפטרת וישב	Haftarah of Parashat Vayeshev	היתן כפיר קולו ממעונתו בלתי אם לכד.
+AEL-0000208	01	4	Vayeshev 20	הפטרת וישב	Haftarah of Parashat Vayeshev	התפול צפור על פה הארץ ומוקש אין לה.
+AEL-0000209	01	5	Vayeshev 21	הפטרת וישב	Haftarah of Parashat Vayeshev	היעלה פח מן האדמה ולכוד לא ילכוד.
+AEL-0000210	01	6	Vayeshev 22	הפטרת וישב	Haftarah of Parashat Vayeshev	אם יתקע שופר בעיר ועם לא יחרדו.
+AEL-0000211	01	7	Vayeshev 23	הפטרת וישב	Haftarah of Parashat Vayeshev	אם תהיה רעה בעיר וה' לא עשה.
+AEL-0000212	01	8	Vayeshev 24	הפטרת וישב	Haftarah of Parashat Vayeshev	כי לא יעשה אדני ה' דבר כי אם גלה סודו אל עבדיו הנביאים.
+AEL-0000213	01	1	Miketz 1	פרשת מקץ	Parashat Miketz	הנמצא כזה איש אשר רוח אלהים בו.
+AEL-0000214	01	2	Miketz 2	פרשת מקץ	Parashat Miketz	ואפשר
+AEL-0000215	01	3	Miketz 3	פרשת מקץ	Parashat Miketz	ואני שמעתי עליך לאמר תשמע חלום וגו'.
+AEL-0000216	01	4	Miketz 4	פרשת מקץ	Parashat Miketz	ויאמר פרעה וכו' אחרי הודיע אלהים אותך את כל זאת אין נבון וחכם כמוך אתה תהיה על ביתי וכו'.
+AEL-0000217	01	5	Miketz 5	פרשת מקץ	Parashat Miketz	ויאמר פרעה אל יוסף אני פרעה ובלעדיך לא ירים איש את ידו ואת רגלו בכל ארץ מצרים.
+AEL-0000218	01	6	Miketz 6	פרשת מקץ	Parashat Miketz	או
+AEL-0000219	01	7	Miketz 7	פרשת מקץ	Parashat Miketz	ויצא יוסף מלפני פרעה ויעבור בכל ארץ מצרים.
+AEL-0000220	01	8	Miketz 8	פרשת מקץ	Parashat Miketz	או
+AEL-0000221	01	9	Miketz 9	פרשת מקץ	Parashat Miketz	או
+AEL-0000222	01	10	Miketz 10	פרשת מקץ	Parashat Miketz	או
+AEL-0000223	01	11	Miketz 11	פרשת מקץ	Parashat Miketz	או
+AEL-0000224	01	12	Miketz 12	פרשת מקץ	Parashat Miketz	ויכר יוסף את אחיו והם לא הכירוהו.
+AEL-0000225	01	13	Miketz 13	פרשת מקץ	Parashat Miketz	ובזה
+AEL-0000226	01	14	Miketz 14	פרשת מקץ	Parashat Miketz	ויאמר אליהם מרגלים אתם לראות את ערות הארץ באתם.
+AEL-0000227	01	15	Miketz 15	פרשת מקץ	Parashat Miketz	ויאמרו אליו לא אדוני ועבדיך באו לשבור אוכל.
+AEL-0000228	01	16	Miketz 16	פרשת מקץ	Parashat Miketz	זאת עשו וחיו את האלהים אני ירא.
+AEL-0000229	01	17	Miketz 17	פרשת מקץ	Parashat Miketz	ויאסוף אותם אל משמר שלשת ימים.
+AEL-0000230	01	18	Miketz 18	פרשת מקץ	Parashat Miketz	ובזה
+AEL-0000231	01	19	Miketz 19	פרשת מקץ	Parashat Miketz	וכן
+AEL-0000232	01	20	Miketz 20	פרשת מקץ	Parashat Miketz	ואמנם
+AEL-0000233	01	21	Miketz 21	פרשת מקץ	Parashat Miketz	והנה
+AEL-0000234	01	22	Miketz 22	פרשת מקץ	Parashat Miketz	או
+AEL-0000235	01	23	Miketz 23	פרשת מקץ	Parashat Miketz	או
+AEL-0000236	01	24	Miketz 24	פרשת מקץ	Parashat Miketz	ובזה
+AEL-0000237	01	25	Miketz 25	פרשת מקץ	Parashat Miketz	והנה
+AEL-0000238	01	26	Miketz 26	פרשת מקץ	Parashat Miketz	ומה
+AEL-0000239	01	27	Miketz 27	פרשת מקץ	Parashat Miketz	גם
+AEL-0000240	01	28	Miketz 28	פרשת מקץ	Parashat Miketz	או
+AEL-0000241	01	29	Miketz 29	פרשת מקץ	Parashat Miketz	גם
+AEL-0000242	01	30	Miketz 30	פרשת מקץ	Parashat Miketz	גם
+AEL-0000243	01	31	Miketz 31	פרשת מקץ	Parashat Miketz	גם
+AEL-0000244	01	32	Miketz 32	פרשת מקץ	Parashat Miketz	גם
+AEL-0000245	01	33	Miketz 33	פרשת מקץ	Parashat Miketz	והנה
+AEL-0000246	01	34	Miketz 34	פרשת מקץ	Parashat Miketz	גם
+AEL-0000247	01	35	Miketz 35	פרשת מקץ	Parashat Miketz	והנה
+AEL-0000248	01	36	Miketz 36	פרשת מקץ	Parashat Miketz	והנה
+AEL-0000249	01	37	Miketz 37	פרשת מקץ	Parashat Miketz	או
+AEL-0000250	01	38	Miketz 38	פרשת מקץ	Parashat Miketz	גם
+AEL-0000251	01	39	Miketz 39	פרשת מקץ	Parashat Miketz	והנה
+AEL-0000252	01	40	Miketz 40	פרשת מקץ	Parashat Miketz	ובזה
+AEL-0000253	01	1	Vayigash 1	פרשת ויגש	Parashat Vayigash	במדרש
+AEL-0000254	01	2	Vayigash 2	פרשת ויגש	Parashat Vayigash	או
+AEL-0000255	01	3	Vayigash 3	פרשת ויגש	Parashat Vayigash	ולא יכלו אחיו לענות אותו כי נבהלו מפניו.
+AEL-0000256	01	4	Vayigash 4	פרשת ויגש	Parashat Vayigash	או
+AEL-0000257	01	5	Vayigash 5	פרשת ויגש	Parashat Vayigash	או
+AEL-0000258	01	6	Vayigash 6	פרשת ויגש	Parashat Vayigash	ובמדרש
+AEL-0000259	01	7	Vayigash 7	פרשת ויגש	Parashat Vayigash	או
+AEL-0000260	01	8	Vayigash 8	פרשת ויגש	Parashat Vayigash	או
+AEL-0000261	01	9	Vayigash 9	פרשת ויגש	Parashat Vayigash	או
+AEL-0000262	01	10	Vayigash 10	פרשת ויגש	Parashat Vayigash	או
+AEL-0000263	01	11	Vayigash 11	פרשת ויגש	Parashat Vayigash	ועתה אל תעצבו ואל יחר בעיניכם כי מכרתם אותי הנה כי למחיה שלחני אלהים לפניכם.
+AEL-0000264	01	12	Vayigash 12	פרשת ויגש	Parashat Vayigash	מהרו ועלו אל אבי ואמרתם אליו כה אמר בנך יוסף.
+AEL-0000265	01	13	Vayigash 13	פרשת ויגש	Parashat Vayigash	רדה אלי אל תעמד.
+AEL-0000266	01	14	Vayigash 14	פרשת ויגש	Parashat Vayigash	ועינכם אל תחוס על כליכם כי טוב כל ארץ מצרים לכם הוא.
+AEL-0000267	01	15	Vayigash 15	פרשת ויגש	Parashat Vayigash	ויגידו לו לאמר עוד יוסף חי וכו'.
+AEL-0000268	01	16	Vayigash 16	פרשת ויגש	Parashat Vayigash	ובזה
+AEL-0000269	01	17	Vayigash 17	פרשת ויגש	Parashat Vayigash	או
+AEL-0000270	01	18	Vayigash 18	פרשת ויגש	Parashat Vayigash	או
+AEL-0000271	01	19	Vayigash 19	פרשת ויגש	Parashat Vayigash	ויסע ישראל וכל אשר לו וכו' ויזבח זבחים לאלוהי אביו יצחק ויאמר אלהים לישראל במראות הלילה ויאמר יעקב יעקב ויאמר הנני ויאמר אנכי האל אלהי אביך אל תירא מרדה מצרימה כי לגוי גדול אשימך שם אנכי ארד עמך מצרימה ואנכי אעלך גם עלה.
+AEL-0000272	01	1	Vayigash 20	הפטרת ויגש	Haftarah of Parashat Vayigash	והרביתי אותם ונתתי את מקדשי בתוכם.
+AEL-0000273	01	2	Vayigash 21	הפטרת ויגש	Haftarah of Parashat Vayigash	ונתתי את מקדשי בתוכם לעולם והיה משכני עליהם וכו'.
+AEL-0000274	01	3	Vayigash 22	הפטרת ויגש	Haftarah of Parashat Vayigash	והיה משכני עליהם והייתי להם לאלהים והמה יהיו לי לעם.
+AEL-0000275	01	4	Vayigash 23	הפטרת ויגש	Haftarah of Parashat Vayigash	וידעו הגוים כי אני ה' מקדש את ישראל בהיות מקדשי בתוכם לעולם.
+AEL-0000276	01	1	Vayechi 1	פרשת ויחי	Parashat Vayechi	המלאך הגואל אותי מכל רע יברך את הנערים ויקרא בהם שמי ושם אבותי אברהם ויצחק.
+AEL-0000277	01	2	Vayechi 2	פרשת ויחי	Parashat Vayechi	יהודה אתה יודוך אחיך.
+AEL-0000278	01	3	Vayechi 3	פרשת ויחי	Parashat Vayechi	והנה
+AEL-0000279	01	4	Vayechi 4	פרשת ויחי	Parashat Vayechi	והנה
+AEL-0000280	01	5	Vayechi 5	פרשת ויחי	Parashat Vayechi	והנה
+AEL-0000281	01	6	Vayechi 6	פרשת ויחי	Parashat Vayechi	ובזה
+AEL-0000282	01	7	Vayechi 7	פרשת ויחי	Parashat Vayechi	או
+AEL-0000283	01	8	Vayechi 8	פרשת ויחי	Parashat Vayechi	ובזה
+AEL-0000284	01	9	Vayechi 9	פרשת ויחי	Parashat Vayechi	ידך בעורף אויביך ישתחוו לך בני אמך.
+AEL-0000285	01	10	Vayechi 10	פרשת ויחי	Parashat Vayechi	זבולן לחוף ימים ישכון.
+AEL-0000286	01	11	Vayechi 11	פרשת ויחי	Parashat Vayechi	דן ידין עמו כאחד שבטי ישראל.
+AEL-0000287	01	12	Vayechi 12	פרשת ויחי	Parashat Vayechi	או
+AEL-0000288	01	13	Vayechi 13	פרשת ויחי	Parashat Vayechi	גד גדוד יגודנו והוא יגוד עקב.
+AEL-0000289	01	14	Vayechi 14	פרשת ויחי	Parashat Vayechi	או
+AEL-0000290	01	15	Vayechi 15	פרשת ויחי	Parashat Vayechi	ובזה
+AEL-0000291	01	16	Vayechi 16	פרשת ויחי	Parashat Vayechi	מאשר שמנה לחמו.
+AEL-0000292	01	17	Vayechi 17	פרשת ויחי	Parashat Vayechi	נפתלי אילה שלוחה הנותן אמרי שפר.
+AEL-0000293	01	18	Vayechi 18	פרשת ויחי	Parashat Vayechi	או
+AEL-0000294	01	19	Vayechi 19	פרשת ויחי	Parashat Vayechi	גם
+AEL-0000295	01	20	Vayechi 20	פרשת ויחי	Parashat Vayechi	או
+AEL-0000296	01	21	Vayechi 21	פרשת ויחי	Parashat Vayechi	והנה
+AEL-0000297	01	22	Vayechi 22	פרשת ויחי	Parashat Vayechi	ובזה
+AEL-0000298	01	1	Vayechi 23	הפטרת ויחי	Haftarah of Parashat Vayechi	אנכי הולך בדרך כל הארץ וחזקת והיית לאיש.
+AEL-0000299	01	2	Vayechi 24	הפטרת ויחי	Haftarah of Parashat Vayechi	או
+AEL-0000300	01	3	Vayechi 25	הפטרת ויחי	Haftarah of Parashat Vayechi	ושלמה ישב על כסא דוד אביו ותכון מלכותו מאד.
+AEL-0000301	01	4	Vayechi 26	הפטרת ויחי	Haftarah of Parashat Vayechi	או
+AEL-0000302	01	1	Shemot 1	פרשת שמות	Parashat Shemot	ובני ישראל פרו וישרצו וירבו ויעצמו במאד מאד.
+AEL-0000303	01	2	Shemot 2	פרשת שמות	Parashat Shemot	והנה
+AEL-0000304	01	3	Shemot 3	פרשת שמות	Parashat Shemot	הרי
+AEL-0000305	01	4	Shemot 4	פרשת שמות	Parashat Shemot	והנה
+AEL-0000306	01	5	Shemot 5	פרשת שמות	Parashat Shemot	או
+AEL-0000307	01	6	Shemot 6	פרשת שמות	Parashat Shemot	ויאמר אל עמו הנה עם בני ישראל רב ועצום ממנו הבה נתחכמה לו פן ירבה והיה כי תקראנה מלחמה ונוסף גם הוא על שונאינו ונלחם בנו ועלה מן הארץ.
+AEL-0000308	01	7	Shemot 7	פרשת שמות	Parashat Shemot	או
+AEL-0000309	01	8	Shemot 8	פרשת שמות	Parashat Shemot	או
+AEL-0000310	01	9	Shemot 9	פרשת שמות	Parashat Shemot	ויעבידו מצרים את בני ישראל בפרך.
+AEL-0000311	01	10	Shemot 10	פרשת שמות	Parashat Shemot	ויאמר מלך מצרים למילדות העבריות אשר שם האחת שפרה ושם השנית פועה ויאמר בילדכן את העבריות וגו'.
+AEL-0000312	01	11	Shemot 11	פרשת שמות	Parashat Shemot	והנה
+AEL-0000313	01	12	Shemot 12	פרשת שמות	Parashat Shemot	ובזה
+AEL-0000314	01	13	Shemot 13	פרשת שמות	Parashat Shemot	או
+AEL-0000315	01	14	Shemot 14	פרשת שמות	Parashat Shemot	ותקרא שמו משה ותאמר כי מן המים משיתהו.
+AEL-0000316	01	15	Shemot 15	פרשת שמות	Parashat Shemot	ויפן כה וכה וירא כי אין איש ויך את המצרי.
+AEL-0000317	01	16	Shemot 16	פרשת שמות	Parashat Shemot	ואיתא
+AEL-0000318	01	17	Shemot 17	פרשת שמות	Parashat Shemot	ומה
+AEL-0000319	01	18	Shemot 18	פרשת שמות	Parashat Shemot	או
+AEL-0000320	01	19	Shemot 19	פרשת שמות	Parashat Shemot	ויאמר משה אל ה' בי אדני לא איש דברים אנכי גם מתמול גם משלשום גם מאז דברך אל עבדך כי כבד פה וכבד לשון אנכי.
+AEL-0000321	01	20	Shemot 20	פרשת שמות	Parashat Shemot	או
+AEL-0000322	01	1	Shemot 21	הפטרת שמות	Haftarah of Parashat Shemot	בן אדם הודע את ירושלם וגו'.
+AEL-0000323	01	2	Shemot 22	הפטרת שמות	Haftarah of Parashat Shemot	ומולדותיך ביום הולדת אותך.
+AEL-0000324	01	3	Shemot 23	הפטרת שמות	Haftarah of Parashat Shemot	איך
+AEL-0000325	01	4	Shemot 24	הפטרת שמות	Haftarah of Parashat Shemot	לא חסה עליך עין לעשות לך אחת מאלה לחומלה עליך.
+AEL-0000326	01	5	Shemot 25	הפטרת שמות	Haftarah of Parashat Shemot	ואעבור עליך ואראך מתבוססת ברמיך ואומר לך בדמיך חיי ואומר לך בדמיך חיי.
+AEL-0000327	01	6	Shemot 26	הפטרת שמות	Haftarah of Parashat Shemot	גם
+AEL-0000328	01	7	Shemot 27	הפטרת שמות	Haftarah of Parashat Shemot	רבבה כצמח השדה נתתיך.
+AEL-0000329	01	8	Shemot 28	הפטרת שמות	Haftarah of Parashat Shemot	ואעבור עליך ואראך והנה עתך עת דודים וכו'.
+AEL-0000330	01	9	Shemot 29	הפטרת שמות	Haftarah of Parashat Shemot	וארחצך במים ואשטוף דמיך מעליך ואסוכך בשמן.
+AEL-0000331	01	10	Shemot 30	הפטרת שמות	Haftarah of Parashat Shemot	ואלבישך רקמה.
+AEL-0000332	01	11	Shemot 31	הפטרת שמות	Haftarah of Parashat Shemot	ואנעלך תחש.
+AEL-0000333	01	12	Shemot 32	הפטרת שמות	Haftarah of Parashat Shemot	ואחבישך בשש ואכסך משי.
+AEL-0000334	01	13	Shemot 33	הפטרת שמות	Haftarah of Parashat Shemot	ואעדך עדי.
+AEL-0000335	01	14	Shemot 34	הפטרת שמות	Haftarah of Parashat Shemot	ואתנה צמידים על ידיך ורביד על גרונך.
+AEL-0000336	01	15	Shemot 35	הפטרת שמות	Haftarah of Parashat Shemot	ואתן נזם על אפך ועגילים על אזניך ועטרת תפארת בראשך.
+AEL-0000337	01	16	Shemot 36	הפטרת שמות	Haftarah of Parashat Shemot	ותעדי זהב וכסף.
+AEL-0000338	01	17	Shemot 37	הפטרת שמות	Haftarah of Parashat Shemot	או
+AEL-0000339	01	18	Shemot 38	הפטרת שמות	Haftarah of Parashat Shemot	ומלבושך שש ומשי ורקמה סולת ודבש ושמן אכלת ותיפי במאד מאד ותצלחי למלוכה.
+AEL-0000340	01	19	Shemot 39	הפטרת שמות	Haftarah of Parashat Shemot	או
+AEL-0000341	01	20	Shemot 40	הפטרת שמות	Haftarah of Parashat Shemot	או
+AEL-0000342	01	1	Vaera 1	פרשת וארא	Parashat Vaera	וידבר משה לפני ה' הן בני ישראל לא שמעו אלי ואיך ישמעני פרעה ואני ערל שפתים.
+AEL-0000343	01	2	Vaera 2	פרשת וארא	Parashat Vaera	או
+AEL-0000344	01	3	Vaera 3	פרשת וארא	Parashat Vaera	והנה
+AEL-0000345	01	4	Vaera 4	פרשת וארא	Parashat Vaera	הוא אהרן ומשה אשר אמר ה' להם הוציאו את בני ישראל מארץ מצרים על צבאותם.
+AEL-0000346	01	5	Vaera 5	פרשת וארא	Parashat Vaera	וידעו מצרים כי אני ה' בנטותי את ידי על מצרים והוצאתי את בני ישראל מתוכם.
+AEL-0000347	01	6	Vaera 6	פרשת וארא	Parashat Vaera	כה אמר ה' בזאת תדע כי אני ה' הנה אנכי מכה במטה אשר בידי על המים אשר ביאור ונהפכו לדם וגו'.
+AEL-0000348	01	7	Vaera 7	פרשת וארא	Parashat Vaera	או
+AEL-0000349	01	8	Vaera 8	פרשת וארא	Parashat Vaera	הנה אנכי נוגף את כל גבולך בצפרדעים.
+AEL-0000350	01	9	Vaera 9	פרשת וארא	Parashat Vaera	ושמתי פדות בין עמי ובין עמך.
+AEL-0000351	01	10	Vaera 10	פרשת וארא	Parashat Vaera	או
+AEL-0000352	01	11	Vaera 11	פרשת וארא	Parashat Vaera	ואתה ועבדיך ידעתי כי טרם תיראון מפני ה' אלהים.
+AEL-0000353	01	1	Vaera 12	הפטרת וארא	Haftarah of Parashat Vaera	ביום ההוא אצמיח קרן לבית ישראל.
+AEL-0000354	01	2	Vaera 13	הפטרת וארא	Haftarah of Parashat Vaera	או
+AEL-0000355	01	3	Vaera 14	הפטרת וארא	Haftarah of Parashat Vaera	או
+AEL-0000356	01	4	Vaera 15	הפטרת וארא	Haftarah of Parashat Vaera	או
+AEL-0000357	01	5	Vaera 16	הפטרת וארא	Haftarah of Parashat Vaera	ולך אתן פתחון פה בתוכם.
+AEL-0000358	01	6	Vaera 17	הפטרת וארא	Haftarah of Parashat Vaera	או
+AEL-0000359	01	7	Vaera 18	הפטרת וארא	Haftarah of Parashat Vaera	או
+AEL-0000360	01	8	Vaera 19	הפטרת וארא	Haftarah of Parashat Vaera	או
+AEL-0000361	01	1	Bo 1	פרשת בא	Parashat Bo	למען שתי אותותי אלא בקרבו.
+AEL-0000362	01	2	Bo 2	פרשת בא	Parashat Bo	את אשר התעללתי במצרים ואת אותותי אשר שמתי בם.
+AEL-0000363	01	3	Bo 3	פרשת בא	Parashat Bo	או
+AEL-0000364	01	4	Bo 4	פרשת בא	Parashat Bo	והנה
+AEL-0000365	01	5	Bo 5	פרשת בא	Parashat Bo	המורם
+AEL-0000366	01	6	Bo 6	פרשת בא	Parashat Bo	והנה
+AEL-0000367	01	7	Bo 7	פרשת בא	Parashat Bo	והרב
+AEL-0000368	01	8	Bo 8	פרשת בא	Parashat Bo	והשתא
+AEL-0000369	01	9	Bo 9	פרשת בא	Parashat Bo	והנה
+AEL-0000370	01	10	Bo 10	פרשת בא	Parashat Bo	ויאמרו עבדי פרעה אליו עד מתי יהיה זה לנו למוקש שלח את האנשים ויעבדו את ה' אלהיהם הטרם תדע כי אבדה מצרים.
+AEL-0000371	01	11	Bo 11	פרשת בא	Parashat Bo	או
+AEL-0000372	01	12	Bo 12	פרשת בא	Parashat Bo	או
+AEL-0000373	01	13	Bo 13	פרשת בא	Parashat Bo	או
+AEL-0000374	01	14	Bo 14	פרשת בא	Parashat Bo	לכו עבדו את ה' אלהיכם מי ומי ההולכים.
+AEL-0000375	01	15	Bo 15	פרשת בא	Parashat Bo	והנה
+AEL-0000376	01	16	Bo 16	פרשת בא	Parashat Bo	ובזה
+AEL-0000377	01	17	Bo 17	פרשת בא	Parashat Bo	ובזה
+AEL-0000378	01	18	Bo 18	פרשת בא	Parashat Bo	ולכל בני ישראל היה אור במושבותם.
+AEL-0000379	01	19	Bo 19	פרשת בא	Parashat Bo	ויאמר לו פרעה לך מעלי השמר לך אל תוסף ראות פני כי ביום ראותך פני תמות.
+AEL-0000380	01	20	Bo 20	פרשת בא	Parashat Bo	או
+AEL-0000381	01	21	Bo 21	פרשת בא	Parashat Bo	ויאמר ה' אל משה עוד נגע אחד אביא על פרעה וגו'. דבר נא באזני העם וישאלו איש מאת רעהו וגו. ויתן ה' את חן העם בעיני מצרים גם האיש משה גדול מאוד בארץ מצרים בעיני עברי פרעה ובעיני העם.
+AEL-0000382	01	22	Bo 22	פרשת בא	Parashat Bo	למען תדעון אשר יפלה ה' בין מצרים ובין ישראל.
+AEL-0000383	01	23	Bo 23	פרשת בא	Parashat Bo	וה' נתן את חן העם בעיני מצרים וישאילום וינצלו את מצרים.
+AEL-0000384	01	24	Bo 24	פרשת בא	Parashat Bo	והיה לך לאות על ידך ולזכרון בין עיניך למען תהיה תורת ה' בפיך.
+AEL-0000385	01	25	Bo 25	פרשת בא	Parashat Bo	ושמרת את החוקה הזאת למוערה מימים ימימה.
+AEL-0000386	01	26	Bo 26	פרשת בא	Parashat Bo	ובזה
+AEL-0000387	01	27	Bo 27	פרשת בא	Parashat Bo	ובשם
+AEL-0000388	01	1	Bo 28	הפטרת בא	Haftarah of Parashat Bo	ביום ההוא יהיה ישראל שלישיה למצרים ולאשור ברכה בקרב הארץ.
+AEL-0000389	01	2	Bo 29	הפטרת בא	Haftarah of Parashat Bo	או
+AEL-0000390	01	3	Bo 30	הפטרת בא	Haftarah of Parashat Bo	או
+AEL-0000391	01	4	Bo 31	הפטרת בא	Haftarah of Parashat Bo	או
+AEL-0000392	01	5	Bo 32	הפטרת בא	Haftarah of Parashat Bo	והנה
+AEL-0000393	01	6	Bo 33	הפטרת בא	Haftarah of Parashat Bo	הרי
+AEL-0000394	01	1	Beshalach 1	פרשת בשלח	Parashat Beshalach	וחמשים עלו בני ישראל מארץ מצרים.
+AEL-0000395	01	2	Beshalach 2	פרשת בשלח	Parashat Beshalach	והנה
+AEL-0000396	01	3	Beshalach 3	פרשת בשלח	Parashat Beshalach	או
+AEL-0000397	01	4	Beshalach 4	פרשת בשלח	Parashat Beshalach	ויהפך לבב פרעה ועבדיו אל העם.
+AEL-0000398	01	5	Beshalach 5	פרשת בשלח	Parashat Beshalach	ואפשר
+AEL-0000399	01	6	Beshalach 6	פרשת בשלח	Parashat Beshalach	ושוב
+AEL-0000400	01	7	Beshalach 7	פרשת בשלח	Parashat Beshalach	ויקח שש מאות רכב בחור וכל רכב מצרים ושלישים על כלו.
+AEL-0000401	01	8	Beshalach 8	פרשת בשלח	Parashat Beshalach	ובני ישראל יוצאים ביד רמה.
+AEL-0000402	01	9	Beshalach 9	פרשת בשלח	Parashat Beshalach	כי טוב לנו עבוד את מצרים.
+AEL-0000403	01	10	Beshalach 10	פרשת בשלח	Parashat Beshalach	ויאמר ה' אל משה מה תצעק אלי.
+AEL-0000404	01	11	Beshalach 11	פרשת בשלח	Parashat Beshalach	וישובו המים ויכסו את הרכב ואת הפרשים לכל חיל פרעה הבאים אחריהם בים לא נשאר בהם עד אחד.
+AEL-0000405	01	12	Beshalach 12	פרשת בשלח	Parashat Beshalach	ובזה
+AEL-0000406	01	13	Beshalach 13	פרשת בשלח	Parashat Beshalach	ובזה
+AEL-0000407	01	14	Beshalach 14	פרשת בשלח	Parashat Beshalach	והנה
+AEL-0000408	01	15	Beshalach 15	פרשת בשלח	Parashat Beshalach	ובזה
+AEL-0000409	01	16	Beshalach 16	פרשת בשלח	Parashat Beshalach	ובזה
+AEL-0000410	01	17	Beshalach 17	פרשת בשלח	Parashat Beshalach	והנה
+AEL-0000411	01	18	Beshalach 18	פרשת בשלח	Parashat Beshalach	ובזה
+AEL-0000412	01	19	Beshalach 19	פרשת בשלח	Parashat Beshalach	עזי וזמרת יה ויהי לי לישועה.
+AEL-0000413	01	20	Beshalach 20	פרשת בשלח	Parashat Beshalach	ה' איש מלחמה ה' שמו.
+AEL-0000414	01	1	Beshalach 21	הפטרת בשלח	Haftarah of Parashat Beshalach	אנכי לה' אנכי אשירה.
+AEL-0000415	01	2	Beshalach 22	הפטרת בשלח	Haftarah of Parashat Beshalach	עד שקמתי דבורה שקמתי אם בישראל.
+AEL-0000416	01	3	Beshalach 23	הפטרת בשלח	Haftarah of Parashat Beshalach	המתנדבים בעם ברכו ה'.
+AEL-0000417	01	4	Beshalach 24	הפטרת בשלח	Haftarah of Parashat Beshalach	עורי עורי דבורה עורי עורי דברי שיר קום ברק ושבה שביך בן אבינועם.
+AEL-0000418	01	5	Beshalach 25	הפטרת בשלח	Haftarah of Parashat Beshalach	אז ירד שריד לאדירים עם ה' ירד לי בגבורים.
+AEL-0000419	01	6	Beshalach 26	הפטרת בשלח	Haftarah of Parashat Beshalach	ושרי ביששכר עם דבורה ויששכר בן ברק בעמק שולח ברגליו.
+AEL-0000420	01	1	Yitro 1	פרשת יתרו	Parashat Yitro	כי אלהי אבי בעזרי ויצילני מחרב פרעה.
+AEL-0000421	01	2	Yitro 2	פרשת יתרו	Parashat Yitro	איתא
+AEL-0000422	01	3	Yitro 3	פרשת יתרו	Parashat Yitro	והנה
+AEL-0000423	01	4	Yitro 4	פרשת יתרו	Parashat Yitro	אנכי ה' אלהיך אשר הוצאתיך מארץ מצרים מבית עברים.
+AEL-0000424	01	5	Yitro 5	פרשת יתרו	Parashat Yitro	כי אנכי ה' אלהיך אל קנא פוקד עון אבות על בנים וכו'.
+AEL-0000425	01	6	Yitro 6	פרשת יתרו	Parashat Yitro	הרי
+AEL-0000426	01	7	Yitro 7	פרשת יתרו	Parashat Yitro	והנה
+AEL-0000427	01	8	Yitro 8	פרשת יתרו	Parashat Yitro	ואמנם
+AEL-0000428	01	9	Yitro 9	פרשת יתרו	Parashat Yitro	והנה
+AEL-0000429	01	10	Yitro 10	פרשת יתרו	Parashat Yitro	משא"כ
+AEL-0000430	01	11	Yitro 11	פרשת יתרו	Parashat Yitro	והנה
+AEL-0000431	01	12	Yitro 12	פרשת יתרו	Parashat Yitro	והשתא
+AEL-0000432	01	13	Yitro 13	פרשת יתרו	Parashat Yitro	והנה
+AEL-0000433	01	14	Yitro 14	פרשת יתרו	Parashat Yitro	והנה
+AEL-0000434	01	15	Yitro 15	פרשת יתרו	Parashat Yitro	ונמצא
+AEL-0000435	01	16	Yitro 16	פרשת יתרו	Parashat Yitro	ובזה
+AEL-0000436	01	17	Yitro 17	פרשת יתרו	Parashat Yitro	והנה
+AEL-0000437	01	18	Yitro 18	פרשת יתרו	Parashat Yitro	ודע
+AEL-0000438	01	19	Yitro 19	פרשת יתרו	Parashat Yitro	איך
+AEL-0000439	01	20	Yitro 20	פרשת יתרו	Parashat Yitro	והנה
+AEL-0000440	01	21	Yitro 21	פרשת יתרו	Parashat Yitro	ובזה
+AEL-0000441	01	22	Yitro 22	פרשת יתרו	Parashat Yitro	ונמצא
+AEL-0000442	01	23	Yitro 23	פרשת יתרו	Parashat Yitro	והנה
+AEL-0000443	01	24	Yitro 24	פרשת יתרו	Parashat Yitro	ועושה חסד לאלפים.
+AEL-0000444	01	25	Yitro 25	פרשת יתרו	Parashat Yitro	והנה
+AEL-0000445	01	26	Yitro 26	פרשת יתרו	Parashat Yitro	ובזה
+AEL-0000446	01	27	Yitro 27	פרשת יתרו	Parashat Yitro	או
+AEL-0000447	01	28	Yitro 28	פרשת יתרו	Parashat Yitro	או
+AEL-0000448	01	29	Yitro 29	פרשת יתרו	Parashat Yitro	או
+AEL-0000449	01	30	Yitro 30	פרשת יתרו	Parashat Yitro	והנה
+AEL-0000450	01	1	Yitro 31	הפטרת יתרו	Haftarah of Parashat Yitro	ועוד בה עשיריה.
+AEL-0000451	01	2	Yitro 32	הפטרת יתרו	Haftarah of Parashat Yitro	או
+AEL-0000452	01	3	Yitro 33	הפטרת יתרו	Haftarah of Parashat Yitro	או
+AEL-0000453	01	1	Mishpatim 1	פרשת משפטים	Parashat Mishpatim	ואלה המשפטים אשר תשים לפניהם.
+AEL-0000454	01	2	Mishpatim 2	פרשת משפטים	Parashat Mishpatim	וכי יפתח איש בור או כי יכרה איש בור ולא יכסנו ונפל שמה שור או חמור בעל הבור ישלם כסף ישיב לבעליו והמת יהיה לו.
+AEL-0000455	01	3	Mishpatim 3	פרשת משפטים	Parashat Mishpatim	ומכרו את השור החי וחצו את כספו וגם את המת יחצון.
+AEL-0000456	01	4	Mishpatim 4	פרשת משפטים	Parashat Mishpatim	והנה
+AEL-0000457	01	5	Mishpatim 5	פרשת משפטים	Parashat Mishpatim	או
+AEL-0000458	01	6	Mishpatim 6	פרשת משפטים	Parashat Mishpatim	כי יגנוב איש שור או שה וטבחו או מכרו חמשה בקר ישלם תחת השור וארבע צאן תחת השה.
+AEL-0000459	01	7	Mishpatim 7	פרשת משפטים	Parashat Mishpatim	והנה
+AEL-0000460	01	8	Mishpatim 8	פרשת משפטים	Parashat Mishpatim	ובזה
+AEL-0000461	01	9	Mishpatim 9	פרשת משפטים	Parashat Mishpatim	וגר לא תונה ולא תלחצנו כי גרים הייתם בארץ מצרים.
+AEL-0000462	01	10	Mishpatim 10	פרשת משפטים	Parashat Mishpatim	כל אלמנה ויתום לא תענון אם ענה תענה אותו כי אם צעוק יצעק אלי שמוע אשמע צעקתו
+AEL-0000463	01	11	Mishpatim 11	פרשת משפטים	Parashat Mishpatim	ושוחד לא תקח כי השוחד יעור פקחים ויסלף דברי צדיקים.
+AEL-0000464	01	12	Mishpatim 12	פרשת משפטים	Parashat Mishpatim	וגר לא תלחץ ואתם ידעתם את נפש הגר כי גרים הייתם בארץ מצרים.
+AEL-0000465	01	13	Mishpatim 13	פרשת משפטים	Parashat Mishpatim	והנה
+AEL-0000466	01	14	Mishpatim 14	פרשת משפטים	Parashat Mishpatim	והיה כי יצעק אלי ושמעתי כי חנון אני.
+AEL-0000467	01	15	Mishpatim 15	פרשת משפטים	Parashat Mishpatim	ובזה
+AEL-0000468	01	16	Mishpatim 16	פרשת משפטים	Parashat Mishpatim	או
+AEL-0000469	01	17	Mishpatim 17	פרשת משפטים	Parashat Mishpatim	או
+AEL-0000470	01	18	Mishpatim 18	פרשת משפטים	Parashat Mishpatim	ובזה
+AEL-0000471	01	19	Mishpatim 19	פרשת משפטים	Parashat Mishpatim	ואפשר
+AEL-0000472	01	20	Mishpatim 20	פרשת משפטים	Parashat Mishpatim	והנה
+AEL-0000473	01	21	Mishpatim 21	פרשת משפטים	Parashat Mishpatim	ובזה
+AEL-0000474	01	22	Mishpatim 22	פרשת משפטים	Parashat Mishpatim	ובזה
+AEL-0000475	01	23	Mishpatim 23	פרשת משפטים	Parashat Mishpatim	ובזה
+AEL-0000476	01	24	Mishpatim 24	פרשת משפטים	Parashat Mishpatim	והנה
+AEL-0000477	01	1	Terumah 1	פרשת תרומה	Parashat Terumah	ויקחו לי תרומה מאת כל איש אשר ידבנו לבו תקחו את תרומתי.
+AEL-0000478	01	2	Terumah 2	פרשת תרומה	Parashat Terumah	וזאת התרומה אשר תקחו מאתם זהב וכסף ונחשת.
+AEL-0000479	01	3	Terumah 3	פרשת תרומה	Parashat Terumah	שמן למאור בשמים לשמן השמחה ולקטורת הסמים.
+AEL-0000480	01	4	Terumah 4	פרשת תרומה	Parashat Terumah	והנה
+AEL-0000481	01	5	Terumah 5	פרשת תרומה	Parashat Terumah	הנה
+AEL-0000482	01	6	Terumah 6	פרשת תרומה	Parashat Terumah	איך
+AEL-0000483	01	7	Terumah 7	פרשת תרומה	Parashat Terumah	ועשו ארון עצי שטים אמתים וחצי ארכו ואמה וחצי רחבו ואמה וחצי קומתו וצפית אותו זהב טהור מבית ומחוץ תצפנו ועשית עליו זר זהב סביב.
+AEL-0000484	01	8	Terumah 8	פרשת תרומה	Parashat Terumah	או
+AEL-0000485	01	9	Terumah 9	פרשת תרומה	Parashat Terumah	ועשית מנורת זהב טהור וגו'.
+AEL-0000486	01	10	Terumah 10	פרשת תרומה	Parashat Terumah	ועשית את נרותיה שבעה והעלה את נרותיה והאיר על עבר פניה.
+AEL-0000487	01	11	Terumah 11	פרשת תרומה	Parashat Terumah	או
+AEL-0000488	01	12	Terumah 12	פרשת תרומה	Parashat Terumah	או
+AEL-0000489	01	13	Terumah 13	פרשת תרומה	Parashat Terumah	איתא
+AEL-0000490	01	14	Terumah 14	פרשת תרומה	Parashat Terumah	והנה
+AEL-0000491	01	1	Terumah 15	הפטרת תרומה	Haftarah of Parashat Terumah	ויעל המלך שלמה מס מכל ישראל ויהי המס שלשים אלף איש.
+AEL-0000492	01	2	Terumah 16	הפטרת תרומה	Haftarah of Parashat Terumah	ובזה
+AEL-0000493	01	3	Terumah 17	הפטרת תרומה	Haftarah of Parashat Terumah	והנה
+AEL-0000494	01	4	Terumah 18	הפטרת תרומה	Haftarah of Parashat Terumah	ושכנתי בתוך בני ישראל.
+AEL-0000495	01	5	Terumah 19	הפטרת תרומה	Haftarah of Parashat Terumah	או
+AEL-0000496	01	6	Terumah 20	הפטרת תרומה	Haftarah of Parashat Terumah	או
+AEL-0000497	01	1	Tetzaveh 1	פרשת תצוה	Parashat Tetzaveh	ואתה הקרב אליך את אהרן אחיך.
+AEL-0000498	01	2	Tetzaveh 2	פרשת תצוה	Parashat Tetzaveh	ואתה תדבר אל כל חכמי לב ועשו את בגדי אהרן לקדשו לכהנו לי.
+AEL-0000499	01	3	Tetzaveh 3	פרשת תצוה	Parashat Tetzaveh	והנה
+AEL-0000500	01	4	Tetzaveh 4	פרשת תצוה	Parashat Tetzaveh	ובזה
+AEL-0000501	01	5	Tetzaveh 5	פרשת תצוה	Parashat Tetzaveh	והנה
+AEL-0000502	01	6	Tetzaveh 6	פרשת תצוה	Parashat Tetzaveh	ויובן
+AEL-0000503	01	7	Tetzaveh 7	פרשת תצוה	Parashat Tetzaveh	או
+AEL-0000504	01	8	Tetzaveh 8	פרשת תצוה	Parashat Tetzaveh	וכפי
+AEL-0000505	01	9	Tetzaveh 9	פרשת תצוה	Parashat Tetzaveh	ונשוב
+AEL-0000506	01	10	Tetzaveh 10	פרשת תצוה	Parashat Tetzaveh	ועשית בגדי קודש לאהרן אחיך לכבוד ולתפארת.
+AEL-0000507	01	11	Tetzaveh 11	פרשת תצוה	Parashat Tetzaveh	והנה
+AEL-0000508	01	12	Tetzaveh 12	פרשת תצוה	Parashat Tetzaveh	שתי כתפות חוברות יהיה לו אל שני קצותיו וחובר.
+AEL-0000509	01	13	Tetzaveh 13	פרשת תצוה	Parashat Tetzaveh	וחשב אפודתו אשר עליו כמעשהו ממנו יהיה.
+AEL-0000510	01	14	Tetzaveh 14	פרשת תצוה	Parashat Tetzaveh	או
+AEL-0000511	01	15	Tetzaveh 15	פרשת תצוה	Parashat Tetzaveh	והיה פי ראשו בתוכו שפה יהיה לפיו סביב.
+AEL-0000512	01	16	Tetzaveh 16	פרשת תצוה	Parashat Tetzaveh	ונמצא
+AEL-0000513	01	1	Ki Tisa 1	פרשת כי תשא	Parashat Ki Tisa	כי תשא את ראש בני ישראל.
+AEL-0000514	01	2	Ki Tisa 2	פרשת כי תשא	Parashat Ki Tisa	ונתנו איש כופר נפשו לה' בפקוד אותם ולא יהיה בהם נגף בפקוד אותם.
+AEL-0000515	01	3	Ki Tisa 3	פרשת כי תשא	Parashat Ki Tisa	והנה
+AEL-0000516	01	4	Ki Tisa 4	פרשת כי תשא	Parashat Ki Tisa	והשתא
+AEL-0000517	01	5	Ki Tisa 5	פרשת כי תשא	Parashat Ki Tisa	והנה
+AEL-0000518	01	6	Ki Tisa 6	פרשת כי תשא	Parashat Ki Tisa	והנה
+AEL-0000519	01	7	Ki Tisa 7	פרשת כי תשא	Parashat Ki Tisa	ויאמר ה' אל משה ראיתי את העם הזה והנה עם קשה עורף הוא ועתה הניחה לי ויחר אפי בהם ואכלם ואעשה אותך לגוי גדול.
+AEL-0000520	01	8	Ki Tisa 8	פרשת כי תשא	Parashat Ki Tisa	והנה
+AEL-0000521	01	9	Ki Tisa 9	פרשת כי תשא	Parashat Ki Tisa	ואחרי
+AEL-0000522	01	10	Ki Tisa 10	פרשת כי תשא	Parashat Ki Tisa	או
+AEL-0000523	01	11	Ki Tisa 11	פרשת כי תשא	Parashat Ki Tisa	ויחל משה את פני ה' אלהיו ויאמר למה ה' יחרה אפך בעמך וגו'.
+AEL-0000524	01	12	Ki Tisa 12	פרשת כי תשא	Parashat Ki Tisa	ואמנם
+AEL-0000525	01	13	Ki Tisa 13	פרשת כי תשא	Parashat Ki Tisa	ובמדרש
+AEL-0000526	01	14	Ki Tisa 14	פרשת כי תשא	Parashat Ki Tisa	זכור לאברהם ליצחק ולישראל עבדיך אשר נשבעת להם בך ותדבר אליהם ארבה את זרעכם ככוכבי השמים ואת הארץ הזאת אשר אמרתי אתן לזרעכם ונחלו לעולם.
+AEL-0000527	01	15	Ki Tisa 15	פרשת כי תשא	Parashat Ki Tisa	ויאמר משה אל אהרן מה עשה לך העם הזה כי הבאת עליו חטאה גדולה ויאמר אהרן אל יחר אף אדוני אתה ידעת את העם כי ברע הוא.
+AEL-0000528	01	16	Ki Tisa 16	פרשת כי תשא	Parashat Ki Tisa	או
+AEL-0000529	01	17	Ki Tisa 17	פרשת כי תשא	Parashat Ki Tisa	או
+AEL-0000530	01	18	Ki Tisa 18	פרשת כי תשא	Parashat Ki Tisa	או
+AEL-0000531	01	19	Ki Tisa 19	פרשת כי תשא	Parashat Ki Tisa	או
+AEL-0000532	01	20	Ki Tisa 20	פרשת כי תשא	Parashat Ki Tisa	ויאמר משה מלאו ידכם היום לה' וכו' ולתת עליכם היום ברכה.
+AEL-0000533	01	1	Ki Tisa 21	הפטרת כי תשא	Haftarah of Parashat Ki Tisa	ויהי בצהרים ויהתל בהם אליהו ויאמר קראו בקול גדול כי אלהים הוא כי שיח וכי שיג לו וכי דרך לו אולי ישן הוא ויקץ.
+AEL-0000534	01	2	Ki Tisa 22	הפטרת כי תשא	Haftarah of Parashat Ki Tisa	ומה
+AEL-0000535	01	3	Ki Tisa 23	הפטרת כי תשא	Haftarah of Parashat Ki Tisa	ומה
+AEL-0000536	01	4	Ki Tisa 24	הפטרת כי תשא	Haftarah of Parashat Ki Tisa	והנה
+AEL-0000537	01	5	Ki Tisa 25	הפטרת כי תשא	Haftarah of Parashat Ki Tisa	ועוד
+AEL-0000538	01	6	Ki Tisa 26	הפטרת כי תשא	Haftarah of Parashat Ki Tisa	ויאמר אליהו לכל העם גשו אלי וגו'.
+AEL-0000539	01	7	Ki Tisa 27	הפטרת כי תשא	Haftarah of Parashat Ki Tisa	ובזה
+AEL-0000540	01	8	Ki Tisa 28	הפטרת כי תשא	Haftarah of Parashat Ki Tisa	או
+AEL-0000541	01	9	Ki Tisa 29	הפטרת כי תשא	Haftarah of Parashat Ki Tisa	ויקח אליהו שתים עשרה אבנים כמספר שבטי בני יעקב אשר היה דבר ה' אליו לאמר ישראל יהיה שמך.
+AEL-0000542	01	10	Ki Tisa 30	הפטרת כי תשא	Haftarah of Parashat Ki Tisa	ויעש תעלה כבית סאתים זרע סביב למזבח.
+AEL-0000543	01	11	Ki Tisa 31	הפטרת כי תשא	Haftarah of Parashat Ki Tisa	ויאמר מלאו ארבעה כרים מים ויצקו על העולה ועל העצים ויאמר שנו וישנו ויאמר שלשו וישלשו.
+AEL-0000544	01	12	Ki Tisa 32	הפטרת כי תשא	Haftarah of Parashat Ki Tisa	ויהי בעלות המנחה ויגש אליהו הנביא ויאמר ה' אלהי אברהם יצחק וישראל
+AEL-0000545	01	13	Ki Tisa 33	הפטרת כי תשא	Haftarah of Parashat Ki Tisa	ענני ה' ענני וידעו העם הזה.
+AEL-0000546	01	14	Ki Tisa 34	הפטרת כי תשא	Haftarah of Parashat Ki Tisa	ואתה הסבות את לבם אחורנית.
+AEL-0000547	01	15	Ki Tisa 35	הפטרת כי תשא	Haftarah of Parashat Ki Tisa	ותפול אש ה' ותאכל את העולה וכו' ואת המים אשר בתעלה לחכה וירא כל העם וכו' ויאמרו ה' הוא האלהים ה' הוא האלהים.
+AEL-0000548	01	1	Vayakhel 1	פרשת ויקהל	Parashat Vayakhel	וביום השביעי יהיה לכם קדש שבת שבתון לה'.
+AEL-0000549	01	2	Vayakhel 2	פרשת ויקהל	Parashat Vayakhel	או
+AEL-0000550	01	3	Vayakhel 3	פרשת ויקהל	Parashat Vayakhel	או
+AEL-0000551	01	4	Vayakhel 4	פרשת ויקהל	Parashat Vayakhel	ובזה
+AEL-0000552	01	5	Vayakhel 5	פרשת ויקהל	Parashat Vayakhel	ובזה
+AEL-0000553	01	6	Vayakhel 6	פרשת ויקהל	Parashat Vayakhel	או
+AEL-0000554	01	7	Vayakhel 7	פרשת ויקהל	Parashat Vayakhel	או
+AEL-0000555	01	8	Vayakhel 8	פרשת ויקהל	Parashat Vayakhel	ויבואו כל איש אשר נשאו לבו וכל אשר נדבה רוחו אותו הביאו את תרומת ה' וגו'.
+AEL-0000556	01	9	Vayakhel 9	פרשת ויקהל	Parashat Vayakhel	נמצא
+AEL-0000557	01	10	Vayakhel 10	פרשת ויקהל	Parashat Vayakhel	או
+AEL-0000558	01	11	Vayakhel 11	פרשת ויקהל	Parashat Vayakhel	והנה
+AEL-0000559	01	12	Vayakhel 12	פרשת ויקהל	Parashat Vayakhel	והנה
+AEL-0000560	01	13	Vayakhel 13	פרשת ויקהל	Parashat Vayakhel	והנה
+AEL-0000561	01	14	Vayakhel 14	פרשת ויקהל	Parashat Vayakhel	והנה
+AEL-0000562	01	15	Vayakhel 15	פרשת ויקהל	Parashat Vayakhel	כל מרים תרומת כסף ונחושת הביאו את תרומת ה' וכל אשר נמצא אתו עצי שטים לכל מלאכת העבודה הביאו.
+AEL-0000563	01	16	Vayakhel 16	פרשת ויקהל	Parashat Vayakhel	וכל אשה חכמת לב בידיה טוו וגו'.
+AEL-0000564	01	17	Vayakhel 17	פרשת ויקהל	Parashat Vayakhel	והנה
+AEL-0000565	01	18	Vayakhel 18	פרשת ויקהל	Parashat Vayakhel	או
+AEL-0000566	01	19	Vayakhel 19	פרשת ויקהל	Parashat Vayakhel	והמלאכה היתה דים וכו'.
+AEL-0000567	01	1	Vayakhel 20	הפטרת ויקהל	Haftarah of Parashat Vayakhel	ויקם את העמוד הימני ויקרא את שמו יכין ויקם את העמוד השמאלי ויקרא את שמו בועז.
+AEL-0000568	01	2	Vayakhel 21	הפטרת ויקהל	Haftarah of Parashat Vayakhel	או
+AEL-0000569	01	1	Pekudei 1	פרשת פקודי	Parashat Pekudei	ואלה פקודי המשכן משכן העדות.
+AEL-0000570	01	2	Pekudei 2	פרשת פקודי	Parashat Pekudei	והנה
+AEL-0000571	01	3	Pekudei 3	פרשת פקודי	Parashat Pekudei	ונמצא
+AEL-0000572	02	1	Vayikra 1	פרשת ויקרא	Parashat Vayikra	אדם כי יקריב.
+AEL-0000573	02	2	Vayikra 2	פרשת ויקרא	Parashat Vayikra	או
+AEL-0000574	02	3	Vayikra 3	פרשת ויקרא	Parashat Vayikra	נמצינו
+AEL-0000575	02	4	Vayikra 4	פרשת ויקרא	Parashat Vayikra	או
+AEL-0000576	02	5	Vayikra 5	פרשת ויקרא	Parashat Vayikra	ואם מן העוף עולה קרבנו לה' והקריב מן התורים או מן בני היונה את קרבנו והקריבו הכהן אל המזבח ומלק את ראשו והקטיר המזבחה ונמצה דמו על קיר המזבח והסיר את מדאתו בנוצתה והשליך אותה אצל המזבח קדמה אל מקום הדשן.
+AEL-0000577	02	6	Vayikra 6	פרשת ויקרא	Parashat Vayikra	והנה
+AEL-0000578	02	7	Vayikra 7	פרשת ויקרא	Parashat Vayikra	והנה
+AEL-0000579	02	8	Vayikra 8	פרשת ויקרא	Parashat Vayikra	ונפש כי תקריב קרבן מנחה לה' סלת יהיה קרבנו ויצק עליה שמן ונתן עליה לבונה.
+AEL-0000580	02	9	Vayikra 9	פרשת ויקרא	Parashat Vayikra	נפש כי תחטא ומעלה מעל בה' וכחש בעמיתו בפקדון או בתשומת יד או בגזל או עשק את עמיתו או מצא אבידה וכו' ונשבע על שקר וכו'.
+AEL-0000581	02	10	Vayikra 10	פרשת ויקרא	Parashat Vayikra	והיה כי יחטא ואשם והשיב את הגזלה אשר גזל או את העושק אשר עשק או את הפקדון אשר הפקד אתו או את האבדה אשר מצא או מכל אשר ישבע עליו לשקר ושלם אותו בראשו וחמשתיו יוסף עליו לאשר הוא לו יתננו ביום אשמתו.
+AEL-0000582	02	11	Vayikra 11	פרשת ויקרא	Parashat Vayikra	והנה
+AEL-0000583	02	12	Vayikra 12	פרשת ויקרא	Parashat Vayikra	או
+AEL-0000584	02	13	Vayikra 13	פרשת ויקרא	Parashat Vayikra	ובזה
+AEL-0000585	02	14	Vayikra 14	פרשת ויקרא	Parashat Vayikra	או
+AEL-0000586	02	1	Vayikra 15	הפטרת ויקרא	Haftarah of Parashat Vayikra	לא הבאת לי שה עולותיך וזבחיך לא כבדתני לא העבדתיך במנחה ולא הוגעתיך בלבונה. לא קנית לי בכסף קנה וחלב זבחיך לא הרויתני אך העבדתני בחטאתיך הוגעתני בעונותיך. אנכי אנכי הוא מוחה פשעיך למעני וחטאתיך לא אזכור. הזכירני נשפטה יחד ספר אתה למען תצדק. אביך הראשון חטא ומליציך פשעו בי. ואחלל שרי קדש ואתנה לחרם יעקב וישראל לגדופים. ועתה שמע יעקב עברי וישראל בחרתי בו. כה אמר ה' עושך ויוצרך מבטן יעזרך אל תירא עבדי יעקב וישורון בחרתי בו. כי אצק מים על צמא ונוזלים על יבשה אצק רוחי על זרעך וברכתי על צאצאיך.
+AEL-0000587	02	2	Vayikra 16	הפטרת ויקרא	Haftarah of Parashat Vayikra	ואם
+AEL-0000588	02	3	Vayikra 17	הפטרת ויקרא	Haftarah of Parashat Vayikra	או
+AEL-0000589	02	4	Vayikra 18	הפטרת ויקרא	Haftarah of Parashat Vayikra	וצמחו כבן חציר כערבים על יבלי מים.
+AEL-0000590	02	5	Vayikra 19	הפטרת ויקרא	Haftarah of Parashat Vayikra	זה יאמר לה' אני וזה יקרא בשם יעקב וזה יכתוב ידו לה' ובשם ישראל יכנה.
+AEL-0000591	02	6	Vayikra 20	הפטרת ויקרא	Haftarah of Parashat Vayikra	ובזה
+AEL-0000592	02	7	Vayikra 21	הפטרת ויקרא	Haftarah of Parashat Vayikra	או
+AEL-0000593	02	1	Tzav 1	פרשת צו	Parashat Tzav	זאת תורת העולה היא העולה.
+AEL-0000594	02	2	Tzav 2	פרשת צו	Parashat Tzav	ולז"א
+AEL-0000595	02	3	Tzav 3	פרשת צו	Parashat Tzav	או
+AEL-0000596	02	4	Tzav 4	פרשת צו	Parashat Tzav	זאת התורה לעולה למנחה ולחטאת ולאשם ולמלואים ולזבח השלמים.
+AEL-0000597	02	5	Tzav 5	פרשת צו	Parashat Tzav	כאשר עשה ביום הזה צוה ה' לעשות לכפר עליכם.
+AEL-0000598	02	1	Shmini 1	פרשת שמיני	Parashat Shmini	זה הדבר אשר צוה ה' תעשו וירא אליכם כבוד ה'.
+AEL-0000599	02	2	Shmini 2	פרשת שמיני	Parashat Shmini	המורם
+AEL-0000600	02	3	Shmini 3	פרשת שמיני	Parashat Shmini	ויאמר משה אל אהרן קרב אל המזבח.
+AEL-0000601	02	4	Shmini 4	פרשת שמיני	Parashat Shmini	או
+AEL-0000602	02	5	Shmini 5	פרשת שמיני	Parashat Shmini	להבדיל בין הטמא ובין הטהור ובין החיה הנאכלת ובין החיה אשר לא תאכל.
+AEL-0000603	02	1	Tazria 1	פרשת תזריע	Parashat Tazria	אשה כי תזדיע וילדה זכר.
+AEL-0000604	02	2	Tazria 2	פרשת תזריע	Parashat Tazria	והנה
+AEL-0000605	02	3	Tazria 3	פרשת תזריע	Parashat Tazria	איך
+AEL-0000606	02	4	Tazria 4	פרשת תזריע	Parashat Tazria	והשתא
+AEL-0000607	02	5	Tazria 5	פרשת תזריע	Parashat Tazria	או
+AEL-0000608	02	6	Tazria 6	פרשת תזריע	Parashat Tazria	והנה
+AEL-0000609	02	7	Tazria 7	פרשת תזריע	Parashat Tazria	או
+AEL-0000610	02	8	Tazria 8	פרשת תזריע	Parashat Tazria	הרי
+AEL-0000611	02	9	Tazria 9	פרשת תזריע	Parashat Tazria	והנה
+AEL-0000612	02	10	Tazria 10	פרשת תזריע	Parashat Tazria	ובזה
+AEL-0000613	02	11	Tazria 11	פרשת תזריע	Parashat Tazria	מעתה
+AEL-0000614	02	1	Metzora 1	פרשת מצורע	Parashat Metzora	וצוה הכהן ולקח למטהר שני צפרים חיות טהורות ועץ ארז ושני תולעת ואזוב.
+AEL-0000615	02	2	Metzora 2	פרשת מצורע	Parashat Metzora	או
+AEL-0000616	02	3	Metzora 3	פרשת מצורע	Parashat Metzora	ובזה
+AEL-0000617	02	4	Metzora 4	פרשת מצורע	Parashat Metzora	או
+AEL-0000618	02	5	Metzora 5	פרשת מצורע	Parashat Metzora	ויובן
+AEL-0000619	02	6	Metzora 6	פרשת מצורע	Parashat Metzora	או
+AEL-0000620	02	7	Metzora 7	פרשת מצורע	Parashat Metzora	ובזה
+AEL-0000621	02	8	Metzora 8	פרשת מצורע	Parashat Metzora	והנה
+AEL-0000622	02	9	Metzora 9	פרשת מצורע	Parashat Metzora	והנה
+AEL-0000623	02	10	Metzora 10	פרשת מצורע	Parashat Metzora	ובזה
+AEL-0000624	02	11	Metzora 11	פרשת מצורע	Parashat Metzora	והנה
+AEL-0000625	02	12	Metzora 12	פרשת מצורע	Parashat Metzora	ובזה
+AEL-0000626	02	13	Metzora 13	פרשת מצורע	Parashat Metzora	והנה
+AEL-0000627	02	14	Metzora 14	פרשת מצורע	Parashat Metzora	ונמצא
+AEL-0000628	02	15	Metzora 15	פרשת מצורע	Parashat Metzora	ובזה
+AEL-0000629	02	16	Metzora 16	פרשת מצורע	Parashat Metzora	והנה
+AEL-0000630	02	17	Metzora 17	פרשת מצורע	Parashat Metzora	והנה
+AEL-0000631	02	18	Metzora 18	פרשת מצורע	Parashat Metzora	בקש
+AEL-0000632	02	1	Achrei Mot 1	פרשת אחרי מות	Parashat Achrei Mot	בזאת יבא אהרן אל הקדש בפר בן בקר לחטאת ואיל לעולה.
+AEL-0000633	02	2	Achrei Mot 2	פרשת אחרי מות	Parashat Achrei Mot	או
+AEL-0000634	02	3	Achrei Mot 3	פרשת אחרי מות	Parashat Achrei Mot	כי ביום הזה יכפר עליכם.
+AEL-0000635	02	1	Kedoshim 1	פרשת קדושים	Parashat Kedoshim	לא תשנא את אחיך בלבבך הוכח תוכיח את עמיתך ולא תשא עליו חטא.
+AEL-0000636	02	2	Kedoshim 2	פרשת קדושים	Parashat Kedoshim	ובזה
+AEL-0000637	02	3	Kedoshim 3	פרשת קדושים	Parashat Kedoshim	וכי יגור אתך גר בארצכם לא תונו אותו כאזרח מכם יהיה לכם הגר הגר אתכם ואהבת לו כמוך כי גרים הייתם בארץ מצרים אני ה' אלהיכם.
+AEL-0000638	02	4	Kedoshim 4	פרשת קדושים	Parashat Kedoshim	והנה
+AEL-0000639	02	5	Kedoshim 5	פרשת קדושים	Parashat Kedoshim	ובזה
+AEL-0000640	02	6	Kedoshim 6	פרשת קדושים	Parashat Kedoshim	ובזה
+AEL-0000641	02	7	Kedoshim 7	פרשת קדושים	Parashat Kedoshim	ובזה
+AEL-0000642	02	8	Kedoshim 8	פרשת קדושים	Parashat Kedoshim	מפני שיבה תקום והדרת פני זקן.
+AEL-0000643	02	9	Kedoshim 9	פרשת קדושים	Parashat Kedoshim	או
+AEL-0000644	02	10	Kedoshim 10	פרשת קדושים	Parashat Kedoshim	או
+AEL-0000645	02	11	Kedoshim 11	פרשת קדושים	Parashat Kedoshim	או
+AEL-0000646	02	12	Kedoshim 12	פרשת קדושים	Parashat Kedoshim	והתקדשתם והייתם קדושים אני ה' אלהיכם.
+AEL-0000647	02	1	Emor 1	פרשת אמור	Parashat Emor	אמור אל הכהנים בני אהרן.
+AEL-0000648	02	2	Emor 2	פרשת אמור	Parashat Emor	וא"כ
+AEL-0000649	02	3	Emor 3	פרשת אמור	Parashat Emor	ובזה
+AEL-0000650	02	4	Emor 4	פרשת אמור	Parashat Emor	או
+AEL-0000651	02	5	Emor 5	פרשת אמור	Parashat Emor	ונמצא
+AEL-0000652	02	6	Emor 6	פרשת אמור	Parashat Emor	והנה
+AEL-0000653	02	7	Emor 7	פרשת אמור	Parashat Emor	והנה
+AEL-0000654	02	8	Emor 8	פרשת אמור	Parashat Emor	ובזה
+AEL-0000655	02	9	Emor 9	פרשת אמור	Parashat Emor	ובזה
+AEL-0000656	02	10	Emor 10	פרשת אמור	Parashat Emor	או
+AEL-0000657	02	11	Emor 11	פרשת אמור	Parashat Emor	ואמנם
+AEL-0000658	02	12	Emor 12	פרשת אמור	Parashat Emor	איך
+AEL-0000659	02	13	Emor 13	פרשת אמור	Parashat Emor	והנה
+AEL-0000660	02	14	Emor 14	פרשת אמור	Parashat Emor	והנה
+AEL-0000661	02	15	Emor 15	פרשת אמור	Parashat Emor	והנה
+AEL-0000662	02	16	Emor 16	פרשת אמור	Parashat Emor	גם
+AEL-0000663	02	17	Emor 17	פרשת אמור	Parashat Emor	ובזה
+AEL-0000664	02	18	Emor 18	פרשת אמור	Parashat Emor	או
+AEL-0000665	02	19	Emor 19	פרשת אמור	Parashat Emor	או
+AEL-0000666	02	20	Emor 20	פרשת אמור	Parashat Emor	או
+AEL-0000667	02	21	Emor 21	פרשת אמור	Parashat Emor	או
+AEL-0000668	02	22	Emor 22	פרשת אמור	Parashat Emor	או
+AEL-0000669	02	23	Emor 23	פרשת אמור	Parashat Emor	או
+AEL-0000670	02	24	Emor 24	פרשת אמור	Parashat Emor	והנה
+AEL-0000671	02	25	Emor 25	פרשת אמור	Parashat Emor	ובזה
+AEL-0000672	02	26	Emor 26	פרשת אמור	Parashat Emor	ובזה
+AEL-0000673	02	1	Behar 1	פרשת בהר	Parashat Behar	ועשיתם את חקתי ואת משפטי תשמרו ועשיתם אותם וישבתם על הארץ לבטח.
+AEL-0000674	02	2	Behar 2	פרשת בהר	Parashat Behar	ובכל ארץ אחוזתכם גאולה תתנו לארץ.
+AEL-0000675	02	3	Behar 3	פרשת בהר	Parashat Behar	או
+AEL-0000676	02	4	Behar 4	פרשת בהר	Parashat Behar	וכי ימוך אחיך ונמכר לך לא תעבוד בו עבודת עבד כשכיר כתושב יהיה עמך עד שנת היובל יעבוד עמך ויצא מעמך הוא ובניו עמו ושב אל משפחתו ואל אחוזת אבותיו ישוב כי עבדי הם אשר הוצאתי אותם מארץ מצרים לא ימכרו ממכרת עבד.
+AEL-0000677	02	5	Behar 5	פרשת בהר	Parashat Behar	המורם
+AEL-0000678	02	6	Behar 6	פרשת בהר	Parashat Behar	והנה
+AEL-0000679	02	1	Bechukotai 1	פרשת בחוקתי	Parashat Bechukotai	אם בחקתי תלכו ואת מצותי תשמרו ועשיתם אותם ונתתי גשמיכם בעתם.
+AEL-0000680	02	2	Bechukotai 2	פרשת בחוקתי	Parashat Bechukotai	או
+AEL-0000681	02	3	Bechukotai 3	פרשת בחוקתי	Parashat Bechukotai	ויובן
+AEL-0000682	02	4	Bechukotai 4	פרשת בחוקתי	Parashat Bechukotai	ואפשר
+AEL-0000683	02	5	Bechukotai 5	פרשת בחוקתי	Parashat Bechukotai	והתהלכתי בתוככם והייתי לכם לאלהים ואתם תהיו לי לעם.
+AEL-0000684	02	6	Bechukotai 6	פרשת בחוקתי	Parashat Bechukotai	או
+AEL-0000685	02	7	Bechukotai 7	פרשת בחוקתי	Parashat Bechukotai	אני ה' אלהיכם אשר הוצאתי אתכם מארץ מצרים מהיות להם עבדים.
+AEL-0000686	02	8	Bechukotai 8	פרשת בחוקתי	Parashat Bechukotai	אלה החוקים והמשפטים והתורות אשר נתן ה' בינו ובין בני ישראל בהר סיני ביד משה.
+AEL-0000687	02	9	Bechukotai 9	פרשת בחוקתי	Parashat Bechukotai	והנה
+AEL-0000688	02	10	Bechukotai 10	פרשת בחוקתי	Parashat Bechukotai	או
+AEL-0000689	02	11	Bechukotai 11	פרשת בחוקתי	Parashat Bechukotai	איש כי יפליא נדר בערכך נפשות לה' והיה ערכך הזכר מבן עשרים שנה וכו'.
+AEL-0000690	02	12	Bechukotai 12	פרשת בחוקתי	Parashat Bechukotai	הנה
+AEL-0000691	02	13	Bechukotai 13	פרשת בחוקתי	Parashat Bechukotai	או
+AEL-0000692	02	14	Bechukotai 14	פרשת בחוקתי	Parashat Bechukotai	או
+AEL-0000693	02	15	Bechukotai 15	פרשת בחוקתי	Parashat Bechukotai	והנה
+AEL-0000694	02	16	Bechukotai 16	פרשת בחוקתי	Parashat Bechukotai	והנה
+AEL-0000695	02	17	Bechukotai 17	פרשת בחוקתי	Parashat Bechukotai	ואם מך הוא מערכך והעמידו לפני הכהן.
+AEL-0000696	02	18	Bechukotai 18	פרשת בחוקתי	Parashat Bechukotai	לא יבקר בין טוב לרע ולא ימירנו ואם המר ימירנו והיה הוא ותמורתו יהיה קדש לא יגאל.
+AEL-0000697	02	19	Bechukotai 19	פרשת בחוקתי	Parashat Bechukotai	או
+AEL-0000698	02	20	Bechukotai 20	פרשת בחוקתי	Parashat Bechukotai	ועוד
+AEL-0000699	02	21	Bechukotai 21	פרשת בחוקתי	Parashat Bechukotai	והנה
+AEL-0000700	02	22	Bechukotai 22	פרשת בחוקתי	Parashat Bechukotai	והנה
+AEL-0000701	02	23	Bechukotai 23	פרשת בחוקתי	Parashat Bechukotai	ובזה
+AEL-0000702	02	24	Bechukotai 24	פרשת בחוקתי	Parashat Bechukotai	ובזה
+AEL-0000703	02	25	Bechukotai 25	פרשת בחוקתי	Parashat Bechukotai	ובזה
+AEL-0000704	02	26	Bechukotai 26	פרשת בחוקתי	Parashat Bechukotai	ובזה
+AEL-0000705	02	27	Bechukotai 27	פרשת בחוקתי	Parashat Bechukotai	והנה
+AEL-0000706	02	28	Bechukotai 28	פרשת בחוקתי	Parashat Bechukotai	והשתא
+AEL-0000707	02	29	Bechukotai 29	פרשת בחוקתי	Parashat Bechukotai	והנה
+AEL-0000708	02	30	Bechukotai 30	פרשת בחוקתי	Parashat Bechukotai	ואפשר
+AEL-0000709	02	1	Bamidbar 1	פרשת במדבר	Parashat Bamidbar	מבן עשרים שנה ומעלה כל יצא צבא בישראל תפקדו אותם לצבאותם אתה ואהרן ואתכם יהיו איש איש למטה.
+AEL-0000710	02	2	Bamidbar 2	פרשת במדבר	Parashat Bamidbar	והנה
+AEL-0000711	02	3	Bamidbar 3	פרשת במדבר	Parashat Bamidbar	ובזה
+AEL-0000712	02	4	Bamidbar 4	פרשת במדבר	Parashat Bamidbar	והנה
+AEL-0000713	02	5	Bamidbar 5	פרשת במדבר	Parashat Bamidbar	ובזה
+AEL-0000714	02	6	Bamidbar 6	פרשת במדבר	Parashat Bamidbar	איש על דגלו באותות לבית אבותם יחנו בני ישראל מנגד סביב לאוהל מועד יחנו.
+AEL-0000715	02	7	Bamidbar 7	פרשת במדבר	Parashat Bamidbar	או
+AEL-0000716	02	8	Bamidbar 8	פרשת במדבר	Parashat Bamidbar	והנה
+AEL-0000717	02	9	Bamidbar 9	פרשת במדבר	Parashat Bamidbar	ואפשר
+AEL-0000718	02	1	Bamidbar 10	הפטרת במדבר	Haftarah of Parashat Bamidbar	וארשתיך לי באמונה וידעת את ה'.
+AEL-0000719	02	2	Bamidbar 11	הפטרת במדבר	Haftarah of Parashat Bamidbar	או
+AEL-0000720	02	1	Nasso 1	פרשת נשא	Parashat Nasso	נשא את ראש בני גרשון גם הם למשפחותם לבית אבותם.
+AEL-0000721	02	2	Nasso 2	פרשת נשא	Parashat Nasso	דבר אל אהרן ואל בניו לאמר כה תברכו את בני ישראל אמור להם.
+AEL-0000722	02	3	Nasso 3	פרשת נשא	Parashat Nasso	והנה
+AEL-0000723	02	4	Nasso 4	פרשת נשא	Parashat Nasso	ואפשר
+AEL-0000724	02	5	Nasso 5	פרשת נשא	Parashat Nasso	והנה
+AEL-0000725	02	6	Nasso 6	פרשת נשא	Parashat Nasso	ובזה
+AEL-0000726	02	7	Nasso 7	פרשת נשא	Parashat Nasso	יאר ה' פניו אליך ויחנך.
+AEL-0000727	02	8	Nasso 8	פרשת נשא	Parashat Nasso	עוד
+AEL-0000728	02	9	Nasso 9	פרשת נשא	Parashat Nasso	גם
+AEL-0000729	02	10	Nasso 10	פרשת נשא	Parashat Nasso	ישא ה' פניו אליך.
+AEL-0000730	02	1	Nasso 11	הפטרת נשא	Haftarah of Parashat Nasso	ותלד האשה בן ותקרא את שמו שמשון ויגדל הנער ויברכהו ה'.
+AEL-0000731	02	2	Nasso 12	הפטרת נשא	Haftarah of Parashat Nasso	ובזה
+AEL-0000732	02	1	Beha'alotcha 1	פרשת בהעלותך	Parashat Beha'alotcha	בהעלותך את הנרות אל מול פני המנורה יאירו שבעת הנרות.
+AEL-0000733	02	2	Beha'alotcha 2	פרשת בהעלותך	Parashat Beha'alotcha	ויאמר אל נא תעזוב אותנו כי על כן ידעת חנותינו במדבר והיית לנו לעינים.
+AEL-0000734	02	3	Beha'alotcha 3	פרשת בהעלותך	Parashat Beha'alotcha	וא"כ
+AEL-0000735	02	4	Beha'alotcha 4	פרשת בהעלותך	Parashat Beha'alotcha	או
+AEL-0000736	02	5	Beha'alotcha 5	פרשת בהעלותך	Parashat Beha'alotcha	והיה כי תלך עמנו והיה הטובה הוא אשר יטיב ה' עמנו והטבנו לך.
+AEL-0000737	02	6	Beha'alotcha 6	פרשת בהעלותך	Parashat Beha'alotcha	ובנחה יאמר שובה ה' רבבות אלפי ישראל.
+AEL-0000738	02	7	Beha'alotcha 7	פרשת בהעלותך	Parashat Beha'alotcha	זכרנו את הדגה אשר נאכל במצרים חנם וכו' ועתה נפשנו יבשה אין כל בלתי אל המן עינינו.
+AEL-0000739	02	8	Beha'alotcha 8	פרשת בהעלותך	Parashat Beha'alotcha	והנה
+AEL-0000740	02	9	Beha'alotcha 9	פרשת בהעלותך	Parashat Beha'alotcha	ובזה
+AEL-0000741	02	10	Beha'alotcha 10	פרשת בהעלותך	Parashat Beha'alotcha	או
+AEL-0000742	02	11	Beha'alotcha 11	פרשת בהעלותך	Parashat Beha'alotcha	ובילקוט
+AEL-0000743	02	12	Beha'alotcha 12	פרשת בהעלותך	Parashat Beha'alotcha	או
+AEL-0000744	02	13	Beha'alotcha 13	פרשת בהעלותך	Parashat Beha'alotcha	ואם ככה את עושה לי הרגני נא הרוג.
+AEL-0000745	02	14	Beha'alotcha 14	פרשת בהעלותך	Parashat Beha'alotcha	האנכי הריתי את כל העם הזה האנכי ילדתיהו כי תאמר אלי שאהו בחיקך כאשר ישא האומן את היונק על האדמה אשר נשבעת לאבותיו.
+AEL-0000746	02	15	Beha'alotcha 15	פרשת בהעלותך	Parashat Beha'alotcha	הצאן ובקר ישחט להם ומצא להם אם את כל דגי הים יאסף להם ומצא להם ויאמר ה' אל משה היד ה' תקצר עתה תראה היקרך דברי אם לא.
+AEL-0000747	02	16	Beha'alotcha 16	פרשת בהעלותך	Parashat Beha'alotcha	או
+AEL-0000748	02	17	Beha'alotcha 17	פרשת בהעלותך	Parashat Beha'alotcha	ויאמרו הרק אך במשה דבר ה' וגו'.
+AEL-0000749	02	18	Beha'alotcha 18	פרשת בהעלותך	Parashat Beha'alotcha	נמצינו
+AEL-0000750	02	19	Beha'alotcha 19	פרשת בהעלותך	Parashat Beha'alotcha	ובזה
+AEL-0000751	02	20	Beha'alotcha 20	פרשת בהעלותך	Parashat Beha'alotcha	ובזה
+AEL-0000752	02	21	Beha'alotcha 21	פרשת בהעלותך	Parashat Beha'alotcha	והאיש משה עניו מאד מכל האדם אשר על פני האדמה.
+AEL-0000753	02	22	Beha'alotcha 22	פרשת בהעלותך	Parashat Beha'alotcha	פה אל פה אדבר בו.
+AEL-0000754	02	1	Beha'alotcha 23	הפטרת בהעלותך	Haftarah of Parashat Beha'alotcha	רני ושמחי בת ציון כי הנני בא ושכנתי בתוכך נאם ה' ונלוו גוים רבים אל ה' ביום ההוא והיו לי לעם וגו'.
+AEL-0000755	02	2	Beha'alotcha 24	הפטרת בהעלותך	Haftarah of Parashat Beha'alotcha	והוציא את האבן הראשה תשואות חן חן לה.
+AEL-0000756	02	3	Beha'alotcha 25	הפטרת בהעלותך	Haftarah of Parashat Beha'alotcha	או
+AEL-0000757	02	1	Sh'lach 1	פרשת שלח	Parashat Sh'lach	אלה שמות האנשים אשר שלח משה לתור את הארץ ויקרא משה להושע בן נון יהושע.
+AEL-0000758	02	2	Sh'lach 2	פרשת שלח	Parashat Sh'lach	ובזה
+AEL-0000759	02	3	Sh'lach 3	פרשת שלח	Parashat Sh'lach	ויאמר אליהם עלו זה בנגב ועליתם את ההר וגו'.
+AEL-0000760	02	4	Sh'lach 4	פרשת שלח	Parashat Sh'lach	או
+AEL-0000761	02	5	Sh'lach 5	פרשת שלח	Parashat Sh'lach	אפס כי עז העם היושב בארץ.
+AEL-0000762	02	6	Sh'lach 6	פרשת שלח	Parashat Sh'lach	או
+AEL-0000763	02	7	Sh'lach 7	פרשת שלח	Parashat Sh'lach	עלה נעלה וירשנו אותה כי יכול נוכל לה.
+AEL-0000764	02	8	Sh'lach 8	פרשת שלח	Parashat Sh'lach	או
+AEL-0000765	02	9	Sh'lach 9	פרשת שלח	Parashat Sh'lach	או
+AEL-0000766	02	10	Sh'lach 10	פרשת שלח	Parashat Sh'lach	או
+AEL-0000767	02	11	Sh'lach 11	פרשת שלח	Parashat Sh'lach	הארץ אשר עברנו בה לתור אותה טובה הארץ מאד מאד אם חפץ בנו ה' והביא אותנו אל הארץ הזאת ונתנה לנו ארץ אשר היא זבת חלב ודבש.
+AEL-0000768	02	12	Sh'lach 12	פרשת שלח	Parashat Sh'lach	ועשו להם ציצית על כנפי בגדיהם לדורותם וכו'.
+AEL-0000769	02	13	Sh'lach 13	פרשת שלח	Parashat Sh'lach	או
+AEL-0000770	02	14	Sh'lach 14	פרשת שלח	Parashat Sh'lach	והנה
+AEL-0000771	02	15	Sh'lach 15	פרשת שלח	Parashat Sh'lach	ובמה
+AEL-0000772	02	1	Sh'lach 16	הפטרת שלח	Haftarah of Parashat Sh'lach	והיא עלתה עליהם על הגג.
+AEL-0000773	02	2	Sh'lach 17	הפטרת שלח	Haftarah of Parashat Sh'lach	המורם
+AEL-0000774	02	3	Sh'lach 18	הפטרת שלח	Haftarah of Parashat Sh'lach	ובזה
+AEL-0000775	02	1	Korach 1	פרשת קרח	Parashat Korach	קרח וכו'.
+AEL-0000776	02	2	Korach 2	פרשת קרח	Parashat Korach	או
+AEL-0000777	02	3	Korach 3	פרשת קרח	Parashat Korach	והנה
+AEL-0000778	02	4	Korach 4	פרשת קרח	Parashat Korach	והנה
+AEL-0000779	02	5	Korach 5	פרשת קרח	Parashat Korach	והנה
+AEL-0000780	02	6	Korach 6	פרשת קרח	Parashat Korach	איך
+AEL-0000781	02	7	Korach 7	פרשת קרח	Parashat Korach	או
+AEL-0000782	02	8	Korach 8	פרשת קרח	Parashat Korach	או
+AEL-0000783	02	9	Korach 9	פרשת קרח	Parashat Korach	או
+AEL-0000784	02	10	Korach 10	פרשת קרח	Parashat Korach	או
+AEL-0000785	02	11	Korach 11	פרשת קרח	Parashat Korach	או
+AEL-0000786	02	12	Korach 12	פרשת קרח	Parashat Korach	ויאמרו אליהם רב לכם כי כל העדה כולם קדושים ובתוכם ה' ומדוע תתנשאו על קהל ה'.
+AEL-0000787	02	13	Korach 13	פרשת קרח	Parashat Korach	ואמנם
+AEL-0000788	02	14	Korach 14	פרשת קרח	Parashat Korach	והנה
+AEL-0000789	02	15	Korach 15	פרשת קרח	Parashat Korach	והשתא
+AEL-0000790	02	16	Korach 16	פרשת קרח	Parashat Korach	או
+AEL-0000791	02	17	Korach 17	פרשת קרח	Parashat Korach	ובזה
+AEL-0000792	02	18	Korach 18	פרשת קרח	Parashat Korach	כי תשתרר עלינו גם השתרר.
+AEL-0000793	02	19	Korach 19	פרשת קרח	Parashat Korach	אף לא אל ארץ זבת חלב הביאותנו ותתן לנו נחלת שדה וכרם העיני האנשים ההם תנקר וכו'.
+AEL-0000794	02	20	Korach 20	פרשת קרח	Parashat Korach	הבדלו מתוך העדה הזאת ואכלה אותם כרגע.
+AEL-0000795	02	21	Korach 21	פרשת קרח	Parashat Korach	והוא
+AEL-0000796	02	22	Korach 22	פרשת קרח	Parashat Korach	האיש אחד יחטא ועל כל העדה תקצוף.
+AEL-0000797	02	23	Korach 23	פרשת קרח	Parashat Korach	ויאמר משה בזאת תדעון כי ה' שלחני לעשות את כל המעשים האלה כי לא מלבי אם כמות כל אדם וגו' ואם בריאה וגו'.
+AEL-0000798	02	24	Korach 24	פרשת קרח	Parashat Korach	ונמצינו
+AEL-0000799	02	25	Korach 25	פרשת קרח	Parashat Korach	והנה
+AEL-0000800	02	26	Korach 26	פרשת קרח	Parashat Korach	וכגון
+AEL-0000801	02	27	Korach 27	פרשת קרח	Parashat Korach	והנה
+AEL-0000802	02	28	Korach 28	פרשת קרח	Parashat Korach	ואפשר
+AEL-0000803	02	29	Korach 29	פרשת קרח	Parashat Korach	ובזה
+AEL-0000804	02	30	Korach 30	פרשת קרח	Parashat Korach	ויוצא פרח ויצץ ציץ ויגמול שקדים.
+AEL-0000805	02	31	Korach 31	פרשת קרח	Parashat Korach	וכדי
+AEL-0000806	02	32	Korach 32	פרשת קרח	Parashat Korach	הנה
+AEL-0000807	02	33	Korach 33	פרשת קרח	Parashat Korach	ובזה
+AEL-0000808	02	34	Korach 34	פרשת קרח	Parashat Korach	ובזה
+AEL-0000809	02	35	Korach 35	פרשת קרח	Parashat Korach	ובזה
+AEL-0000810	02	36	Korach 36	פרשת קרח	Parashat Korach	ובזה
+AEL-0000811	02	37	Korach 37	פרשת קרח	Parashat Korach	ובזה
+AEL-0000812	02	38	Korach 38	פרשת קרח	Parashat Korach	ובזה
+AEL-0000813	02	39	Korach 39	פרשת קרח	Parashat Korach	ונחשב לכם תרומתכם כדגן מן הגרן וכמלאה מן היקב.
+AEL-0000814	02	40	Korach 40	פרשת קרח	Parashat Korach	ונמצא
+AEL-0000815	02	41	Korach 41	פרשת קרח	Parashat Korach	ובזה
+AEL-0000816	02	42	Korach 42	פרשת קרח	Parashat Korach	ובזה
+AEL-0000817	02	1	Chukat 1	פרשת חקת	Parashat Chukat	ויקחו אליך פרה אדומה תמימה אשר אין בה מום אשר לא עלה עליה עול.
+AEL-0000818	02	2	Chukat 2	פרשת חקת	Parashat Chukat	ונתתם אותה אל אלעזר הכהן והוציא אותה אל מחוץ למחנה ושחט אותה לפניו.
+AEL-0000819	02	3	Chukat 3	פרשת חקת	Parashat Chukat	הרי
+AEL-0000820	02	4	Chukat 4	פרשת חקת	Parashat Chukat	ולקח אלעזר הכהן מרמה באצבעו והזה אל נכח פני אהל מועד מדמה שבע פעמים.
+AEL-0000821	02	5	Chukat 5	פרשת חקת	Parashat Chukat	ושרף את הפרה לעיניו את עורה ואת בשרה ואת דמה על פרשה ישרוף.
+AEL-0000822	02	6	Chukat 6	פרשת חקת	Parashat Chukat	ולקח הכהן עץ ארז ואזוב ושני תולעת והשליך אל תוך שריפת הפרה.
+AEL-0000823	02	7	Chukat 7	פרשת חקת	Parashat Chukat	ולז"א
+AEL-0000824	02	8	Chukat 8	פרשת חקת	Parashat Chukat	ומה שמזין על הטמא שלישי ושביעי.
+AEL-0000825	02	9	Chukat 9	פרשת חקת	Parashat Chukat	או
+AEL-0000826	02	10	Chukat 10	פרשת חקת	Parashat Chukat	ובילקוט
+AEL-0000827	02	11	Chukat 11	פרשת חקת	Parashat Chukat	או
+AEL-0000828	02	12	Chukat 12	פרשת חקת	Parashat Chukat	או
+AEL-0000829	02	13	Chukat 13	פרשת חקת	Parashat Chukat	ובילקוט
+AEL-0000830	02	14	Chukat 14	פרשת חקת	Parashat Chukat	והנה
+AEL-0000831	02	15	Chukat 15	פרשת חקת	Parashat Chukat	ולמה העליתונו ממצרים להביא אותנו אל מקום הרע הזה לא מקום זרע וגפן ותאנה ורמון ומים אין לשתות.
+AEL-0000832	02	16	Chukat 16	פרשת חקת	Parashat Chukat	או
+AEL-0000833	02	17	Chukat 17	פרשת חקת	Parashat Chukat	המן הסלע הזה נוציא לכם מים.
+AEL-0000834	02	18	Chukat 18	פרשת חקת	Parashat Chukat	וירם משה את ידו ויך את הסלע במטהו פעמים.
+AEL-0000835	02	19	Chukat 19	פרשת חקת	Parashat Chukat	ויובן
+AEL-0000836	02	20	Chukat 20	פרשת חקת	Parashat Chukat	ואפשר
+AEL-0000837	02	21	Chukat 21	פרשת חקת	Parashat Chukat	וישלח משה מלאכים מקדש אל מלך אדום כה אמר אחיך ישראל אתה ידעת את כל התלאה אשר מצאתנו וירדו אבותינו מצרימה ונשב במצרים ימים רבים וירעו לנו מצרים ולאבותינו ונצעק אל ה' וישמע קולנו וישלח מלאך ויוציאנו ממצרים והנה אנחנו בקדש עיר קצה גבולך נעברה נא בארצך לא נעבור בשדה ובכרם ולא נשתה מי באר דרך המלך נלך לא נטה ימין ושמאל עד אשר נעבור גבולך ויאמר אליו אדום לא תעבור בי פן בחרב אצא לקראתך ויאמרו אליו וכו'.
+AEL-0000838	02	22	Chukat 22	פרשת חקת	Parashat Chukat	ויאמר אליו אדום לא תעבור כי פן בחרב אצא לקראתך.
+AEL-0000839	02	23	Chukat 23	פרשת חקת	Parashat Chukat	או
+AEL-0000840	02	24	Chukat 24	פרשת חקת	Parashat Chukat	ואפשר
+AEL-0000841	02	25	Chukat 25	פרשת חקת	Parashat Chukat	ואפשר
+AEL-0000842	02	26	Chukat 26	פרשת חקת	Parashat Chukat	ויאמרו אליו בני ישראל במסילה נעלה ואם מימיך נשתה אני ומקני ונתתי מכרם רק אין דבר ברגלי אעבורה.
+AEL-0000843	02	27	Chukat 27	פרשת חקת	Parashat Chukat	או
+AEL-0000844	02	28	Chukat 28	פרשת חקת	Parashat Chukat	וימאן אדום נתון את ישראל עבור בגבולו ויט ישראל מעליו.
+AEL-0000845	02	29	Chukat 29	פרשת חקת	Parashat Chukat	למה העליתונו ממצרים למות במדבר כי אין לחם ואין מים ונפשנו קצה בלחם הקלקל.
+AEL-0000846	02	30	Chukat 30	פרשת חקת	Parashat Chukat	התפלל אל ה' ויסר מעלינו את הנחש.
+AEL-0000847	02	31	Chukat 31	פרשת חקת	Parashat Chukat	על כן יאמר בספר מלחמות ה' את והב בסופה.
+AEL-0000848	02	32	Chukat 32	פרשת חקת	Parashat Chukat	ומשם בארה היא הבאר אשר אמר ה' למשה אסוף את העם ואתנה להם מים.
+AEL-0000849	02	33	Chukat 33	פרשת חקת	Parashat Chukat	אז ישיר ישראל את השירה הזאת עלי באר ענו לה.
+AEL-0000850	02	34	Chukat 34	פרשת חקת	Parashat Chukat	או
+AEL-0000851	02	35	Chukat 35	פרשת חקת	Parashat Chukat	או
+AEL-0000852	02	36	Chukat 36	פרשת חקת	Parashat Chukat	או
+AEL-0000853	02	37	Chukat 37	פרשת חקת	Parashat Chukat	או
+AEL-0000854	02	38	Chukat 38	פרשת חקת	Parashat Chukat	או
+AEL-0000855	02	39	Chukat 39	פרשת חקת	Parashat Chukat	והנה
+AEL-0000856	02	40	Chukat 40	פרשת חקת	Parashat Chukat	ועוד
+AEL-0000857	02	41	Chukat 41	פרשת חקת	Parashat Chukat	המורם
+AEL-0000858	02	42	Chukat 42	פרשת חקת	Parashat Chukat	ואמנם
+AEL-0000859	02	43	Chukat 43	פרשת חקת	Parashat Chukat	ובזה
+AEL-0000860	02	44	Chukat 44	פרשת חקת	Parashat Chukat	ובזה
+AEL-0000861	02	45	Chukat 45	פרשת חקת	Parashat Chukat	ובזה
+AEL-0000862	02	46	Chukat 46	פרשת חקת	Parashat Chukat	ובזה
+AEL-0000863	02	1	Balak 1	פרשת בלק	Parashat Balak	ויגר מואב מפני העם כי רב הוא.
+AEL-0000864	02	2	Balak 2	פרשת בלק	Parashat Balak	ויקץ מואב מפני בני ישראל.
+AEL-0000865	02	3	Balak 3	פרשת בלק	Parashat Balak	ויאמר מואב אל זקני מדין עתה ילחכו הקהל את כל סביבותינו כלחוך השור את ירק השדה ובלק בן צפור מלך למואב בעת ההיא.
+AEL-0000866	02	4	Balak 4	פרשת בלק	Parashat Balak	והנה
+AEL-0000867	02	5	Balak 5	פרשת בלק	Parashat Balak	והנה
+AEL-0000868	02	6	Balak 6	פרשת בלק	Parashat Balak	גם
+AEL-0000869	02	7	Balak 7	פרשת בלק	Parashat Balak	והנה
+AEL-0000870	02	8	Balak 8	פרשת בלק	Parashat Balak	עוד
+AEL-0000871	02	9	Balak 9	פרשת בלק	Parashat Balak	והנה
+AEL-0000872	02	10	Balak 10	פרשת בלק	Parashat Balak	ודע
+AEL-0000873	02	11	Balak 11	פרשת בלק	Parashat Balak	ובזה
+AEL-0000874	02	12	Balak 12	פרשת בלק	Parashat Balak	דע
+AEL-0000875	02	13	Balak 13	פרשת בלק	Parashat Balak	ובזה
+AEL-0000876	02	14	Balak 14	פרשת בלק	Parashat Balak	או
+AEL-0000877	02	15	Balak 15	פרשת בלק	Parashat Balak	או
+AEL-0000878	02	16	Balak 16	פרשת בלק	Parashat Balak	ויגר מואב מאוד מפני העם כי רב הוא.
+AEL-0000879	02	17	Balak 17	פרשת בלק	Parashat Balak	הנה עם יצא ממצרים הנה כסה את עין הארץ והוא יושב ממלי ועתה לכה נא ארה לי את העם הזה וכו'.
+AEL-0000880	02	18	Balak 18	פרשת בלק	Parashat Balak	דע
+AEL-0000881	02	19	Balak 19	פרשת בלק	Parashat Balak	וכתב
+AEL-0000882	02	20	Balak 20	פרשת בלק	Parashat Balak	ואמנם
+AEL-0000883	02	21	Balak 21	פרשת בלק	Parashat Balak	והגם
+AEL-0000884	02	22	Balak 22	פרשת בלק	Parashat Balak	הנה
+AEL-0000885	02	23	Balak 23	פרשת בלק	Parashat Balak	עוד
+AEL-0000886	02	24	Balak 24	פרשת בלק	Parashat Balak	ועתה
+AEL-0000887	02	25	Balak 25	פרשת בלק	Parashat Balak	הראת
+AEL-0000888	02	26	Balak 26	פרשת בלק	Parashat Balak	ובזה
+AEL-0000889	02	27	Balak 27	פרשת בלק	Parashat Balak	ובזה
+AEL-0000890	02	28	Balak 28	פרשת בלק	Parashat Balak	אי נמי הנה עם יצא ממצרים וכו'.
+AEL-0000891	02	29	Balak 29	פרשת בלק	Parashat Balak	או
+AEL-0000892	02	30	Balak 30	פרשת בלק	Parashat Balak	או
+AEL-0000893	02	31	Balak 31	פרשת בלק	Parashat Balak	כי ידעתי את אשר תברך מבורך ואת אשר תאור יואר.
+AEL-0000894	02	32	Balak 32	פרשת בלק	Parashat Balak	ויאמר בלעם אל האלהים בלק בן צפור מלך מואב שלח אלי.
+AEL-0000895	02	33	Balak 33	פרשת בלק	Parashat Balak	או
+AEL-0000896	02	34	Balak 34	פרשת בלק	Parashat Balak	מה אקב לא קבה אל ומה אזעום לא זעם ה' כי מראש צורים אראנו ומגבעות אשורנו הן עם לבדד ישכון ובגוים לא יתחשב.
+AEL-0000897	02	35	Balak 35	פרשת בלק	Parashat Balak	ובזה
+AEL-0000898	02	36	Balak 36	פרשת בלק	Parashat Balak	או
+AEL-0000899	02	37	Balak 37	פרשת בלק	Parashat Balak	או
+AEL-0000900	02	38	Balak 38	פרשת בלק	Parashat Balak	או
+AEL-0000901	02	39	Balak 39	פרשת בלק	Parashat Balak	או
+AEL-0000902	02	40	Balak 40	פרשת בלק	Parashat Balak	או
+AEL-0000903	02	41	Balak 41	פרשת בלק	Parashat Balak	או
+AEL-0000904	02	42	Balak 42	פרשת בלק	Parashat Balak	נמצינו
+AEL-0000905	02	43	Balak 43	פרשת בלק	Parashat Balak	מי מנה עפר יעקב ומספר את רובע ישראל.
+AEL-0000906	02	44	Balak 44	פרשת בלק	Parashat Balak	ואפשר
+AEL-0000907	02	45	Balak 45	פרשת בלק	Parashat Balak	או
+AEL-0000908	02	46	Balak 46	פרשת בלק	Parashat Balak	ונחזור
+AEL-0000909	02	47	Balak 47	פרשת בלק	Parashat Balak	ואמנם
+AEL-0000910	02	48	Balak 48	פרשת בלק	Parashat Balak	גם
+AEL-0000911	02	49	Balak 49	פרשת בלק	Parashat Balak	וענין
+AEL-0000912	02	50	Balak 50	פרשת בלק	Parashat Balak	ועוד
+AEL-0000913	02	51	Balak 51	פרשת בלק	Parashat Balak	ועוד
+AEL-0000914	02	52	Balak 52	פרשת בלק	Parashat Balak	הנה
+AEL-0000915	02	53	Balak 53	פרשת בלק	Parashat Balak	ובזה
+AEL-0000916	02	54	Balak 54	פרשת בלק	Parashat Balak	ונמצא
+AEL-0000917	02	55	Balak 55	פרשת בלק	Parashat Balak	ויבא אליו והנו נצב על עולתו.
+AEL-0000918	02	56	Balak 56	פרשת בלק	Parashat Balak	הנה ברך לקחתי וברך ולא אשיבנה.
+AEL-0000919	02	57	Balak 57	פרשת בלק	Parashat Balak	הנה ברך לקחתי וברך ולא אשיבנה.
+AEL-0000920	02	58	Balak 58	פרשת בלק	Parashat Balak	לא הביט און ביעקב ולא ראה עמל בישראל.
+AEL-0000921	02	59	Balak 59	פרשת בלק	Parashat Balak	ה' אלהיו עמו ותרועת מלך בו.
+AEL-0000922	02	60	Balak 60	פרשת בלק	Parashat Balak	ובזה
+AEL-0000923	02	61	Balak 61	פרשת בלק	Parashat Balak	ובזה
+AEL-0000924	02	62	Balak 62	פרשת בלק	Parashat Balak	ובזה
+AEL-0000925	02	63	Balak 63	פרשת בלק	Parashat Balak	וראיתי
+AEL-0000926	02	64	Balak 64	פרשת בלק	Parashat Balak	אל מוציאם ממצרים בתועפות ראם לו.
+AEL-0000927	02	65	Balak 65	פרשת בלק	Parashat Balak	מה טובו אהליך יעקב משכנותיך ישראל.
+AEL-0000928	02	66	Balak 66	פרשת בלק	Parashat Balak	והנה
+AEL-0000929	02	67	Balak 67	פרשת בלק	Parashat Balak	כנחלים נטיו בגנות עלי נהר באהלים נטע ה' בארזים עלי מים.
+AEL-0000930	02	68	Balak 68	פרשת בלק	Parashat Balak	יזל מים מדליו וזרעו במים רבים וירום מאגג מלבו ותנשא מלכותו.
+AEL-0000931	02	69	Balak 69	פרשת בלק	Parashat Balak	או
+AEL-0000932	02	70	Balak 70	פרשת בלק	Parashat Balak	או
+AEL-0000933	02	71	Balak 71	פרשת בלק	Parashat Balak	או
+AEL-0000934	02	72	Balak 72	פרשת בלק	Parashat Balak	ויחר אף בלק אל בלעם ויספוק את כפיו.
+AEL-0000935	02	73	Balak 73	פרשת בלק	Parashat Balak	ועתה ברח לך אך מקומך אמרתי כבד אכבדך וכו'.
+AEL-0000936	02	74	Balak 74	פרשת בלק	Parashat Balak	והנה
+AEL-0000937	02	75	Balak 75	פרשת בלק	Parashat Balak	והנה
+AEL-0000938	02	76	Balak 76	פרשת בלק	Parashat Balak	גם
+AEL-0000939	02	77	Balak 77	פרשת בלק	Parashat Balak	ובזה
+AEL-0000940	02	78	Balak 78	פרשת בלק	Parashat Balak	ובזה
+AEL-0000941	02	79	Balak 79	פרשת בלק	Parashat Balak	או
+AEL-0000942	02	80	Balak 80	פרשת בלק	Parashat Balak	ובזה
+AEL-0000943	02	1	Balak 81	הפטרת בלק	Haftarah of Parashat Balak	עמי זכור נא מה יעץ בלק מלך מואב ומה ענה אותו בלעם בן בעור מן השטים עד הגלגל למען רעת צדקות ה'.
+AEL-0000944	02	2	Balak 82	הפטרת בלק	Haftarah of Parashat Balak	והנה
+AEL-0000945	02	1	Pinchas 1	פרשת פנחס	Parashat Pinchas	לכן אמור הנני נותן לו את בריתי שלום.
+AEL-0000946	02	2	Pinchas 2	פרשת פנחס	Parashat Pinchas	והנה
+AEL-0000947	02	3	Pinchas 3	פרשת פנחס	Parashat Pinchas	(אמר
+AEL-0000948	02	4	Pinchas 4	פרשת פנחס	Parashat Pinchas	הרי
+AEL-0000949	02	5	Pinchas 5	פרשת פנחס	Parashat Pinchas	והנה
+AEL-0000950	02	6	Pinchas 6	פרשת פנחס	Parashat Pinchas	והנה
+AEL-0000951	02	7	Pinchas 7	פרשת פנחס	Parashat Pinchas	וא"כ
+AEL-0000952	02	8	Pinchas 8	פרשת פנחס	Parashat Pinchas	ואמנם
+AEL-0000953	02	9	Pinchas 9	פרשת פנחס	Parashat Pinchas	והא
+AEL-0000954	02	10	Pinchas 10	פרשת פנחס	Parashat Pinchas	וא"כ
+AEL-0000955	02	11	Pinchas 11	פרשת פנחס	Parashat Pinchas	והנה
+AEL-0000956	02	12	Pinchas 12	פרשת פנחס	Parashat Pinchas	והיתה לו ולזרעו אחריו ברית כהונת עולם.
+AEL-0000957	02	13	Pinchas 13	פרשת פנחס	Parashat Pinchas	ונמצינו
+AEL-0000958	02	14	Pinchas 14	פרשת פנחס	Parashat Pinchas	בני ראובן חנוך משפחת החנוכי לפלוא משפחת הפלואי.
+AEL-0000959	02	15	Pinchas 15	פרשת פנחס	Parashat Pinchas	והנה
+AEL-0000960	02	16	Pinchas 16	פרשת פנחס	Parashat Pinchas	ואפשר
+AEL-0000961	02	17	Pinchas 17	פרשת פנחס	Parashat Pinchas	ואפשר
+AEL-0000962	02	18	Pinchas 18	פרשת פנחס	Parashat Pinchas	והנה
+AEL-0000963	02	19	Pinchas 19	פרשת פנחס	Parashat Pinchas	ובזה
+AEL-0000964	02	20	Pinchas 20	פרשת פנחס	Parashat Pinchas	ובזה
+AEL-0000965	02	21	Pinchas 21	פרשת פנחס	Parashat Pinchas	והנה
+AEL-0000966	02	22	Pinchas 22	פרשת פנחס	Parashat Pinchas	וראיתי
+AEL-0000967	02	23	Pinchas 23	פרשת פנחס	Parashat Pinchas	והשתא
+AEL-0000968	02	24	Pinchas 24	פרשת פנחס	Parashat Pinchas	ובזה
+AEL-0000969	02	25	Pinchas 25	פרשת פנחס	Parashat Pinchas	ובזה
+AEL-0000970	02	26	Pinchas 26	פרשת פנחס	Parashat Pinchas	והנה
+AEL-0000971	02	27	Pinchas 27	פרשת פנחס	Parashat Pinchas	ובזה
+AEL-0000972	02	1	Pinchas 28	הפטרת פנחס	Haftarah of Parashat Pinchas	ואותר אני לבדי ויבקשו את נפשי לקחתה ויאמר ה' אליו לך שוב לדרכך מדברה דמשק.
+AEL-0000973	02	2	Pinchas 29	הפטרת פנחס	Haftarah of Parashat Pinchas	וילך משם וימצא את אלישע בן שפט וגו' והוא בשנים העשר ויעבור אליהו אליו וישלך אדרתו אליו.
+AEL-0000974	02	3	Pinchas 30	הפטרת פנחס	Haftarah of Parashat Pinchas	לך שוב כי מה עשיתי לך.
+AEL-0000975	02	4	Pinchas 31	הפטרת פנחס	Haftarah of Parashat Pinchas	ובזה
+AEL-0000976	02	1	Matot 1	פרשת מטות	Parashat Matot	וידבר ה' אל ראשי המטות לבני ישראל לאמר איש כי ידור נדר לה' וכו'.
+AEL-0000977	02	2	Matot 2	פרשת מטות	Parashat Matot	וכתב
+AEL-0000978	02	3	Matot 3	פרשת מטות	Parashat Matot	והנה
+AEL-0000979	02	4	Matot 4	פרשת מטות	Parashat Matot	ובזה
+AEL-0000980	02	5	Matot 5	פרשת מטות	Parashat Matot	לא יחל דברו ככל היוצא מפיו יעשה.
+AEL-0000981	02	6	Matot 6	פרשת מטות	Parashat Matot	החלצו מאתכם אנשים לצבא ויהיו על מדין לתת נקמת ה' במדין.
+AEL-0000982	02	7	Matot 7	פרשת מטות	Parashat Matot	אלף למטה אלף למטה לכל מטות ישראל תשלחו לצבא.
+AEL-0000983	02	8	Matot 8	פרשת מטות	Parashat Matot	וימסרו מישראל אלף למטה שנים עשר אלף חלוצי צבא.
+AEL-0000984	02	9	Matot 9	פרשת מטות	Parashat Matot	וישלח אותם משה אלף למטה לצבא אותם ואת פינחס בן אלעזר הכהן.
+AEL-0000985	02	10	Matot 10	פרשת מטות	Parashat Matot	כל דבר אשר יבא באש תעבירו באש וטהר אך במי נדה יתחטא וכל דבר אשר לא יבא באש תעבירו במים.
+AEL-0000986	02	11	Matot 11	פרשת מטות	Parashat Matot	וכבסתם בגדיכם ביום השביעי וטהרתם ואחר תבואו אל המחנה.
+AEL-0000987	02	12	Matot 12	פרשת מטות	Parashat Matot	ואת מלכי מדין הרגו על חלליהם את אוי ואת רקם ואת צור ואת חור ואת רבע חמשת מלכי מדין.
+AEL-0000988	02	13	Matot 13	פרשת מטות	Parashat Matot	שא את ראש מלקוח השבי באדם.
+AEL-0000989	02	14	Matot 14	פרשת מטות	Parashat Matot	והרמות מכס לה' מאת אנשי המלחמה היוצאים לצבא אחד נפש מחמש המאות מן האדם מן הבקר מן החמורים ומן הצאן.
+AEL-0000990	02	15	Matot 15	פרשת מטות	Parashat Matot	וממחצית בני ישראל תקח אחד אחוז מן החמשים וכו'.
+AEL-0000991	02	16	Matot 16	פרשת מטות	Parashat Matot	המורם
+AEL-0000992	02	17	Matot 17	פרשת מטות	Parashat Matot	וא"כ
+AEL-0000993	02	18	Matot 18	פרשת מטות	Parashat Matot	ובזה
+AEL-0000994	02	19	Matot 19	פרשת מטות	Parashat Matot	ומקנה רב היה לבני ראובן ולבני גד עצום מאוד ויראו את ארץ יעזר ואת ארץ גלעד והנה המקום מקום מקנה ויבואו בני גד ובני ראובן ויאמרו אל משה וגו'.
+AEL-0000995	02	1	Matot 20	הפטרת מטות	Haftarah of Parashat Matot	כה אמר ה' זכרתי לך חסד נעוריך אהבת כלולותיך לכתך אחרי במדבר בארץ לא זרועה קדש ישראל לה' ראשית תבואתה כל אוכליו יאשמו רעה תבא אליהם נאום ה'.
+AEL-0000996	02	2	Matot 21	הפטרת מטות	Haftarah of Parashat Matot	ובזה
+AEL-0000997	02	1	Masei 1	פרשת מסעי	Parashat Masei	ויכתוב משה את מוצאיהם למסעיהם על פי ה' ואלה מסעיהם למוצאיהם
+AEL-0000998	02	2	Masei 2	פרשת מסעי	Parashat Masei	והנה
+AEL-0000999	02	3	Masei 3	פרשת מסעי	Parashat Masei	או
+AEL-0001000	02	4	Masei 4	פרשת מסעי	Parashat Masei	והרב
+AEL-0001001	02	5	Masei 5	פרשת מסעי	Parashat Masei	ויסעו מרעמסס בחדש הראשון בחמשה עשר יום לחדש הראשון ממחרת הפסח יצאו בני ישראל ביד רמה לעיני כל מצרים ומצרים מקברים את אשר הכה ה' בהם כל בכור ובאלהיהם עשה ה' שפטים.
+AEL-0001002	02	6	Masei 6	פרשת מסעי	Parashat Masei	ויסעו מסכת ויחנו באתם.
+AEL-0001003	02	7	Masei 7	פרשת מסעי	Parashat Masei	ויסעו מתחת ויחנו בתרח.
+AEL-0001004	02	8	Masei 8	פרשת מסעי	Parashat Masei	והתנחלתם את הארץ בגורל למשפחותיכם לרב תרבו את נחלתו ולמעט תמעיט את נחלתו.
+AEL-0001005	02	9	Masei 9	פרשת מסעי	Parashat Masei	או
+AEL-0001006	02	10	Masei 10	פרשת מסעי	Parashat Masei	או
+AEL-0001007	02	1	Masei 11	הפטרת מסעי	Haftarah of Parashat Masei	כה אמר ה' מה מצאו אבותיכם בי עול כי רחקו מעלי וילכו אחרי ההבל ויהבלו.
+AEL-0001008	02	2	Masei 12	הפטרת מסעי	Haftarah of Parashat Masei	או
+AEL-0001009	02	3	Masei 13	הפטרת מסעי	Haftarah of Parashat Masei	או
+AEL-0001010	02	4	Masei 14	הפטרת מסעי	Haftarah of Parashat Masei	או
+AEL-0001011	02	5	Masei 15	הפטרת מסעי	Haftarah of Parashat Masei	הכהנים לא אמרו איה ה' ותופשי התורה לא ידעוני והרועים פשעו בי והנביאים נבאו בבעל ואחרי אשר לא יועילו הלכו.
+AEL-0001012	02	6	Masei 16	הפטרת מסעי	Haftarah of Parashat Masei	או
+AEL-0001013	02	7	Masei 17	הפטרת מסעי	Haftarah of Parashat Masei	העבד ישראל אם יליד בית הוא מרוע היה לבז עליו ישאנו כפירים נתנו קולם וישיתו ארצו לשמה וכו'.
+AEL-0001014	02	8	Masei 18	הפטרת מסעי	Haftarah of Parashat Masei	ואנכי נטעתיך שורק כלה זרע אמת ואיך נהפכת לי סורי הגפן נכריה.
+AEL-0001015	02	9	Masei 19	הפטרת מסעי	Haftarah of Parashat Masei	הלא מעתה קראת לי אבי אלוף נעורי אתה.
+AEL-0001016	03	1	Devarim 1	פרשת דברים	Parashat Devarim	בעבר הירדן במדבר בערבה מול סוף בין פארן ובין תופל ולבן וחצרות ודי זהב.
+AEL-0001017	03	2	Devarim 2	פרשת דברים	Parashat Devarim	ה' אלהיכם הרבה אתכם והנכם היום ככוכבי השמים לרוב.
+AEL-0001018	03	3	Devarim 3	פרשת דברים	Parashat Devarim	ויברך אתכם כאשר דבר לכם.
+AEL-0001019	03	4	Devarim 4	פרשת דברים	Parashat Devarim	ואמנם
+AEL-0001020	03	5	Devarim 5	פרשת דברים	Parashat Devarim	והנה
+AEL-0001021	03	6	Devarim 6	פרשת דברים	Parashat Devarim	ואז
+AEL-0001022	03	7	Devarim 7	פרשת דברים	Parashat Devarim	והנה
+AEL-0001023	03	8	Devarim 8	פרשת דברים	Parashat Devarim	ולזה
+AEL-0001024	03	9	Devarim 9	פרשת דברים	Parashat Devarim	והנה
+AEL-0001025	03	10	Devarim 10	פרשת דברים	Parashat Devarim	ובזה
+AEL-0001026	03	11	Devarim 11	פרשת דברים	Parashat Devarim	ודע
+AEL-0001027	03	12	Devarim 12	פרשת דברים	Parashat Devarim	ה' אלהי אבותיכם יוסף עליכם ככם אלף פעמים ויברך אתכם וגו'.
+AEL-0001028	03	13	Devarim 13	פרשת דברים	Parashat Devarim	ובזה
+AEL-0001029	03	14	Devarim 14	פרשת דברים	Parashat Devarim	הבו לכם אנשים חכמים ונבונים וידועים לשבטיכם ואשימם בראשיכם.
+AEL-0001030	03	15	Devarim 15	פרשת דברים	Parashat Devarim	ואקח את ראשי שבטיכם אנשים חכמים וכו'.
+AEL-0001031	03	16	Devarim 16	פרשת דברים	Parashat Devarim	ואצוה את שופטיכם בעת ההיא לאמר שמוע בין אחיכם ושפטתם צדק.
+AEL-0001032	03	17	Devarim 17	פרשת דברים	Parashat Devarim	לא תכירו פנים במשפט וכו'.
+AEL-0001033	03	18	Devarim 18	פרשת דברים	Parashat Devarim	כקטון כגרול תשמעון לא תגורו מפני איש.
+AEL-0001034	03	1	Devarim 19	הפטרת דברים	Haftarah of Parashat Devarim	שמעו שמים והאזיני ארץ כי ה' דבר בנים גדלתי ורוממתי וכו'.
+AEL-0001035	03	2	Devarim 20	הפטרת דברים	Haftarah of Parashat Devarim	כספך היה לסיגים סבאך מהול במים שריך סוררים וחברי גנבים כולו אוהב שוחד ורודף שלמונים יתום לא ישפוטו וריב אלמנה לא יבא אליהם.
+AEL-0001036	03	3	Devarim 21	הפטרת דברים	Haftarah of Parashat Devarim	או
+AEL-0001037	03	4	Devarim 22	הפטרת דברים	Haftarah of Parashat Devarim	והנה
+AEL-0001038	03	5	Devarim 23	הפטרת דברים	Haftarah of Parashat Devarim	ציון במשפט תפדה ושביה בצדקה.
+AEL-0001039	03	6	Devarim 24	הפטרת דברים	Haftarah of Parashat Devarim	ונמצא
+AEL-0001040	03	1	Vaetchanan 1	פרשת ואתחנן	Parashat Vaetchanan	ויאמר ה' אלי רב לך אל תוסף דבר אלי עוד בדבר הזה.
+AEL-0001041	03	2	Vaetchanan 2	פרשת ואתחנן	Parashat Vaetchanan	או
+AEL-0001042	03	3	Vaetchanan 3	פרשת ואתחנן	Parashat Vaetchanan	וצו
+AEL-0001043	03	4	Vaetchanan 4	פרשת ואתחנן	Parashat Vaetchanan	לא תוסיפו על הדבר אשר אנכי מצוה אתכם ולא תגרעו ממנו.
+AEL-0001044	03	5	Vaetchanan 5	פרשת ואתחנן	Parashat Vaetchanan	ואתם הדבקים בה' אלהיכם חיים כלכם היום.
+AEL-0001045	03	6	Vaetchanan 6	פרשת ואתחנן	Parashat Vaetchanan	ראה למדתי אתכם חוקים ומשפטים כאשר צוני ה' אלהי לעשות כן בקרב הארץ וכו'.
+AEL-0001046	03	7	Vaetchanan 7	פרשת ואתחנן	Parashat Vaetchanan	והשתא
+AEL-0001047	03	8	Vaetchanan 8	פרשת ואתחנן	Parashat Vaetchanan	ושמרתם ועשיתם כי היא חכמתכם ובינתכם לעיני העמים אשר ישמעון את כל החוקים האלה ואמרו רק עם חכם ונבון הגוי הגדול הזה.
+AEL-0001048	03	9	Vaetchanan 9	פרשת ואתחנן	Parashat Vaetchanan	והנה
+AEL-0001049	03	10	Vaetchanan 10	פרשת ואתחנן	Parashat Vaetchanan	ואמנם
+AEL-0001050	03	11	Vaetchanan 11	פרשת ואתחנן	Parashat Vaetchanan	והשתא
+AEL-0001051	03	12	Vaetchanan 12	פרשת ואתחנן	Parashat Vaetchanan	ודע
+AEL-0001052	03	13	Vaetchanan 13	פרשת ואתחנן	Parashat Vaetchanan	והנה
+AEL-0001053	03	14	Vaetchanan 14	פרשת ואתחנן	Parashat Vaetchanan	איך
+AEL-0001054	03	15	Vaetchanan 15	פרשת ואתחנן	Parashat Vaetchanan	ונמצא
+AEL-0001055	03	16	Vaetchanan 16	פרשת ואתחנן	Parashat Vaetchanan	ובזה
+AEL-0001056	03	17	Vaetchanan 17	פרשת ואתחנן	Parashat Vaetchanan	רק השמר לך ושמור את נפשך מאד פן תשכח את הדברים אשר ראו עיניך ופן יסורו מלבבך כל ימי חייך והודעתם לבניך ולבני בניך יום אשר עמדת לפני ה' אלהיך בחורב באמור ה' אלי הקהל לי את העם ואשמיעם את דברי אשר ילמדון ליראה אותי כל הימים אשר הם חיים על האדמה ואת בניהם ילמדון.
+AEL-0001057	03	18	Vaetchanan 18	פרשת ואתחנן	Parashat Vaetchanan	כי תוליד בנים ובני בנים ונושנתם בארץ והשחתם וכו' ועשיתם הרע בעיני ה' אלהיך להכעיסו העדותי בכם היום את השמים ואת הארץ כי אבד תאבדון מהר מעל וכו'.
+AEL-0001058	03	19	Vaetchanan 19	פרשת ואתחנן	Parashat Vaetchanan	ונמצא
+AEL-0001059	03	20	Vaetchanan 20	פרשת ואתחנן	Parashat Vaetchanan	ובקשתם משם את ה' אלהיך ומצאת כי תדרשנו בכל לבבך ובכל נפשך.
+AEL-0001060	03	21	Vaetchanan 21	פרשת ואתחנן	Parashat Vaetchanan	השמע עם קול אלהים מדבר מתוך האש וכו'.
+AEL-0001061	03	22	Vaetchanan 22	פרשת ואתחנן	Parashat Vaetchanan	ואתה פה עמוד עמדי ואדברה אליך את כל המצוה והחוקים והמשפטים אשר תלמדם ועשו בארץ וגו'.
+AEL-0001062	03	23	Vaetchanan 23	פרשת ואתחנן	Parashat Vaetchanan	ונמצא
+AEL-0001063	03	24	Vaetchanan 24	פרשת ואתחנן	Parashat Vaetchanan	ובזה
+AEL-0001064	03	25	Vaetchanan 25	פרשת ואתחנן	Parashat Vaetchanan	והנה
+AEL-0001065	03	26	Vaetchanan 26	פרשת ואתחנן	Parashat Vaetchanan	ויצונו לעשות את כל החוקים האלה ליראה את ה' אלהינו לטוב לנו כל הימים לחיותינו כהיום הזה וצדקה תהיה לנו כי נשמור וכו'.
+AEL-0001066	03	1	Vaetchanan 27	הפטרת ואתחנן	Haftarah of Parashat Vaetchanan	נחמו נחמו עמי יאמר אלהיכם.
+AEL-0001067	03	2	Vaetchanan 28	הפטרת ואתחנן	Haftarah of Parashat Vaetchanan	ובמדרש
+AEL-0001068	03	3	Vaetchanan 29	הפטרת ואתחנן	Haftarah of Parashat Vaetchanan	ויובן
+AEL-0001069	03	4	Vaetchanan 30	הפטרת ואתחנן	Haftarah of Parashat Vaetchanan	או
+AEL-0001070	03	5	Vaetchanan 31	הפטרת ואתחנן	Haftarah of Parashat Vaetchanan	או
+AEL-0001071	03	6	Vaetchanan 32	הפטרת ואתחנן	Haftarah of Parashat Vaetchanan	או
+AEL-0001072	03	7	Vaetchanan 33	הפטרת ואתחנן	Haftarah of Parashat Vaetchanan	הנה אדני ה' בחזק יבא וזרעו משלה לו הנה שכרו אתו ופעלתו לפניו.
+AEL-0001073	03	8	Vaetchanan 34	הפטרת ואתחנן	Haftarah of Parashat Vaetchanan	קול קורא במדבר פנו דרך ה' ישרו בערבה מסלה לאלהינו.
+AEL-0001074	03	9	Vaetchanan 35	הפטרת ואתחנן	Haftarah of Parashat Vaetchanan	על הר גבוה עלי לך מבשרת ציון הרימי בכח וכו' הרימי אל תידאי.
+AEL-0001075	03	10	Vaetchanan 36	הפטרת ואתחנן	Haftarah of Parashat Vaetchanan	ובזה
+AEL-0001076	03	1	Eikev 1	פרשת עקב	Parashat Eikev	ואהבך וברכך והרבך וברך פרי בטנך ופרי אדמתך דגנך ותירשך ויצהרך.
+AEL-0001077	03	2	Eikev 2	פרשת עקב	Parashat Eikev	גם
+AEL-0001078	03	3	Eikev 3	פרשת עקב	Parashat Eikev	ואמנם
+AEL-0001079	03	4	Eikev 4	פרשת עקב	Parashat Eikev	גם
+AEL-0001080	03	5	Eikev 5	פרשת עקב	Parashat Eikev	נמצינו
+AEL-0001081	03	6	Eikev 6	פרשת עקב	Parashat Eikev	והנה
+AEL-0001082	03	7	Eikev 7	פרשת עקב	Parashat Eikev	ובזה
+AEL-0001083	03	8	Eikev 8	פרשת עקב	Parashat Eikev	ובזה
+AEL-0001084	03	9	Eikev 9	פרשת עקב	Parashat Eikev	ובזה
+AEL-0001085	03	10	Eikev 10	פרשת עקב	Parashat Eikev	ובזה
+AEL-0001086	03	11	Eikev 11	פרשת עקב	Parashat Eikev	ולפי
+AEL-0001087	03	12	Eikev 12	פרשת עקב	Parashat Eikev	ולכן
+AEL-0001088	03	13	Eikev 13	פרשת עקב	Parashat Eikev	ודע
+AEL-0001089	03	14	Eikev 14	פרשת עקב	Parashat Eikev	לא
+AEL-0001090	03	15	Eikev 15	פרשת עקב	Parashat Eikev	והנה
+AEL-0001091	03	16	Eikev 16	פרשת עקב	Parashat Eikev	ואמנם
+AEL-0001092	03	17	Eikev 17	פרשת עקב	Parashat Eikev	והשתא
+AEL-0001093	03	18	Eikev 18	פרשת עקב	Parashat Eikev	או
+AEL-0001094	03	19	Eikev 19	פרשת עקב	Parashat Eikev	כי תאמר בלבבך רבים הגוים האלה ממני איכה אוכל להורישם לא תירא מהם זכור תזכור את אשר עשה ה' אלהיך לפרעה ולכל מצרים המסות הגדולות וכו'.
+AEL-0001095	03	20	Eikev 20	פרשת עקב	Parashat Eikev	והנה
+AEL-0001096	03	21	Eikev 21	פרשת עקב	Parashat Eikev	או
+AEL-0001097	03	22	Eikev 22	פרשת עקב	Parashat Eikev	ארץ אשר לא במסכנות תאכל בה לחם לא תחסר כל בה.
+AEL-0001098	03	23	Eikev 23	פרשת עקב	Parashat Eikev	או
+AEL-0001099	03	24	Eikev 24	פרשת עקב	Parashat Eikev	או
+AEL-0001100	03	25	Eikev 25	פרשת עקב	Parashat Eikev	ואכלת ושבעת וברכת את ה' אלהיך על הארץ הטובה אשר נתן לך.
+AEL-0001101	03	26	Eikev 26	פרשת עקב	Parashat Eikev	ויובן
+AEL-0001102	03	27	Eikev 27	פרשת עקב	Parashat Eikev	וכתבתם על מזוזות ביתך ובשעריך למען ירבו ימיכם וימי ביניכם על האדמה אשר נשבע ה' לאבותיכם לתת להם כימי השמים על הארץ.
+AEL-0001103	03	1	Eikev 28	הפטרת עקב	Haftarah of Parashat Eikev	הן על כפים חקותיך חומותיך נגדי תמיד.
+AEL-0001104	03	2	Eikev 29	הפטרת עקב	Haftarah of Parashat Eikev	שאי סביב עיניך ודאי כולם נקבצו באו לך חי אני נאם ה' כי כולם כעדי תלבשי ותקשרים ככלה.
+AEL-0001105	03	3	Eikev 30	הפטרת עקב	Haftarah of Parashat Eikev	כה אמר ה"א הנה אשא אל גוים ידי ואל עמים ארים נסי והביאו בניך בחצן ובנותיך על כתף תנשאנה.
+AEL-0001106	03	4	Eikev 31	הפטרת עקב	Haftarah of Parashat Eikev	כי נחם ה' ציון נחם כל חרבותיה וישם מדברה כעדן וערבתה כגן ה' ששון ושמחה ימצא בה תודה וקול זמרה.
+AEL-0001107	03	1	Re'eh 1	פרשת ראה	Parashat Re'eh	את הברכה אשר תשמעו אל מצות ה' אלהיכם אשר אנכי מצוה אתכם היום.
+AEL-0001108	03	2	Re'eh 2	פרשת ראה	Parashat Re'eh	כי יהיה בך אביון מאחד אחיך באחד שעריך בארצך אשר ה' אלהיך נותן לך לא תאמץ את לבבך ולא תקפוץ את ידך מאחיך האביון כי פתוח תפתח את ידך לו והעבט תעביטנו די מחסורו אשר יחסר לו.
+AEL-0001109	03	3	Re'eh 3	פרשת ראה	Parashat Re'eh	והנה
+AEL-0001110	03	4	Re'eh 4	פרשת ראה	Parashat Re'eh	ובזה
+AEL-0001111	03	5	Re'eh 5	פרשת ראה	Parashat Re'eh	כי לא יחדל אביון מקרב הארץ על כן אנכי מצוך לאמר פתוח תפתח את ידך לאחיך לענייך ולאביונך בארצך.
+AEL-0001112	03	6	Re'eh 6	פרשת ראה	Parashat Re'eh	הרי
+AEL-0001113	03	7	Re'eh 7	פרשת ראה	Parashat Re'eh	כי בגלל הדבר הזה יברכך ה' אלהיך.
+AEL-0001114	03	1	Re'eh 8	הפטרת ראה	Haftarah of Parashat Re'eh	וכל בניך למודי ה' ורב שלום בניך.
+AEL-0001115	03	2	Re'eh 9	הפטרת ראה	Haftarah of Parashat Re'eh	בצדקה תכונני רחקי מעושק כי לא תיראי וממחתה כי לא תקרב אליך הן גור יגור אפס מאותי מי גר אתך עליך יפול הנה אנכי בראתי חרש נופח באש פחם ומוציא כלי למעשהו ואנכי בראתי משחית לחבל כל כלי יוצר עליך לא יצלח וכל לשון תקום אתך למשפט תרשיעי זאת נחלת עבדי ה' וצדקתם מאתי נאום ה' הוי כל צמא וכו'.
+AEL-0001116	03	3	Re'eh 10	הפטרת ראה	Haftarah of Parashat Re'eh	ועוד
+AEL-0001117	03	4	Re'eh 11	הפטרת ראה	Haftarah of Parashat Re'eh	ועוד
+AEL-0001118	03	5	Re'eh 12	הפטרת ראה	Haftarah of Parashat Re'eh	וגם
+AEL-0001119	03	6	Re'eh 13	הפטרת ראה	Haftarah of Parashat Re'eh	ובזה
+AEL-0001120	03	7	Re'eh 14	הפטרת ראה	Haftarah of Parashat Re'eh	למה תשקלו כסף בלא לחם ויגיעכם בלא לשבעה שמעו שמוע אלי ואכלו טוב וכו' הטו אזנכם וכו'.
+AEL-0001121	03	1	Shoftim 1	פרשת שופטים	Parashat Shoftim	סמיכות איש כמתנת ידו כברכת ה' אלהיך אשר נתן לך. שופטים ושוטרים תתן לך וכו'.
+AEL-0001122	03	2	Shoftim 2	פרשת שופטים	Parashat Shoftim	שופטים ושוטרים תתן לך בכל שעריך אשר ה' אלהיך נותן לך לשבטיך.
+AEL-0001123	03	3	Shoftim 3	פרשת שופטים	Parashat Shoftim	צדק צדק תרדוף למען תחיה וירשת את הארץ.
+AEL-0001124	03	4	Shoftim 4	פרשת שופטים	Parashat Shoftim	והנה
+AEL-0001125	03	5	Shoftim 5	פרשת שופטים	Parashat Shoftim	כי השוחד יעור עיני חכמים ויסלף דברי צדיקים.
+AEL-0001126	03	6	Shoftim 6	פרשת שופטים	Parashat Shoftim	והנה
+AEL-0001127	03	7	Shoftim 7	פרשת שופטים	Parashat Shoftim	ויובן
+AEL-0001128	03	8	Shoftim 8	פרשת שופטים	Parashat Shoftim	או
+AEL-0001129	03	9	Shoftim 9	פרשת שופטים	Parashat Shoftim	או
+AEL-0001130	03	10	Shoftim 10	פרשת שופטים	Parashat Shoftim	כי יפלא ממך דבר למשפט בין דם לדם בין דין לדין ובין נגע לנגע דברי ריבות בשערך וקמת ועלית אל המקום אשר יבחר ה' אלהיך בו.
+AEL-0001131	03	11	Shoftim 11	פרשת שופטים	Parashat Shoftim	ראשית דגנך תירושך ויצהרך וראשית גז צאנך תתן לו כי בו בחר ה' אלהיך מכל שבטיך לעמוד לשרת בשם ה' הוא ובניו כל הימים.
+AEL-0001132	03	12	Shoftim 12	פרשת שופטים	Parashat Shoftim	כי תקרב אל עיר להלחם עליה וקראת אליה לשלום והיה אם שלום תענך וכו'.
+AEL-0001133	03	13	Shoftim 13	פרשת שופטים	Parashat Shoftim	או
+AEL-0001134	03	1	Shoftim 14	הפטרת שופטים	Haftarah of Parashat Shoftim	אין מנהל לה מכל בנים ילדה ואין מחזיק בידה מכל בנים גדלה.
+AEL-0001135	03	2	Shoftim 15	הפטרת שופטים	Haftarah of Parashat Shoftim	קול צופיך נשאו קול יחדיו ירננו.
+AEL-0001136	03	3	Shoftim 16	הפטרת שופטים	Haftarah of Parashat Shoftim	כי עין בעין יראו בשוב ה' ציון.
+AEL-0001137	03	4	Shoftim 17	הפטרת שופטים	Haftarah of Parashat Shoftim	ובזה
+AEL-0001138	03	1	Ki Teitzei 1	פרשת כי תצא	Parashat Ki Teitzei	כי תצא למלחמה על אויביך ונתנו ה' אלהיך בידך ושבית שביו.
+AEL-0001139	03	2	Ki Teitzei 2	פרשת כי תצא	Parashat Ki Teitzei	כי יקרא קן צפור לפניך בדרך בכל עץ או על הארץ אפרוחים או ביצים והאם רובצת על האפרוחים או על הביצים לא תקח האם על הבנים שלח תשלח את האם ואת הבנים תקח לך למען ייטב לך והארכת ימים.
+AEL-0001140	03	3	Ki Teitzei 3	פרשת כי תצא	Parashat Ki Teitzei	ובספר
+AEL-0001141	03	4	Ki Teitzei 4	פרשת כי תצא	Parashat Ki Teitzei	אחר
+AEL-0001142	03	5	Ki Teitzei 5	פרשת כי תצא	Parashat Ki Teitzei	כי תבנה בית חדש ועשית מעקה לגגך לא תשים דמים בביתך כי יפול הנופל ממנו.
+AEL-0001143	03	6	Ki Teitzei 6	פרשת כי תצא	Parashat Ki Teitzei	או
+AEL-0001144	03	7	Ki Teitzei 7	פרשת כי תצא	Parashat Ki Teitzei	ואמנם
+AEL-0001145	03	8	Ki Teitzei 8	פרשת כי תצא	Parashat Ki Teitzei	והנה
+AEL-0001146	03	9	Ki Teitzei 9	פרשת כי תצא	Parashat Ki Teitzei	ובזה
+AEL-0001147	03	10	Ki Teitzei 10	פרשת כי תצא	Parashat Ki Teitzei	ובזה
+AEL-0001148	03	11	Ki Teitzei 11	פרשת כי תצא	Parashat Ki Teitzei	והנה
+AEL-0001149	03	12	Ki Teitzei 12	פרשת כי תצא	Parashat Ki Teitzei	תבא בכרם רעך ואכלת ענבים כנפשך שבעך ואל כליך לא תתן.
+AEL-0001150	03	13	Ki Teitzei 13	פרשת כי תצא	Parashat Ki Teitzei	או
+AEL-0001151	03	14	Ki Teitzei 14	פרשת כי תצא	Parashat Ki Teitzei	תמחה את זכר עמלק מתחת השמים לא תשכח.
+AEL-0001152	03	15	Ki Teitzei 15	פרשת כי תצא	Parashat Ki Teitzei	או
+AEL-0001153	03	16	Ki Teitzei 16	פרשת כי תצא	Parashat Ki Teitzei	או
+AEL-0001154	03	17	Ki Teitzei 17	פרשת כי תצא	Parashat Ki Teitzei	או
+AEL-0001155	03	1	Ki Teitzei 18	הפטרת כי תצא	Haftarah of Parashat Ki Teitzei	הרחיבי מקום אהלך ויריעות משכנותיך יטו אל תחשוכי.
+AEL-0001156	03	2	Ki Teitzei 19	הפטרת כי תצא	Haftarah of Parashat Ki Teitzei	כי ימין ושמאל תפרוצי וזרעך גוים יירש וערים נשמות יושיבו.
+AEL-0001157	03	3	Ki Teitzei 20	הפטרת כי תצא	Haftarah of Parashat Ki Teitzei	או
+AEL-0001158	03	4	Ki Teitzei 21	הפטרת כי תצא	Haftarah of Parashat Ki Teitzei	או
+AEL-0001159	03	5	Ki Teitzei 22	הפטרת כי תצא	Haftarah of Parashat Ki Teitzei	ובחסד עולם רחמתיך אמר גואלך ה'.
+AEL-0001160	03	6	Ki Teitzei 23	הפטרת כי תצא	Haftarah of Parashat Ki Teitzei	כי ההרים ימושו והגבעות תמוטינה וחסדי מאתך לא ימוש אמר מרחמך ה'.
+AEL-0001161	03	1	Ki Tavo 1	פרשת כי תבוא	Parashat Ki Tavo	סמיכות מחיית עמלק לוהיה כי תבא אל הארץ.
+AEL-0001162	03	2	Ki Tavo 2	פרשת כי תבוא	Parashat Ki Tavo	והיה כי תבא אל הארץ אשר ה' אלהיך נותן לך נחלה וירשתה וישבת בה ולקחת מראשית וכו'.
+AEL-0001163	03	3	Ki Tavo 3	פרשת כי תבוא	Parashat Ki Tavo	ויביאנו אל המקום הזה ויתן לנו את הארץ הזאת.
+AEL-0001164	03	4	Ki Tavo 4	פרשת כי תבוא	Parashat Ki Tavo	או
+AEL-0001165	03	5	Ki Tavo 5	פרשת כי תבוא	Parashat Ki Tavo	והיה ביום אשר תעברו את הירדן אל הארץ אשר ה' אלהיך נותן לך והקמות לך אבנים גדולות ושדת אותם בשיד.
+AEL-0001166	03	6	Ki Tavo 6	פרשת כי תבוא	Parashat Ki Tavo	או
+AEL-0001167	03	7	Ki Tavo 7	פרשת כי תבוא	Parashat Ki Tavo	והיה אם שמוע תשמע לקול ה' אלהיך וכו' ונתנך ה' אלהיך עליון על כל גויי הארץ.
+AEL-0001168	03	8	Ki Tavo 8	פרשת כי תבוא	Parashat Ki Tavo	ובאו עליך כל הברכות האלה והשיגוך כי תשמע בקול ה' אלהיך.
+AEL-0001169	03	9	Ki Tavo 9	פרשת כי תבוא	Parashat Ki Tavo	ברוך אתה בעיר וברוך אתה בשדה.
+AEL-0001170	03	10	Ki Tavo 10	פרשת כי תבוא	Parashat Ki Tavo	יצו ה' אתך את הברכה באסמיך ובכל משלח ידיך וברכך בארץ אשר ה' אלהיך נותן לך.
+AEL-0001171	03	11	Ki Tavo 11	פרשת כי תבוא	Parashat Ki Tavo	או
+AEL-0001172	03	12	Ki Tavo 12	פרשת כי תבוא	Parashat Ki Tavo	והנה
+AEL-0001173	03	13	Ki Tavo 13	פרשת כי תבוא	Parashat Ki Tavo	ובזה
+AEL-0001174	03	14	Ki Tavo 14	פרשת כי תבוא	Parashat Ki Tavo	והנה
+AEL-0001175	03	15	Ki Tavo 15	פרשת כי תבוא	Parashat Ki Tavo	ובזה
+AEL-0001176	03	16	Ki Tavo 16	פרשת כי תבוא	Parashat Ki Tavo	יפתח ה' לך את אוצרו הטוב את השמים לתת מטר ארצך בעתו ולברך את כל מעשה ידיך והלוית גוים רבים ואתה לא תלוה.
+AEL-0001177	03	17	Ki Tavo 17	פרשת כי תבוא	Parashat Ki Tavo	או
+AEL-0001178	03	18	Ki Tavo 18	פרשת כי תבוא	Parashat Ki Tavo	והיית רק למעלה ולא תהיה למטה כי תשמע אל מצות ה' אלהיך אשר אנכי מצוך היום לשמור ולעשות.
+AEL-0001179	03	19	Ki Tavo 19	פרשת כי תבוא	Parashat Ki Tavo	או
+AEL-0001180	03	20	Ki Tavo 20	פרשת כי תבוא	Parashat Ki Tavo	והנה
+AEL-0001181	03	21	Ki Tavo 21	פרשת כי תבוא	Parashat Ki Tavo	ובזה
+AEL-0001182	03	22	Ki Tavo 22	פרשת כי תבוא	Parashat Ki Tavo	ובזה
+AEL-0001183	03	23	Ki Tavo 23	פרשת כי תבוא	Parashat Ki Tavo	או
+AEL-0001184	03	1	Ki Tavo 24	הפטרת כי תבוא	Haftarah of Parashat Ki Tavo	בניך מרחוק יבואו ובנותיך על צד תאמנה.
+AEL-0001185	03	2	Ki Tavo 25	הפטרת כי תבוא	Haftarah of Parashat Ki Tavo	או
+AEL-0001186	03	1	Nitzavim 1	פרשת נצבים	Parashat Nitzavim	סמיכות הפרשה ושמרתם את כל דברי הברית הזאת למען תשכילו את כל אשר תעשון אתם נצבים היום לפני ה' אלהיכם.
+AEL-0001187	03	2	Nitzavim 2	פרשת נצבים	Parashat Nitzavim	או
+AEL-0001188	03	3	Nitzavim 3	פרשת נצבים	Parashat Nitzavim	או
+AEL-0001189	03	4	Nitzavim 4	פרשת נצבים	Parashat Nitzavim	כי המצוה הזאת אשר אנכי מצוך היום לא נפלאת היא ממך ולא רחוקה היא.
+AEL-0001190	03	5	Nitzavim 5	פרשת נצבים	Parashat Nitzavim	או
+AEL-0001191	03	6	Nitzavim 6	פרשת נצבים	Parashat Nitzavim	והיה בשמעו את דברי האלה הזאת והתברך בלבבו לאמר שלום יהיה לי כי בשרירות לבי אלך וכו' לא יאבה ה' סלוח לו וכו'.
+AEL-0001192	03	7	Nitzavim 7	פרשת נצבים	Parashat Nitzavim	והרב
+AEL-0001193	03	8	Nitzavim 8	פרשת נצבים	Parashat Nitzavim	ולפי
+AEL-0001194	03	9	Nitzavim 9	פרשת נצבים	Parashat Nitzavim	ובזה
+AEL-0001195	03	10	Nitzavim 10	פרשת נצבים	Parashat Nitzavim	ובזה
+AEL-0001196	03	11	Nitzavim 11	פרשת נצבים	Parashat Nitzavim	והיה כי יבואו עליך הברכה והקללה אשר נתתי לפניך והשבות אל לבבך בכל הגוים אשר הדיחך ה' אלהיך שמה.
+AEL-0001197	03	12	Nitzavim 12	פרשת נצבים	Parashat Nitzavim	ונמצא
+AEL-0001198	03	13	Nitzavim 13	פרשת נצבים	Parashat Nitzavim	ובזה
+AEL-0001199	03	14	Nitzavim 14	פרשת נצבים	Parashat Nitzavim	או
+AEL-0001200	03	15	Nitzavim 15	פרשת נצבים	Parashat Nitzavim	ואפשר
+AEL-0001201	03	16	Nitzavim 16	פרשת נצבים	Parashat Nitzavim	ועוד
+AEL-0001202	03	17	Nitzavim 17	פרשת נצבים	Parashat Nitzavim	ובזה
+AEL-0001203	03	18	Nitzavim 18	פרשת נצבים	Parashat Nitzavim	ובזה
+AEL-0001204	03	19	Nitzavim 19	פרשת נצבים	Parashat Nitzavim	והנה
+AEL-0001205	03	20	Nitzavim 20	פרשת נצבים	Parashat Nitzavim	ובזה
+AEL-0001206	03	21	Nitzavim 21	פרשת נצבים	Parashat Nitzavim	והנה
+AEL-0001207	03	22	Nitzavim 22	פרשת נצבים	Parashat Nitzavim	והנה
+AEL-0001208	03	23	Nitzavim 23	פרשת נצבים	Parashat Nitzavim	או
+AEL-0001209	03	24	Nitzavim 24	פרשת נצבים	Parashat Nitzavim	או
+AEL-0001210	03	25	Nitzavim 25	פרשת נצבים	Parashat Nitzavim	
+AEL-0001211	03	1	Nitzavim 26	הפטרת נצבים	Haftarah of Parashat Nitzavim	ובזה
+AEL-0001212	03	2	Nitzavim 27	הפטרת נצבים	Haftarah of Parashat Nitzavim	או
+AEL-0001213	03	3	Nitzavim 28	הפטרת נצבים	Haftarah of Parashat Nitzavim	כי כארץ תוציא צמחה וכגנה זרועיה תצמיח כן אדני ה' יצמיח צדקה ותהלה וכו'.
+AEL-0001214	03	4	Nitzavim 29	הפטרת נצבים	Haftarah of Parashat Nitzavim	לא יאמר לך עוד עזובה ולארצך לא יאמר עוד שממה כי לך יקרא חפצי בה ולארצך בעולה כי חפץ ה' בך וארצך תבעל כי יבעל בחור בתולה יבעלוך בניך וכו'.
+AEL-0001215	03	5	Nitzavim 30	הפטרת נצבים	Haftarah of Parashat Nitzavim	ובזה
+AEL-0001216	03	6	Nitzavim 31	הפטרת נצבים	Haftarah of Parashat Nitzavim	בכל צרתם לו צר ומלאך פניו הושיעם באהבתו ובחמלתו הוא גאלם וינטלם וינשאם כל ימי עולם.
+AEL-0001217	03	7	Nitzavim 32	הפטרת נצבים	Haftarah of Parashat Nitzavim	נמצינו
+AEL-0001218	03	8	Nitzavim 33	הפטרת נצבים	Haftarah of Parashat Nitzavim	והנה
+AEL-0001219	03	9	Nitzavim 34	הפטרת נצבים	Haftarah of Parashat Nitzavim	ונמצא
+AEL-0001220	03	10	Nitzavim 35	הפטרת נצבים	Haftarah of Parashat Nitzavim	ובזה
+AEL-0001221	03	1	Vayeilech 1	פרשת וילך	Parashat Vayeilech	ויצו משה אותם לאמר מקץ שבע שנים במועד שנת השמטה בחג הסוכות בבא כל ישראל לראות את פני ה' אלהיך במקום אשר יבחר תקרא את התורה הזאת נגד כל ישראל באזניהם הקהל את העם האנשים והנשים והטף וכו' למען ישמעו ולמען ילמדו ויראו את ה' אלהיכם ושמרו לעשות את כל דברי התורה הזאת.
+AEL-0001222	03	2	Vayeilech 2	פרשת וילך	Parashat Vayeilech	ונמצא
+AEL-0001223	03	3	Vayeilech 3	פרשת וילך	Parashat Vayeilech	ובזה
+AEL-0001224	03	4	Vayeilech 4	פרשת וילך	Parashat Vayeilech	והנה
+AEL-0001225	03	1	Vayeilech 5	הפטרת וילך	Haftarah of Parashat Vayeilech	קחו עמכם דברים ושובו אל ה' אמרו אליו כל תשא עון וקח טוב.
+AEL-0001226	03	2	Vayeilech 6	הפטרת וילך	Haftarah of Parashat Vayeilech	או
+AEL-0001227	03	3	Vayeilech 7	הפטרת וילך	Haftarah of Parashat Vayeilech	או
+AEL-0001228	03	4	Vayeilech 8	הפטרת וילך	Haftarah of Parashat Vayeilech	או
+AEL-0001229	03	5	Vayeilech 9	הפטרת וילך	Haftarah of Parashat Vayeilech	או
+AEL-0001230	03	6	Vayeilech 10	הפטרת וילך	Haftarah of Parashat Vayeilech	מי אל כמוך נושא עון ועובר על פשע לשארית נחלתו לא החזיק לעד אפו כי חפץ חסד הוא.
+AEL-0001231	03	7	Vayeilech 11	הפטרת וילך	Haftarah of Parashat Vayeilech	ישוב ירחמנו יכבוש עונותינו ותשליך במצולות ים כל חטאתם תתן אמת ליעקב חסד לאברהם אשר נשבעת לאבותינו מימי קדם.
+AEL-0001232	03	8	Vayeilech 12	הפטרת וילך	Haftarah of Parashat Vayeilech	ובזה
+AEL-0001233	03	1	Ha'Azinu 1	פרשת האזינו	Parashat Ha'Azinu	יערוף כמטר לקחי תזל כטל אמרתי.
+AEL-0001234	03	2	Ha'Azinu 2	פרשת האזינו	Parashat Ha'Azinu	כי שם ה' אקרא הבו גודל לאלהינו.
+AEL-0001235	03	3	Ha'Azinu 3	פרשת האזינו	Parashat Ha'Azinu	או
+AEL-0001236	03	4	Ha'Azinu 4	פרשת האזינו	Parashat Ha'Azinu	זכור ימות עולם בינו שנות דר ודר שאל אביך ויגדך זקניך ויאמרו לך.
+AEL-0001237	03	5	Ha'Azinu 5	פרשת האזינו	Parashat Ha'Azinu	כי חלק ה' עמו יעקב חבל נחלתו.
+AEL-0001238	03	6	Ha'Azinu 6	פרשת האזינו	Parashat Ha'Azinu	ימצאהו בארץ מדבר ובתוהו ילל ישימון יסובבנהו יבוננהו יצרנהו כאישון עינו.
+AEL-0001239	03	7	Ha'Azinu 7	פרשת האזינו	Parashat Ha'Azinu	כי דור תהפוכות המה בנים לא אמון בם.
+AEL-0001240	03	8	Ha'Azinu 8	פרשת האזינו	Parashat Ha'Azinu	ונמצא
+AEL-0001241	03	9	Ha'Azinu 9	פרשת האזינו	Parashat Ha'Azinu	ובזה
+AEL-0001242	03	10	Ha'Azinu 10	פרשת האזינו	Parashat Ha'Azinu	לו חכמו ישכילו זאת יבינו לאחריתם.
+AEL-0001243	03	11	Ha'Azinu 11	פרשת האזינו	Parashat Ha'Azinu	או
+AEL-0001244	03	12	Ha'Azinu 12	פרשת האזינו	Parashat Ha'Azinu	או
+AEL-0001245	03	13	Ha'Azinu 13	פרשת האזינו	Parashat Ha'Azinu	אשר חלב זבחמו יאכלו ישתו יין נסיכם יקומו ויעזרכם יהי עליכם סתרה.
+AEL-0001246	03	14	Ha'Azinu 14	פרשת האזינו	Parashat Ha'Azinu	או
+AEL-0001247	03	1	Ha'Azinu 15	הפטרת האזינו	Haftarah of Parashat Ha'Azinu	מהולל אקרא ה' ומאויבי אושע.
+AEL-0001248	03	2	Ha'Azinu 16	הפטרת האזינו	Haftarah of Parashat Ha'Azinu	כי שמרתי דרכי ה' ולא רשעתי מאלהי.
+AEL-0001249	03	3	Ha'Azinu 17	הפטרת האזינו	Haftarah of Parashat Ha'Azinu	כי בכה ארוץ גדוד.
+AEL-0001250	03	4	Ha'Azinu 18	הפטרת האזינו	Haftarah of Parashat Ha'Azinu	מגדול ישועות מלכו ועושה חסד למשיחו לדוד ולזדעו עד עולם.
+AEL-0001251	03	5	Ha'Azinu 19	הפטרת האזינו	Haftarah of Parashat Ha'Azinu	או
+AEL-0001252	03	6	Ha'Azinu 20	הפטרת האזינו	Haftarah of Parashat Ha'Azinu	והנה
+AEL-0001253	03	1	V'Zot HaBerachah 1	פרשת וזאת הברכה	Parashat V'Zot HaBerachah	וזאת הברכה אשר ברך משה איש האלהים וכו'.
+AEL-0001254	03	2	V'Zot HaBerachah 2	פרשת וזאת הברכה	Parashat V'Zot HaBerachah	או
+AEL-0001255	03	3	V'Zot HaBerachah 3	פרשת וזאת הברכה	Parashat V'Zot HaBerachah	והב תוכו לרגליך ישא מדברותיך.
+AEL-0001256	03	4	V'Zot HaBerachah 4	פרשת וזאת הברכה	Parashat V'Zot HaBerachah	או
+AEL-0001257	03	5	V'Zot HaBerachah 5	פרשת וזאת הברכה	Parashat V'Zot HaBerachah	תורה צוה לנו משה מורשה קהלת יעקב.
+AEL-0001258	03	6	V'Zot HaBerachah 6	פרשת וזאת הברכה	Parashat V'Zot HaBerachah	ולאשר אמר ברוך מבנים אשר.
+AEL-0001259	03	7	V'Zot HaBerachah 7	פרשת וזאת הברכה	Parashat V'Zot HaBerachah	וישכון ישראל בטח בדד.
+AEL-0001260	03	8	V'Zot HaBerachah 8	פרשת וזאת הברכה	Parashat V'Zot HaBerachah	איך
+AEL-0001261	03	9	V'Zot HaBerachah 9	פרשת וזאת הברכה	Parashat V'Zot HaBerachah	ובזה
+AEL-0001262	03	10	V'Zot HaBerachah 10	פרשת וזאת הברכה	Parashat V'Zot HaBerachah	והנה
+AEL-0001263	03	11	V'Zot HaBerachah 11	פרשת וזאת הברכה	Parashat V'Zot HaBerachah	והנה
+AEL-0001264	03	12	V'Zot HaBerachah 12	פרשת וזאת הברכה	Parashat V'Zot HaBerachah	והנה
+AEL-0001265	03	13	V'Zot HaBerachah 13	פרשת וזאת הברכה	Parashat V'Zot HaBerachah	ואפשר
+AEL-0001266	03	14	V'Zot HaBerachah 14	פרשת וזאת הברכה	Parashat V'Zot HaBerachah	או
+AEL-0001267	03	1	Haftarah for Shabbat Erev Rosh Chodesh 1	הפטרת שבת ערב ראש חודש	Haftarah for Shabbat Erev Rosh Chodesh	ושלשת תרד מאד.
+AEL-0001268	03	2	Haftarah for Shabbat Erev Rosh Chodesh 2	הפטרת שבת ערב ראש חודש	Haftarah for Shabbat Erev Rosh Chodesh	ובזה
+AEL-0001269	03	3	Haftarah for Shabbat Erev Rosh Chodesh 3	הפטרת שבת ערב ראש חודש	Haftarah for Shabbat Erev Rosh Chodesh	ויתן יהונתן את כליו אל הנער אשר לו ויאמר לו לך הבא העיר.
+AEL-0001270	03	4	Haftarah for Shabbat Erev Rosh Chodesh 4	הפטרת שבת ערב ראש חודש	Haftarah for Shabbat Erev Rosh Chodesh	הנער בא ודוד קם מאצל הנגב ויפול לאפיו ארצה וישתחו שלוש פעמים וישקו איש את רעהו ויבכו איש את רעהו עד דוד הגדיל.
+AEL-0001271	03	5	Haftarah for Shabbat Erev Rosh Chodesh 5	הפטרת שבת ערב ראש חודש	Haftarah for Shabbat Erev Rosh Chodesh	או
+AEL-0001272	03	6	Haftarah for Shabbat Erev Rosh Chodesh 6	הפטרת שבת ערב ראש חודש	Haftarah for Shabbat Erev Rosh Chodesh	או
+AEL-0001273	03	7	Haftarah for Shabbat Erev Rosh Chodesh 7	הפטרת שבת ערב ראש חודש	Haftarah for Shabbat Erev Rosh Chodesh	או
+AEL-0001274	03	1	Haftarah for Shabbat Rosh Chodesh 1	הפטרת שבת ראש חודש	Haftarah for Shabbat Rosh Chodesh	כה אמר ה' השמים כסאי והארץ הדום רגלי אי זה בית אשר תבנו לי ואי זה מקום מנוחתי.
+AEL-0001275	03	2	Haftarah for Shabbat Rosh Chodesh 2	הפטרת שבת ראש חודש	Haftarah for Shabbat Rosh Chodesh	ואת כל אלה ידי עשתה ויהיו כל אלה נאם ה'.
+AEL-0001276	03	3	Haftarah for Shabbat Rosh Chodesh 3	הפטרת שבת ראש חודש	Haftarah for Shabbat Rosh Chodesh	או
+AEL-0001277	03	4	Haftarah for Shabbat Rosh Chodesh 4	הפטרת שבת ראש חודש	Haftarah for Shabbat Rosh Chodesh	או
+AEL-0001278	03	5	Haftarah for Shabbat Rosh Chodesh 5	הפטרת שבת ראש חודש	Haftarah for Shabbat Rosh Chodesh	שמחו את ירושלים וגילו בה כל אוהביה.
+AEL-0001279	03	6	Haftarah for Shabbat Rosh Chodesh 6	הפטרת שבת ראש חודש	Haftarah for Shabbat Rosh Chodesh	שישו אתה משוש וכו'.
+AEL-0001280	03	7	Haftarah for Shabbat Rosh Chodesh 7	הפטרת שבת ראש חודש	Haftarah for Shabbat Rosh Chodesh	למען תינקו ושבעתם משד תנחומיה.
+AEL-0001281	03	8	Haftarah for Shabbat Rosh Chodesh 8	הפטרת שבת ראש חודש	Haftarah for Shabbat Rosh Chodesh	על צד תנשאו ועל ברכים תשעושעו.
+AEL-0001282	03	9	Haftarah for Shabbat Rosh Chodesh 9	הפטרת שבת ראש חודש	Haftarah for Shabbat Rosh Chodesh	

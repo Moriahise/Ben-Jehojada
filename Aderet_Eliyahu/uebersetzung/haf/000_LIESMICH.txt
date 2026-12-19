@@ -1,0 +1,1 @@
+## Speicher haf (Haftarot fuer Shabbat Erev Rosh Chodesh und Shabbat Rosh Chodesh) – Zeilen "@<Ref> = <Englisch>", "!<Ref> = Prüffall", "%<Ref> = PRUEFEN gesehen" (siehe ae_uebersetzung.py)

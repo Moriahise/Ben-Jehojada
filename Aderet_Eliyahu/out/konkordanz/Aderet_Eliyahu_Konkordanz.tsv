@@ -1,0 +1,96 @@
+band	reihe	gruppe	art	quelle_ref	sefaria_ref	he_title	en_title	ueberschrift_druck	erste_id	letzte_id	segmente	he_konsonanten	seiten_ca
+01	I	VOR	vorspann	Title Page	Aderet Eliyahu (Rabbi Yosef Chaim), Title Page	שער הספר	Title Page	שער	AEL-0000001	AEL-0000001	1	896	0.9
+01	I	VOR	vorspann	Introduction	Aderet Eliyahu (Rabbi Yosef Chaim), Introduction	הקדמה	Introduction	הקדמה	AEL-0000002	AEL-0000013	12	4820	4.7
+01	I	BER	parascha	Bereshit 1–14	Aderet Eliyahu (Rabbi Yosef Chaim), Bereshit 1–14	פרשת בראשית	Parashat Bereshit	בראשית	AEL-0000014	AEL-0000027	14	12349	12.0
+01	I	BER	haftara	Bereshit 15–15	Aderet Eliyahu (Rabbi Yosef Chaim), Bereshit 15–15	הפטרת בראשית	Haftarah of Parashat Bereshit	הפטרה	AEL-0000028	AEL-0000028	1	618	0.6
+01	I	BER	parascha	Noach 1–12	Aderet Eliyahu (Rabbi Yosef Chaim), Noach 1–12	פרשת נח	Parashat Noach	נח	AEL-0000029	AEL-0000040	12	8443	8.2
+01	I	BER	parascha	Lech Lecha 1–37	Aderet Eliyahu (Rabbi Yosef Chaim), Lech Lecha 1–37	פרשת לך לך	Parashat Lech Lecha	לך לך	AEL-0000041	AEL-0000077	37	28049	27.3
+01	I	BER	haftara	Lech Lecha 38–42	Aderet Eliyahu (Rabbi Yosef Chaim), Lech Lecha 38–42	הפטרת לך לך	Haftarah of Parashat Lech Lecha	הפטרה	AEL-0000078	AEL-0000082	5	3734	3.6
+01	I	BER	parascha	Vayera 1–12	Aderet Eliyahu (Rabbi Yosef Chaim), Vayera 1–12	פרשת וירא	Parashat Vayera	וירא	AEL-0000083	AEL-0000094	12	7667	7.5
+01	I	BER	haftara	Vayera 13–15	Aderet Eliyahu (Rabbi Yosef Chaim), Vayera 13–15	הפטרת וירא	Haftarah of Parashat Vayera	הפטרת וירא	AEL-0000095	AEL-0000097	3	6811	6.6
+01	I	BER	parascha	Chayei Sara 1–15	Aderet Eliyahu (Rabbi Yosef Chaim), Chayei Sara 1–15	פרשת חיי שרה	Parashat Chayei Sara	חיי שרה	AEL-0000098	AEL-0000112	15	11659	11.4
+01	I	BER	haftara	Chayei Sara 16–16	Aderet Eliyahu (Rabbi Yosef Chaim), Chayei Sara 16–16	הפטרת חיי שרה	Haftarah of Parashat Chayei Sara	הפטרת חיי שרה	AEL-0000113	AEL-0000113	1	1760	1.7
+01	I	BER	parascha	Toldot 1–18	Aderet Eliyahu (Rabbi Yosef Chaim), Toldot 1–18	פרשת תולדות	Parashat Toldot	תולדות	AEL-0000114	AEL-0000131	18	24558	23.9
+01	I	BER	haftara	Toldot 19–20	Aderet Eliyahu (Rabbi Yosef Chaim), Toldot 19–20	הפטרת תולדות	Haftarah of Parashat Toldot	הפטרת תולדות	AEL-0000132	AEL-0000133	2	4760	4.6
+01	I	BER	parascha	Vayetzei 1–23	Aderet Eliyahu (Rabbi Yosef Chaim), Vayetzei 1–23	פרשת ויצא	Parashat Vayetzei	ויצא	AEL-0000134	AEL-0000156	23	18455	18.0
+01	I	BER	haftara	Vayetzei 24–24	Aderet Eliyahu (Rabbi Yosef Chaim), Vayetzei 24–24	הפטרת ויצא	Haftarah of Parashat Vayetzei	הפטרת ויצא	AEL-0000157	AEL-0000157	1	847	0.8
+01	I	BER	parascha	Vayishlach 1–28	Aderet Eliyahu (Rabbi Yosef Chaim), Vayishlach 1–28	פרשת וישלח	Parashat Vayishlach	וישלח	AEL-0000158	AEL-0000185	28	18971	18.5
+01	I	BER	haftara	Vayishlach 29–31	Aderet Eliyahu (Rabbi Yosef Chaim), Vayishlach 29–31	הפטרת וישלח	Haftarah of Parashat Vayishlach	הפטרת וישלח	AEL-0000186	AEL-0000188	3	869	0.8
+01	I	BER	parascha	Vayeshev 1–16	Aderet Eliyahu (Rabbi Yosef Chaim), Vayeshev 1–16	פרשת וישב	Parashat Vayeshev	וישב	AEL-0000189	AEL-0000204	16	13602	13.3
+01	I	BER	haftara	Vayeshev 17–24	Aderet Eliyahu (Rabbi Yosef Chaim), Vayeshev 17–24	הפטרת וישב	Haftarah of Parashat Vayeshev	הפטרת וישב	AEL-0000205	AEL-0000212	8	7546	7.4
+01	I	BER	parascha	Miketz 1–40	Aderet Eliyahu (Rabbi Yosef Chaim), Miketz 1–40	פרשת מקץ	Parashat Miketz	מקץ	AEL-0000213	AEL-0000252	40	29154	28.4
+01	I	BER	parascha	Vayigash 1–19	Aderet Eliyahu (Rabbi Yosef Chaim), Vayigash 1–19	פרשת ויגש	Parashat Vayigash	ויגש	AEL-0000253	AEL-0000271	19	20843	20.3
+01	I	BER	haftara	Vayigash 20–23	Aderet Eliyahu (Rabbi Yosef Chaim), Vayigash 20–23	הפטרת ויגש	Haftarah of Parashat Vayigash	הפטרת ויגש	AEL-0000272	AEL-0000275	4	1695	1.7
+01	I	BER	parascha	Vayechi 1–22	Aderet Eliyahu (Rabbi Yosef Chaim), Vayechi 1–22	פרשת ויחי	Parashat Vayechi	ויחי	AEL-0000276	AEL-0000297	22	12814	12.5
+01	I	BER	haftara	Vayechi 23–26	Aderet Eliyahu (Rabbi Yosef Chaim), Vayechi 23–26	הפטרת ויחי	Haftarah of Parashat Vayechi	הפטרת ויחי	AEL-0000298	AEL-0000301	4	2731	2.7
+01	I	SHM	parascha	Shemot 1–20	Aderet Eliyahu (Rabbi Yosef Chaim), Shemot 1–20	פרשת שמות	Parashat Shemot	שמות	AEL-0000302	AEL-0000321	20	26931	26.3
+01	I	SHM	haftara	Shemot 21–40	Aderet Eliyahu (Rabbi Yosef Chaim), Shemot 21–40	הפטרת שמות	Haftarah of Parashat Shemot	הפטרת שמות	AEL-0000322	AEL-0000341	20	23086	22.5
+01	I	SHM	parascha	Vaera 1–11	Aderet Eliyahu (Rabbi Yosef Chaim), Vaera 1–11	פרשת וארא	Parashat Vaera	וארא	AEL-0000342	AEL-0000352	11	14540	14.2
+01	I	SHM	haftara	Vaera 12–19	Aderet Eliyahu (Rabbi Yosef Chaim), Vaera 12–19	הפטרת וארא	Haftarah of Parashat Vaera	הפטרת וארא	AEL-0000353	AEL-0000360	8	2986	2.9
+01	I	SHM	parascha	Bo 1–27	Aderet Eliyahu (Rabbi Yosef Chaim), Bo 1–27	פרשת בא	Parashat Bo	בא	AEL-0000361	AEL-0000387	27	29598	28.9
+01	I	SHM	haftara	Bo 28–33	Aderet Eliyahu (Rabbi Yosef Chaim), Bo 28–33	הפטרת בא	Haftarah of Parashat Bo	הפטרת בא	AEL-0000388	AEL-0000393	6	4073	4.0
+01	I	SHM	parascha	Beshalach 1–20	Aderet Eliyahu (Rabbi Yosef Chaim), Beshalach 1–20	פרשת בשלח	Parashat Beshalach	בשלח	AEL-0000394	AEL-0000413	20	11978	11.7
+01	I	SHM	haftara	Beshalach 21–26	Aderet Eliyahu (Rabbi Yosef Chaim), Beshalach 21–26	הפטרת בשלח	Haftarah of Parashat Beshalach	הפטרת בשלח	AEL-0000414	AEL-0000419	6	5568	5.4
+01	I	SHM	parascha	Yitro 1–30	Aderet Eliyahu (Rabbi Yosef Chaim), Yitro 1–30	פרשת יתרו	Parashat Yitro	יתרו	AEL-0000420	AEL-0000449	30	32314	31.5
+01	I	SHM	haftara	Yitro 31–33	Aderet Eliyahu (Rabbi Yosef Chaim), Yitro 31–33	הפטרת יתרו	Haftarah of Parashat Yitro	הפטרת יתרו	AEL-0000450	AEL-0000452	3	1868	1.8
+01	I	SHM	parascha	Mishpatim 1–24	Aderet Eliyahu (Rabbi Yosef Chaim), Mishpatim 1–24	פרשת משפטים	Parashat Mishpatim	משפטים	AEL-0000453	AEL-0000476	24	24475	23.9
+01	I	SHM	parascha	Terumah 1–14	Aderet Eliyahu (Rabbi Yosef Chaim), Terumah 1–14	פרשת תרומה	Parashat Terumah	תרומה	AEL-0000477	AEL-0000490	14	20327	19.8
+01	I	SHM	haftara	Terumah 15–20	Aderet Eliyahu (Rabbi Yosef Chaim), Terumah 15–20	הפטרת תרומה	Haftarah of Parashat Terumah	הפטרת תרומה	AEL-0000491	AEL-0000496	6	2463	2.4
+01	I	SHM	parascha	Tetzaveh 1–16	Aderet Eliyahu (Rabbi Yosef Chaim), Tetzaveh 1–16	פרשת תצוה	Parashat Tetzaveh	תצוה	AEL-0000497	AEL-0000512	16	19789	19.3
+01	I	SHM	parascha	Ki Tisa 1–20	Aderet Eliyahu (Rabbi Yosef Chaim), Ki Tisa 1–20	פרשת כי תשא	Parashat Ki Tisa	כי תשא	AEL-0000513	AEL-0000532	20	31934	31.1
+01	I	SHM	haftara	Ki Tisa 21–35	Aderet Eliyahu (Rabbi Yosef Chaim), Ki Tisa 21–35	הפטרת כי תשא	Haftarah of Parashat Ki Tisa	הפטרת כי תשא	AEL-0000533	AEL-0000547	15	15694	15.3
+01	I	SHM	parascha	Vayakhel 1–19	Aderet Eliyahu (Rabbi Yosef Chaim), Vayakhel 1–19	פרשת ויקהל	Parashat Vayakhel	ויקהל	AEL-0000548	AEL-0000566	19	21693	21.2
+01	I	SHM	haftara	Vayakhel 20–21	Aderet Eliyahu (Rabbi Yosef Chaim), Vayakhel 20–21	הפטרת ויקהל	Haftarah of Parashat Vayakhel	הפטרת ויקהל	AEL-0000567	AEL-0000568	2	3655	3.6
+01	I	SHM	parascha	Pekudei 1–3	Aderet Eliyahu (Rabbi Yosef Chaim), Pekudei 1–3	פרשת פקודי	Parashat Pekudei	פקודי	AEL-0000569	AEL-0000571	3	4176	4.1
+02	II	VAY	parascha	Vayikra 1–14	Aderet Eliyahu (Rabbi Yosef Chaim), Vayikra 1–14	פרשת ויקרא	Parashat Vayikra	ויקרא	AEL-0000572	AEL-0000585	14	19092	18.6
+02	II	VAY	haftara	Vayikra 15–21	Aderet Eliyahu (Rabbi Yosef Chaim), Vayikra 15–21	הפטרת ויקרא	Haftarah of Parashat Vayikra	הפטרת ויקרא	AEL-0000586	AEL-0000592	7	11866	11.6
+02	II	VAY	parascha	Tzav 1–5	Aderet Eliyahu (Rabbi Yosef Chaim), Tzav 1–5	פרשת צו	Parashat Tzav	צו	AEL-0000593	AEL-0000597	5	7576	7.4
+02	II	VAY	parascha	Shmini 1–5	Aderet Eliyahu (Rabbi Yosef Chaim), Shmini 1–5	פרשת שמיני	Parashat Shmini	שמיני	AEL-0000598	AEL-0000602	5	7369	7.2
+02	II	VAY	parascha	Tazria 1–11	Aderet Eliyahu (Rabbi Yosef Chaim), Tazria 1–11	פרשת תזריע	Parashat Tazria	תזריע	AEL-0000603	AEL-0000613	11	9450	9.2
+02	II	VAY	parascha	Metzora 1–18	Aderet Eliyahu (Rabbi Yosef Chaim), Metzora 1–18	פרשת מצורע	Parashat Metzora	מצורע	AEL-0000614	AEL-0000631	18	17318	16.9
+02	II	VAY	parascha	Achrei Mot 1–3	Aderet Eliyahu (Rabbi Yosef Chaim), Achrei Mot 1–3	פרשת אחרי מות	Parashat Achrei Mot	אחרי מות	AEL-0000632	AEL-0000634	3	1687	1.6
+02	II	VAY	parascha	Kedoshim 1–12	Aderet Eliyahu (Rabbi Yosef Chaim), Kedoshim 1–12	פרשת קדושים	Parashat Kedoshim	קדושים	AEL-0000635	AEL-0000646	12	10892	10.6
+02	II	VAY	parascha	Emor 1–26	Aderet Eliyahu (Rabbi Yosef Chaim), Emor 1–26	פרשת אמור	Parashat Emor	אמור	AEL-0000647	AEL-0000672	26	31121	30.3
+02	II	VAY	parascha	Behar 1–6	Aderet Eliyahu (Rabbi Yosef Chaim), Behar 1–6	פרשת בהר	Parashat Behar	בהר	AEL-0000673	AEL-0000678	6	8276	8.1
+02	II	VAY	parascha	Bechukotai 1–30	Aderet Eliyahu (Rabbi Yosef Chaim), Bechukotai 1–30	פרשת בחוקתי	Parashat Bechukotai	בחוקתי	AEL-0000679	AEL-0000708	30	33836	33.0
+02	II	BAM	parascha	Bamidbar 1–9	Aderet Eliyahu (Rabbi Yosef Chaim), Bamidbar 1–9	פרשת במדבר	Parashat Bamidbar	במדבר	AEL-0000709	AEL-0000717	9	10005	9.8
+02	II	BAM	haftara	Bamidbar 10–11	Aderet Eliyahu (Rabbi Yosef Chaim), Bamidbar 10–11	הפטרת במדבר	Haftarah of Parashat Bamidbar	הפטרת במדבר	AEL-0000718	AEL-0000719	2	750	0.7
+02	II	BAM	parascha	Nasso 1–10	Aderet Eliyahu (Rabbi Yosef Chaim), Nasso 1–10	פרשת נשא	Parashat Nasso	נשא	AEL-0000720	AEL-0000729	10	7068	6.9
+02	II	BAM	haftara	Nasso 11–12	Aderet Eliyahu (Rabbi Yosef Chaim), Nasso 11–12	הפטרת נשא	Haftarah of Parashat Nasso	הפטרת נשא	AEL-0000730	AEL-0000731	2	930	0.9
+02	II	BAM	parascha	Beha'alotcha 1–22	Aderet Eliyahu (Rabbi Yosef Chaim), Beha'alotcha 1–22	פרשת בהעלותך	Parashat Beha'alotcha	בהעלותך	AEL-0000732	AEL-0000753	22	23816	23.2
+02	II	BAM	haftara	Beha'alotcha 23–25	Aderet Eliyahu (Rabbi Yosef Chaim), Beha'alotcha 23–25	הפטרת בהעלותך	Haftarah of Parashat Beha'alotcha	הפטרת בהעלותך	AEL-0000754	AEL-0000756	3	1824	1.8
+02	II	BAM	parascha	Sh'lach 1–15	Aderet Eliyahu (Rabbi Yosef Chaim), Sh'lach 1–15	פרשת שלח	Parashat Sh'lach	שלח	AEL-0000757	AEL-0000771	15	13123	12.8
+02	II	BAM	haftara	Sh'lach 16–18	Aderet Eliyahu (Rabbi Yosef Chaim), Sh'lach 16–18	הפטרת שלח	Haftarah of Parashat Sh'lach	הפטרת שלח לך	AEL-0000772	AEL-0000774	3	4228	4.1
+02	II	BAM	parascha	Korach 1–42	Aderet Eliyahu (Rabbi Yosef Chaim), Korach 1–42	פרשת קרח	Parashat Korach	קרח	AEL-0000775	AEL-0000816	42	54304	52.9
+02	II	BAM	parascha	Chukat 1–46	Aderet Eliyahu (Rabbi Yosef Chaim), Chukat 1–46	פרשת חקת	Parashat Chukat	חקת	AEL-0000817	AEL-0000862	46	48986	47.8
+02	II	BAM	parascha	Balak 1–80	Aderet Eliyahu (Rabbi Yosef Chaim), Balak 1–80	פרשת בלק	Parashat Balak	בלק	AEL-0000863	AEL-0000942	80	79379	77.4
+02	II	BAM	haftara	Balak 81–82	Aderet Eliyahu (Rabbi Yosef Chaim), Balak 81–82	הפטרת בלק	Haftarah of Parashat Balak	הפטרת בלק	AEL-0000943	AEL-0000944	2	1538	1.5
+02	II	BAM	parascha	Pinchas 1–27	Aderet Eliyahu (Rabbi Yosef Chaim), Pinchas 1–27	פרשת פנחס	Parashat Pinchas	פנחס	AEL-0000945	AEL-0000971	27	24905	24.3
+02	II	BAM	haftara	Pinchas 28–31	Aderet Eliyahu (Rabbi Yosef Chaim), Pinchas 28–31	הפטרת פנחס	Haftarah of Parashat Pinchas	הפטרת פינחס	AEL-0000972	AEL-0000975	4	4533	4.4
+02	II	BAM	parascha	Matot 1–19	Aderet Eliyahu (Rabbi Yosef Chaim), Matot 1–19	פרשת מטות	Parashat Matot	מטות	AEL-0000976	AEL-0000994	19	21629	21.1
+02	II	BAM	haftara	Matot 20–21	Aderet Eliyahu (Rabbi Yosef Chaim), Matot 20–21	הפטרת מטות	Haftarah of Parashat Matot	הפטרת מטות	AEL-0000995	AEL-0000996	2	2440	2.4
+02	II	BAM	parascha	Masei 1–10	Aderet Eliyahu (Rabbi Yosef Chaim), Masei 1–10	פרשת מסעי	Parashat Masei	מסעי	AEL-0000997	AEL-0001006	10	8007	7.8
+02	II	BAM	haftara	Masei 11–19	Aderet Eliyahu (Rabbi Yosef Chaim), Masei 11–19	הפטרת מסעי	Haftarah of Parashat Masei	הפטרת מסעי	AEL-0001007	AEL-0001015	9	8221	8.0
+03	III	DEV	parascha	Devarim 1–18	Aderet Eliyahu (Rabbi Yosef Chaim), Devarim 1–18	פרשת דברים	Parashat Devarim	דברים	AEL-0001016	AEL-0001033	18	23677	23.1
+03	III	DEV	haftara	Devarim 19–24	Aderet Eliyahu (Rabbi Yosef Chaim), Devarim 19–24	הפטרת דברים	Haftarah of Parashat Devarim	הפטרת דברים	AEL-0001034	AEL-0001039	6	8128	7.9
+03	III	DEV	parascha	Vaetchanan 1–26	Aderet Eliyahu (Rabbi Yosef Chaim), Vaetchanan 1–26	פרשת ואתחנן	Parashat Vaetchanan	ואתחנן	AEL-0001040	AEL-0001065	26	28532	27.8
+03	III	DEV	haftara	Vaetchanan 27–36	Aderet Eliyahu (Rabbi Yosef Chaim), Vaetchanan 27–36	הפטרת ואתחנן	Haftarah of Parashat Vaetchanan	הפטרת ואתחנן	AEL-0001066	AEL-0001075	10	6782	6.6
+03	III	DEV	parascha	Eikev 1–27	Aderet Eliyahu (Rabbi Yosef Chaim), Eikev 1–27	פרשת עקב	Parashat Eikev	עקב	AEL-0001076	AEL-0001102	27	26080	25.4
+03	III	DEV	haftara	Eikev 28–31	Aderet Eliyahu (Rabbi Yosef Chaim), Eikev 28–31	הפטרת עקב	Haftarah of Parashat Eikev	הפטרת עקב	AEL-0001103	AEL-0001106	4	3358	3.3
+03	III	DEV	parascha	Re'eh 1–7	Aderet Eliyahu (Rabbi Yosef Chaim), Re'eh 1–7	פרשת ראה	Parashat Re'eh	ראה	AEL-0001107	AEL-0001113	7	8037	7.8
+03	III	DEV	haftara	Re'eh 8–14	Aderet Eliyahu (Rabbi Yosef Chaim), Re'eh 8–14	הפטרת ראה	Haftarah of Parashat Re'eh	הפטרת ראה	AEL-0001114	AEL-0001120	7	5719	5.6
+03	III	DEV	parascha	Shoftim 1–13	Aderet Eliyahu (Rabbi Yosef Chaim), Shoftim 1–13	פרשת שופטים	Parashat Shoftim	שופטים	AEL-0001121	AEL-0001133	13	10319	10.1
+03	III	DEV	haftara	Shoftim 14–17	Aderet Eliyahu (Rabbi Yosef Chaim), Shoftim 14–17	הפטרת שופטים	Haftarah of Parashat Shoftim	הפטרת שופטים	AEL-0001134	AEL-0001137	4	1809	1.8
+03	III	DEV	parascha	Ki Teitzei 1–17	Aderet Eliyahu (Rabbi Yosef Chaim), Ki Teitzei 1–17	פרשת כי תצא	Parashat Ki Teitzei	כי תצא	AEL-0001138	AEL-0001154	17	25406	24.8
+03	III	DEV	haftara	Ki Teitzei 18–23	Aderet Eliyahu (Rabbi Yosef Chaim), Ki Teitzei 18–23	הפטרת כי תצא	Haftarah of Parashat Ki Teitzei	הפטרת כי תצא	AEL-0001155	AEL-0001160	6	5205	5.1
+03	III	DEV	parascha	Ki Tavo 1–23	Aderet Eliyahu (Rabbi Yosef Chaim), Ki Tavo 1–23	פרשת כי תבוא	Parashat Ki Tavo	כי תבוא	AEL-0001161	AEL-0001183	23	24109	23.5
+03	III	DEV	haftara	Ki Tavo 24–25	Aderet Eliyahu (Rabbi Yosef Chaim), Ki Tavo 24–25	הפטרת כי תבוא	Haftarah of Parashat Ki Tavo	הפטרת כי תבא	AEL-0001184	AEL-0001185	2	1676	1.6
+03	III	DEV	parascha	Nitzavim 1–25	Aderet Eliyahu (Rabbi Yosef Chaim), Nitzavim 1–25	פרשת נצבים	Parashat Nitzavim	נצבים	AEL-0001186	AEL-0001210	25	15809	15.4
+03	III	DEV	haftara	Nitzavim 26–35	Aderet Eliyahu (Rabbi Yosef Chaim), Nitzavim 26–35	הפטרת נצבים	Haftarah of Parashat Nitzavim	הפטרת נצבים	AEL-0001211	AEL-0001220	10	10163	9.9
+03	III	DEV	parascha	Vayeilech 1–4	Aderet Eliyahu (Rabbi Yosef Chaim), Vayeilech 1–4	פרשת וילך	Parashat Vayeilech	וילך	AEL-0001221	AEL-0001224	4	4577	4.5
+03	III	DEV	haftara	Vayeilech 5–12	Aderet Eliyahu (Rabbi Yosef Chaim), Vayeilech 5–12	הפטרת וילך	Haftarah of Parashat Vayeilech	הפטרת וילך	AEL-0001225	AEL-0001232	8	8253	8.0
+03	III	DEV	parascha	Ha'Azinu 1–14	Aderet Eliyahu (Rabbi Yosef Chaim), Ha'Azinu 1–14	פרשת האזינו	Parashat Ha'Azinu	האזינו	AEL-0001233	AEL-0001246	14	14032	13.7
+03	III	DEV	haftara	Ha'Azinu 15–20	Aderet Eliyahu (Rabbi Yosef Chaim), Ha'Azinu 15–20	הפטרת האזינו	Haftarah of Parashat Ha'Azinu	הפטרת האזינו	AEL-0001247	AEL-0001252	6	5262	5.1
+03	III	DEV	parascha	V'Zot HaBerachah 1–14	Aderet Eliyahu (Rabbi Yosef Chaim), V'Zot HaBerachah 1–14	פרשת וזאת הברכה	Parashat V'Zot HaBerachah	וזאת הברכה	AEL-0001253	AEL-0001266	14	11154	10.9
+03	III	HAF	anhang	Haftarah for Shabbat Erev Rosh Chodesh	Aderet Eliyahu (Rabbi Yosef Chaim), Haftarah for Shabbat Erev Rosh Chodesh	הפטרת שבת ערב ראש חודש	Haftarah for Shabbat Erev Rosh Chodesh	הפטרת שבת ערב ראש חודש	AEL-0001267	AEL-0001273	7	5033	4.9
+03	III	HAF	anhang	Haftarah for Shabbat Rosh Chodesh	Aderet Eliyahu (Rabbi Yosef Chaim), Haftarah for Shabbat Rosh Chodesh	הפטרת שבת ראש חודש	Haftarah for Shabbat Rosh Chodesh	הפטרת שבת ראש חודש	AEL-0001274	AEL-0001282	9	6613	6.4

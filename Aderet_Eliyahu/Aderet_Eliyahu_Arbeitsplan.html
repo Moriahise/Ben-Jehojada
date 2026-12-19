@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aderet Eliyahu · Arbeitsplan</title>
+<style>
+  :root {
+    --bg: #fbfaf7; --fg: #1f2328; --muted: #5d636b; --line: #e3e0d8; --card: #ffffff;
+    --accent: #7a4b16; --accent-soft: #f4ebdd; --ok: #1f7a3d; --ok-soft: #e3f3e8;
+    --work: #9a5b00; --work-soft: #fdf0d9; --todo: #5d636b; --todo-soft: #eeede9;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #17181a; --fg: #e8e6e1; --muted: #a3a6ab; --line: #34363a; --card: #1f2023;
+      --accent: #e0a964; --accent-soft: #3a2d1c; --ok: #6fd08f; --ok-soft: #1f3326;
+      --work: #f0b453; --work-soft: #3b2e17; --todo: #a3a6ab; --todo-soft: #2a2b2e;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #17181a; --fg: #e8e6e1; --muted: #a3a6ab; --line: #34363a; --card: #1f2023;
+    --accent: #e0a964; --accent-soft: #3a2d1c; --ok: #6fd08f; --ok-soft: #1f3326;
+    --work: #f0b453; --work-soft: #3b2e17; --todo: #a3a6ab; --todo-soft: #2a2b2e;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg);
+         font: 16px/1.55 Georgia, "Times New Roman", serif; }
+  main { max-width: 980px; margin: 0 auto; padding: 32px 16px 64px; }
+  h1 { font-size: 2rem; margin: 0 0 4px; letter-spacing: .01em; }
+  h1 .he { font-weight: normal; color: var(--accent); }
+  .sub { color: var(--muted); margin: 0 0 28px; font-family: system-ui, sans-serif; font-size: .95rem; }
+  h2 { font-size: 1.35rem; margin: 40px 0 12px; padding-bottom: 6px; border-bottom: 2px solid var(--line); }
+  h3 { font-size: 1.08rem; margin: 22px 0 8px; }
+  p, li { max-width: 74ch; }
+  code { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: .86em;
+         background: var(--accent-soft); padding: 1px 5px; border-radius: 4px; overflow-wrap: anywhere; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; margin: 16px 0; }
+  .kpi { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+  .kpi b { display: block; font-size: 1.45rem; font-family: system-ui, sans-serif; }
+  .kpi span { color: var(--muted); font-size: .88rem; font-family: system-ui, sans-serif; }
+  .note { background: var(--accent-soft); border-left: 4px solid var(--accent); padding: 12px 16px; border-radius: 6px; margin: 16px 0; }
+  .note.warn { background: var(--work-soft); border-left-color: var(--work); }
+  ol.steps { counter-reset: s; list-style: none; padding: 0; margin: 0; }
+  ol.steps > li { counter-increment: s; position: relative; padding: 12px 14px 12px 54px; margin: 10px 0;
+                  background: var(--card); border: 1px solid var(--line); border-radius: 10px; max-width: none; }
+  ol.steps > li::before { content: counter(s); position: absolute; left: 14px; top: 12px; width: 28px; height: 28px;
+                          border-radius: 50%; background: var(--accent); color: var(--bg); text-align: center;
+                          font: 600 14px/28px system-ui, sans-serif; }
+  ol.steps > li p { margin: 4px 0; }
+  .phase { font-family: system-ui, sans-serif; font-size: .78rem; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); margin-top: 26px; }
+  .table-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 10px; background: var(--card); }
+  table { border-collapse: collapse; width: 100%; font-size: .93rem; min-width: 640px; }
+  th, td { text-align: left; padding: 9px 11px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { font-family: system-ui, sans-serif; font-size: .8rem; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
+  tr:last-child td { border-bottom: 0; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .badge { display: inline-block; font: 600 .75rem/1 system-ui, sans-serif; padding: 4px 8px; border-radius: 999px; white-space: nowrap; }
+  .ok { background: var(--ok-soft); color: var(--ok); }
+  .work { background: var(--work-soft); color: var(--work); }
+  .todo { background: var(--todo-soft); color: var(--todo); }
+  .band { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; margin: 12px 0; }
+  .band header { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: baseline; }
+  .band header h3 { margin: 0; }
+  .band .meta { color: var(--muted); font-family: system-ui, sans-serif; font-size: .88rem; }
+  .band p { margin: 8px 0 0; }
+  .he { direction: rtl; unicode-bidi: isolate; }
+  footer { margin-top: 48px; color: var(--muted); font-size: .85rem; font-family: system-ui, sans-serif; }
+</style>
+</head>
+<body>
+<main>
+
+<h1>Aderet Eliyahu · Arbeitsplan <span class="he">אדרת אליהו</span></h1>
+<p class="sub">Kommentar des R. Yosef Chayim von Bagdad (Ben Ish Chai) zur Tora und zu den Haftarot, Livorno 1864 · Stand 19.12.2026 · Projektordner <code>Aderet_Eliyahu/</code></p>
+
+<div class="grid">
+  <div class="kpi"><b>3</b><span>Bände in 3 Reihen</span></div>
+  <div class="kpi"><b>95</b><span>Abschnitte (54 Paraschot, 39 Haftarot, Vorspann)</span></div>
+  <div class="kpi"><b>1.282</b><span>Absätze = Segmente</span></div>
+  <div class="kpi"><b>1,27 Mio.</b><span>hebräische Zeichen (ohne Nikud)</span></div>
+  <div class="kpi"><b>ca. 1.281</b><span>Seiten (A5, zweisprachig)</span></div>
+</div>
+
+<div class="note">
+  <b>Alle drei Banddateien liegen vor</b> (Stand 19.12.2026, je Abnahme 0 Fehler, 0 Prüfen):
+  <code>Aderet_Eliyahu/Aderet_Eliyahu_Band_01_BILINGUAL.txt</code> (571 Segmente, 43 Abschnitte),
+  <code>Aderet_Eliyahu/Aderet_Eliyahu_Band_02_BILINGUAL.txt</code> (444 Segmente, 29 Abschnitte),
+  <code>Aderet_Eliyahu/Aderet_Eliyahu_Band_03_BILINGUAL.txt</code> (267 Segmente, 23 Abschnitte);
+  gleichlautend in <code>out/band/</code>. Hebräisch satzfrei, <code>&lt;en_title&gt;</code> gefüllt, <code>&lt;en&gt;</code> leer.<br>
+  <b>Nicht übersetzt.</b> Die Übersetzung ist ein eigener Schritt (Phase B, mit dem Prompt) und beginnt erst auf deine Anweisung.
+</div>
+
+<h2>1 · Festgelegte Schritte</h2>
+
+<p class="phase">Phase A · Grundlage (erledigt)</p>
+<ol class="steps">
+  <li><b>Quelle sichern.</b> Offizieller Sefaria-Export „Aderet Eliyahu (Rabbi Yosef Chaim) – he – Aderet Eliyahu, Livorno 1864“, gemeinfrei, sha256 <code>21d400ae…</code>; <code>produzieren.py</code> bricht bei jeder Änderung ab. Die englische Community-Fassung (CC0, nur 3 Absätze zu Korach) liegt nur zum Vergleich in <code>source/</code>.</li>
+  <li><b>Struktur prüfen</b> (<code>ae_struktur.py</code>): Parascha › Absatz; 54 Paraschot, 37 Haftara-Teile am Ende einer Parascha, 1.282 Absätze bestätigt. Die Druck-Überschrift „הפטרת …“ wird zum Abschnittstitel; jeder Absatz steht genau einmal in Werkfolge.</li>
+  <li><b>Bände planen und Master erzeugen</b> (<code>ae_bandplan.py</code>): Reihen nach Büchern der Tora, jede Reihe beginnt einen Band, gleichmäßige Teilung zwischen Abschnitten; Ziel 540 Seiten, Sperre 800, EN = 1,95 × HE wie Ben Ish Chai; Master mit fertigen Titeln, IDs <code>AEL-0000001</code> bis <code>AEL-0001282</code>.</li>
+  <li><b>Konkordanz und Stichworte</b> (<code>ae_konkordanz.py</code>): Druck ↔ Ausgabe für jeden der 95 Abschnitte; Stichwortverzeichnis mit dem fetten Lemma (Vers) von 1.276 Absätzen.</li>
+  <li><b>Glossare und Werkverzeichnis</b> (<code>ae_glossar.py</code>, <code>ae_werke.py</code>): 20.862 Kürzel-Treffer, 85,1 % aufgelöst, 90,5 % eingeordnet. Neu dazu kommen <code>glossar_drascha.json</code> mit 34 Kürzeln der Drascha-Sprache (nur hebräisch aufgelöst) und die Klasse REMEZ für Buchstabengruppen mit Zahlwert. Werke: 37 zitiert, 545 Treffer, auch Midrasch und Kommentare.</li>
+  <li><b>InDesign-Skripte</b> (<code>indesign/erzeuge_ae_jsx.py</code>): Buchmanager, Kolumnentitel-Manager (Parascha/Haftara), Inhaltsverzeichnis – reproduzierbar, ES3-geprüft.</li>
+  <li><b>Gesamtlauf und Tests:</b> <code>python3 produzieren.py</code> → Fehler gesamt 0; <code>python3 test_ae.py</code> → 34 Tests OK.</li>
+</ol>
+
+<p class="phase">Phase B · Übersetzung eines Bandes (eigener Schritt, mit <code>PROMPT_Uebersetzung_Aderet_Eliyahu.txt</code>)</p>
+<ol class="steps" start="8" style="counter-reset: s 7">
+  <li><b>Arbeitsportion ziehen.</b> <code>python3 ae_uebersetzung.py liste --band 1</code> liefert die nächsten offenen Absätze (ohne Nikud). Portion = eine Parascha mit ihrer Haftara.</li>
+  <li><b>Übersetzen</b> nach <code>Aderet_Eliyahu_VERBINDLICHE_Uebersetzungsanweisung_EN_Fassung1.0_20261219.txt</code>: jeder Absatz vollständig; fettes Lemma bleibt fett, mit Versangabe (Regel 12–13); Formeln der Auslegung einheitlich (Regel 14); Kürzel nach <code>out/glossar/Aderet_Eliyahu_GLOSSAR.tsv</code>; Gematria nachrechnen, Buchstabengruppen hebräisch sichtbar (Regel 34); Gottesnamen HaShem / G-d.</li>
+  <li><b>Im Speicher ablegen:</b> <code>uebersetzung/ber/001_bereshit.txt</code> usw., je Absatz eine Zeile <code>@Bereshit 5 = …</code>; Unsicherheiten als <code>!Ref = …</code> mit Begründung.</li>
+  <li><b>Glossar fortschreiben:</b> festgelegte englische Wiedergaben der DRASCHA-Kürzel und sicher belegte neue Kürzel in <code>uebersetzung/glossar_geklaert.json</code>, danach <code>python3 ae_glossar.py</code>; strittige Kürzel als OFFEN.</li>
+  <li><b>Bauen und prüfen:</b> <code>python3 ae_uebersetzung.py bauen</code> → <code>…_EN_STAND.txt</code> bzw. <code>…_EN_FERTIG.txt</code>; Prüfung gegen den Master muss 0 FEHLER ergeben; jede PRUEFEN-Zeile ansehen (z. B. „Stichwort nicht fett“) und mit <code>%Ref = …</code> bestätigen.</li>
+  <li><b>Sichern:</b> Commit je Portion; pushen machst du selbst.</li>
+  <li><b>Länge messen</b> (nach den ersten Paraschot): tatsächliche Länge EN/HE gegen den Planwert 1,95. Band 01 liegt genau am Ziel 540 – wird der Wert größer, ist zu entscheiden, ob Band 01 über 540 gehen darf (bis zur Sperre 800 reicht es bis ca. 2,9 × HE) oder geteilt wird.</li>
+  <li><b>Abschluss des Bandes:</b> alle 571 Absätze übersetzt → <code>Aderet_Eliyahu_Band_01_BILINGUAL_EN_FERTIG.txt</code>, Prüfbericht mit allen Unsicherheiten (Segment-ID), <code>python3 produzieren.py</code> ohne Fehler.</li>
+</ol>
+
+<p class="phase">Phase C · Satz in InDesign (durch dich)</p>
+<ol class="steps" start="16" style="counter-reset: s 15">
+  <li><b>Buchmanager</b> <code>Aderet_Eliyahu_Bilingual_Book_Manager_v1_0_0.jsx</code>, Reiter 3 (InDesign-Band) mit der EN_FERTIG-Datei: Band anlegen, Layout, Übersatz beheben.</li>
+  <li><b>Kolumnentitel-Manager</b> <code>Aderet_Eliyahu_Running_Header_Manager_v1_0_0.jsx</code>: Seitenregel „Abschnitt am Seitenanfang“, Vorlage „Abschnitt (Parascha/Haftara)“, erstellen, dann prüfen.</li>
+  <li><b>Inhaltsverzeichnis</b> <code>Aderet_Eliyahu_Inhaltsverzeichnis_v1_0_0.jsx</code>: neues Dokument <code>&lt;Band&gt;_Inhalt.indd</code>, gegliedert nach Büchern der Tora.</li>
+</ol>
+
+<p class="phase">Phase D · Weitere Bände</p>
+<ol class="steps" start="19" style="counter-reset: s 18">
+  <li><b>Reihenfolge:</b> 01 → 02 (Speicher <code>vay/</code>, <code>bam/</code>) → 03 (<code>dev/</code>, <code>haf/</code>); je Band Schritte 8–18.</li>
+</ol>
+
+<h2>2 · Die Bände</h2>
+
+<div class="table-wrap">
+<table>
+  <thead><tr><th>Band</th><th>Reihe</th><th>Inhalt</th><th class="num">Abschn.</th><th class="num">Segmente</th><th class="num">Seiten</th><th>Stand</th></tr></thead>
+  <tbody>
+    <tr><td>01</td><td>I · Bereshit – Shemot</td><td>Titelblatt, Hakdama · Bereshit (12 Paraschot) · Shemot (11) · 18 Haftarot · <code>AEL-0000001</code>–<code>0000571</code></td><td class="num">43</td><td class="num">571</td><td class="num">540</td><td><span class="badge ok">Banddatei erzeugt 19.12.</span></td></tr>
+    <tr><td>02</td><td>II · Vayikra – Bamidbar</td><td>Vayikra (10) · Bamidbar (10) · 9 Haftarot · <code>AEL-0000572</code>–<code>0001015</code></td><td class="num">29</td><td class="num">444</td><td class="num">475</td><td><span class="badge ok">Banddatei erzeugt 19.12.</span></td></tr>
+    <tr><td>03</td><td>III · Devarim</td><td>Devarim (11) · 10 Haftarot · Haftarot für Shabbat Erev Rosh Chodesh und Shabbat Rosh Chodesh · <code>AEL-0001016</code>–<code>0001282</code></td><td class="num">23</td><td class="num">267</td><td class="num">266</td><td><span class="badge ok">Banddatei erzeugt 19.12.</span></td></tr>
+  </tbody>
+</table>
+</div>
+<p class="sub" style="margin-top:8px">Seiten = geschätzt mit EN = 1,95 × HE + 12 Reserveseiten (mit dem Rav-Pe’alim-Wert 2,375: 655 / 576 / 321). Jede Reihe beginnt einen neuen Band; Bandgrenzen liegen immer zwischen zwei Abschnitten.</p>
+
+<h3>Erklärung der Bände</h3>
+
+<div class="band"><header><h3>Band 01 · Bereshit und Shemot <span class="he">בראשית · שמות</span></h3><span class="meta">Reihe I · 23 Paraschot, 18 Haftarot, Vorspann · ca. 540 Seiten</span></header>
+<p>Der Band beginnt mit dem Titelblatt (ein gereimtes Gebet, dessen Strophen alle auf „חיים“ enden und das den Autor mit Namen nennt) und der Hakdama, in der R. Yosef Chayim erklärt, warum er die Derashot drucken lässt, die er an jedem Schabbat in Bagdad hielt. Dann folgen die Paraschot von Bereshit bis Pekudei. Jeder Absatz beginnt mit einem fett gedruckten Vers und legt ihn aus, oft mehrfach („או יובן …“): durch Drascha, Gematria, Buchstabenzerlegung und kabbalistische Andeutung. Wo der Druck die Haftara kommentiert, steht sie als eigener Abschnitt hinter ihrer Parascha. Fünf Paraschot haben keinen Haftara-Teil: Noach, Miketz, Mishpatim, Tetzaveh und Pekudei. Der Band liegt genau am Ziel von 540 Seiten; deshalb wird hier zuerst die tatsächliche englische Länge gemessen.</p></div>
+
+<div class="band"><header><h3>Band 02 · Vayikra und Bamidbar <span class="he">ויקרא · במדבר</span></h3><span class="meta">Reihe II · 20 Paraschot, 9 Haftarot · ca. 475 Seiten</span></header>
+<p>Opfer und Heiligkeit (Vayikra), die Wüstenwanderung (Bamidbar). In diesem Teil steht die Kabbala am dichtesten: Arizal und R. Chayim Vital werden hier am häufigsten zitiert, und alle Absätze mit vier oder mehr zitierten Werken liegen hier. Die Haftara-Teile sind seltener: 11 Paraschot haben keinen, von Tzav bis Bechukotai, Korach und Chukat. Bis zum Ziel bleiben 65 Seiten Reserve.</p></div>
+
+<div class="band"><header><h3>Band 03 · Devarim und die besonderen Haftarot <span class="he">דברים · הפטרות</span></h3><span class="meta">Reihe III · 11 Paraschot, 10 Haftarot, 2 besondere Haftarot · ca. 266 Seiten</span></header>
+<p>Die Reden Moses' von Devarim bis V'Zot HaBerachah, dazu am Schluss die Kommentare zu den Haftarot für Shabbat Erev Rosh Chodesh („Machar Chodesh“) und Shabbat Rosh Chodesh („HaShamayim Kis'i“). Der Band ist kurz und hat viel Reserve. Eine Zusammenlegung mit Band 02 ergäbe ca. 730 Seiten: über dem Ziel, aber unter der Sperre.</p></div>
+
+<h2>3 · Dateien und Werkzeuge</h2>
+<div class="table-wrap">
+<table>
+  <thead><tr><th>Datei / Werkzeug</th><th>Zweck</th></tr></thead>
+  <tbody>
+    <tr><td><code>Aderet_Eliyahu_Band_0X_BILINGUAL.txt</code> (auch <code>out/band/</code>)</td><td>hebräischer Master je Band (unverändert), <code>&lt;en_title&gt;</code> gefüllt, <code>&lt;en&gt;</code> leer</td></tr>
+    <tr><td><code>uebersetzung/&lt;gruppe&gt;/*.txt</code> (vor, ber, shm, vay, bam, dev, haf)</td><td>Speicher der Übersetzung (je Absatz eine Zeile, geschlüsselt nach Sefaria-Stelle) – noch leer</td></tr>
+    <tr><td><code>ae_uebersetzung.py liste | stand | bauen</code></td><td>Arbeitsliste, Fortschritt, Zusammenführen zu EN_STAND / EN_FERTIG mit Prüfung</td></tr>
+    <tr><td><code>ae_validate.py</code></td><td>Abnahmeprüfung: IDs, Hebräisch, Titel, Tags, Gottesnamen, Vollständigkeit, fettes Lemma</td></tr>
+    <tr><td><code>out/glossar/</code>, <code>glossar_drascha.json</code>, <code>glossar_halacha.json</code>, <code>glossar_kabbala.json</code></td><td>Kürzel (Drascha, Halacha, Kabbala), REMEZ-Buchstabengruppen und kabbalistische Begriffe</td></tr>
+    <tr><td><code>out/konkordanz/</code>, <code>out/werke/</code>, <code>out/struktur/</code></td><td>Druck ↔ Ausgabe, Stichworte (Lemmata), zitierte Werke, Abschnittsliste mit den Haftara-Überschriften des Drucks</td></tr>
+    <tr><td><code>Aderet_Eliyahu_VERBINDLICHE_Uebersetzungsanweisung_EN_Fassung1.0_20261219.txt</code>, <code>PROMPT_Uebersetzung_Aderet_Eliyahu.txt</code>, <code>uebersetzung/KONVENTIONEN.md</code></td><td>verbindliche Regeln, Prompt, feste Wiedergaben</td></tr>
+    <tr><td><code>indesign/Aderet_Eliyahu_*.jsx</code></td><td>Buchmanager, Kolumnentitel-Manager, Inhaltsverzeichnis (aus <code>erzeuge_ae_jsx.py</code>)</td></tr>
+    <tr><td><code>produzieren.py</code>, <code>test_ae.py</code>, <code>RUNBOOK_Aderet_Eliyahu.md</code></td><td>Gesamtlauf bis zur Satzfreigabe (0 Fehler), 34 Regressionstests, Ablaufbeschreibung</td></tr>
+  </tbody>
+</table>
+</div>
+
+<h2>4 · Offene Entscheidungen</h2>
+<p><span class="badge ok">Entschieden 19.12.</span> <b>Versangabe nach dem Lemma bleibt:</b> nach dem fetten Vers am Absatzanfang folgt die Versangabe in Klammern, z. B. „(Genesis 1:1)“ (Regel 13, einzige zulässige Ergänzung).</p>
+<ul>
+  <li><b>Bandzahl:</b> 3 Bände nach Büchern (I Bereshit–Shemot, II Vayikra–Bamidbar, III Devarim). Möglich wären auch 2 Bände, dann aber über dem Ziel von 540 Seiten.</li>
+  <li><b>Band 01 genau am Ziel:</b> ca. 540 Seiten bei EN 1,95 × HE. Wird die englische Fassung länger, gilt entweder die Sperre von 800 Seiten oder der Band wird geteilt.</li>
+    <li><b>Drascha-Glossar:</b> 34 Kürzel, nur hebräisch aufgelöst. Die englische Wiedergabe wird erst bei der Übersetzung festgelegt; die Übernahme in <code>glossary_he.json</code> entscheidet die Projektleitung.</li>
+  <li><b>Lizenz der Übersetzung:</b> von der Projektleitung festzulegen (Quelle gemeinfrei).</li>
+</ul>
+
+<div class="note warn"><b>Sicherung:</b> Die Arbeit liegt lokal auf dem Branch <code>claude/intelligent-babbage-7dph1p</code> und als ZIP zum Herunterladen. Gepusht wird nicht von hier; das machst du selbst.</div>
+
+<footer>Erzeugt am 19.12.2026 · Aderet_Eliyahu/Aderet_Eliyahu_Arbeitsplan.html</footer>
+</main>
+</body>
+</html>

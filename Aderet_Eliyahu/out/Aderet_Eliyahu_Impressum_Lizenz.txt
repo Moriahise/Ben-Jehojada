@@ -1,0 +1,18 @@
+ADERET ELIYAHU · IMPRESSUM / LIZENZ (Vorschlag)
+
+Hebräisch:
+  הטקסט העברי: אדרת אליהו, ליוורנו תרכ״ד (1864), דיגיטציה: ספריא (Sefaria) על פי עותק הספרייה הלאומית; נחלת הכלל.
+
+English:
+  Hebrew text: Aderet Eliyahu, Livorno 1864, digitized by Sefaria from the copy of the National Library of Israel (NNL_ALEPH001933731); public domain.
+  Changes: markup normalised for typesetting; the Haftarah commentary at the end of a parashah is set as
+  a section of its own ("Haftarah of Parashat …"); the opening words of each comment (the verse) are kept
+  in bold; a table of contents is added.
+
+English translation:
+  English translation © [year] [publisher]. Licence to be decided by the project lead
+  (the Hebrew source is in the public domain; no share-alike obligation arises from it).
+
+Quelle: https://www.sefaria.org/Aderet_Eliyahu_(Rabbi_Yosef_Chaim)?tab=contents
+Export: https://storage.googleapis.com/sefaria-export/json/Tanakh/Acharonim%20on%20Tanakh/Aderet%20Eliyahu%20(Rabbi%20Yosef%20Chaim)/Hebrew/Aderet%20Eliyahu%2C%20Livorno%201864.json
+Vorlage: https://www.nli.org.il/he/books/NNL_ALEPH001933731

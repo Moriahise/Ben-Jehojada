@@ -1,0 +1,8 @@
+{
+ "_meta": {
+  "werk": "Aderet Eliyahu",
+  "zweck": "Waehrend der Uebersetzung geklaerte Kuerzel und festgelegte englische Wiedergaben der DRASCHA-Kuerzel (Anweisung AE 1.0, Regel 43). ae_glossar.py uebernimmt GEKLAERT/KONTEXT vor allen anderen Quellen.",
+  "format": "\"<kuerzel>\": {\"he\": \"…\", \"en\": \"…\", \"status\": \"GEKLAERT|KONTEXT|SHEM|OFFEN\", \"beleg\": \"AEL-…: Begruendung\"}"
+ },
+ "eintraege": {}
+}

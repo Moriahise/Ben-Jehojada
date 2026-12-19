@@ -1,0 +1,28 @@
+{
+ "_hinweis": "Gliederung der Ausgabe Aderet Eliyahu (19.12.2026). Abschnitt = Wochenabschnitt (Parascha) bzw. dessen Haftara; die Haftara beginnt in der Quelle mit '<big><b>הפטרת …</b></big><br>' im ersten Absatz – diese Ueberschrift wird zum Abschnittstitel (Titel der Ausgabe einheitlich 'הפטרת <Parascha>'; Wortlaut des Drucks in out/struktur/Aderet_Eliyahu_Abschnittsliste.tsv). Jede Reihe beginnt einen Band; innerhalb der Reihe teilt ae_bandplan.py gleichmaessig zwischen Abschnitten.",
+ "vorspann": [
+  {"quelle": "Title Page", "he": "שער הספר", "en": "Title Page", "he_kurz": "שער הספר", "en_kurz": "Title Page"},
+  {"quelle": "Introduction", "he": "הקדמה", "en": "Introduction", "he_kurz": "הקדמה", "en_kurz": "Introduction"}
+ ],
+ "buecher": [
+  {"key": "BER", "he": "ספר בראשית", "en": "Bereshit (Genesis)", "parashot": ["Bereshit", "Noach", "Lech Lecha", "Vayera", "Chayei Sara", "Toldot", "Vayetzei", "Vayishlach", "Vayeshev", "Miketz", "Vayigash", "Vayechi"]},
+  {"key": "SHM", "he": "ספר שמות", "en": "Shemot (Exodus)", "parashot": ["Shemot", "Vaera", "Bo", "Beshalach", "Yitro", "Mishpatim", "Terumah", "Tetzaveh", "Ki Tisa", "Vayakhel", "Pekudei"]},
+  {"key": "VAY", "he": "ספר ויקרא", "en": "Vayikra (Leviticus)", "parashot": ["Vayikra", "Tzav", "Shmini", "Tazria", "Metzora", "Achrei Mot", "Kedoshim", "Emor", "Behar", "Bechukotai"]},
+  {"key": "BAM", "he": "ספר במדבר", "en": "Bamidbar (Numbers)", "parashot": ["Bamidbar", "Nasso", "Beha'alotcha", "Sh'lach", "Korach", "Chukat", "Balak", "Pinchas", "Matot", "Masei"]},
+  {"key": "DEV", "he": "ספר דברים", "en": "Devarim (Deuteronomy)", "parashot": ["Devarim", "Vaetchanan", "Eikev", "Re'eh", "Shoftim", "Ki Teitzei", "Ki Tavo", "Nitzavim", "Vayeilech", "Ha'Azinu", "V'Zot HaBerachah"]}
+ ],
+ "anhang": [
+  {"quelle": "Haftarah for Shabbat Erev Rosh Chodesh", "he": "הפטרת שבת ערב ראש חודש", "en": "Haftarah for Shabbat Erev Rosh Chodesh", "he_kurz": "הפטרת ערב ראש חודש", "en_kurz": "Haftarah, Erev Rosh Chodesh"},
+  {"quelle": "Haftarah for Shabbat Rosh Chodesh", "he": "הפטרת שבת ראש חודש", "en": "Haftarah for Shabbat Rosh Chodesh", "he_kurz": "הפטרת ראש חודש", "en_kurz": "Haftarah, Rosh Chodesh"}
+ ],
+ "gruppen": {
+  "VOR": {"he": "פתיחה", "en": "Front Matter"},
+  "HAF": {"he": "הפטרות לשבתות מיוחדות", "en": "Haftarot for Special Sabbaths"}
+ },
+ "reihen": [
+  {"key": "I", "buecher": ["BER", "SHM"], "vorspann": true, "beschreibung": "Titelblatt und Hakdama, Bereshit und Shemot"},
+  {"key": "II", "buecher": ["VAY", "BAM"], "beschreibung": "Vayikra und Bamidbar"},
+  {"key": "III", "buecher": ["DEV"], "anhang": true, "beschreibung": "Devarim und die Haftarot fuer Shabbat Erev Rosh Chodesh und Shabbat Rosh Chodesh"}
+ ],
+ "erwartet": {"_hinweis": "Zaehlung der Quelle (Sefaria-Export 01.12.2026)", "parashot": 54, "haftarot_in_parashot": 37, "absaetze": 1282}
+}

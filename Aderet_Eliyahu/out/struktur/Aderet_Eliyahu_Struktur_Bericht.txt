@@ -1,0 +1,22 @@
+ADERET ELIYAHU · STRUKTUR (PARASCHA › ABSATZ, HAFTARA AM ENDE DER PARASCHA)
+
+Quelle: Aderet Eliyahu (Rabbi Yosef Chaim) · Aderet Eliyahu, Livorno 1864 · Public Domain
+        sha256 21d400ae29c9b1586378d89765a77c5f69202e1ed932d44d5452fad33634ca3b
+
+Gruppe Paraschot  Haftarot  Absaetze  HE-Zeichen
+VOR            0         0        13        5716
+BER           12        10       288      237935
+SHM           11         8       270      297148
+VAY           10         1       137      158483
+BAM           10         8       307      315686
+DEV           11        10       251      248087
+HAF            0         0        16       11646
+
+Ausgabe: 95 Abschnitte (54 Paraschot, 37 Haftarot zu Paraschot, Vorspann und Anhang) · 1282 Segmente
+Ueberschriften der Haftarot im Druck: Bereshit „הפטרה“; Lech Lecha „הפטרה“; Vayera „הפטרת וירא“; Chayei Sara „הפטרת חיי שרה“; Toldot „הפטרת תולדות“; Vayetzei „הפטרת ויצא“; Vayishlach „הפטרת וישלח“; Vayeshev „הפטרת וישב“; Vayigash „הפטרת ויגש“; Vayechi „הפטרת ויחי“; Shemot „הפטרת שמות“; Vaera „הפטרת וארא“; Bo „הפטרת בא“; Beshalach „הפטרת בשלח“; Yitro „הפטרת יתרו“; Terumah „הפטרת תרומה“; Ki Tisa „הפטרת כי תשא“; Vayakhel „הפטרת ויקהל“; Vayikra „הפטרת ויקרא“; Bamidbar „הפטרת במדבר“; Nasso „הפטרת נשא“; Beha'alotcha „הפטרת בהעלותך“; Sh'lach „הפטרת שלח לך“; Balak „הפטרת בלק“; Pinchas „הפטרת פינחס“; Matot „הפטרת מטות“; Masei „הפטרת מסעי“; Devarim „הפטרת דברים“; Vaetchanan „הפטרת ואתחנן“; Eikev „הפטרת עקב“; Re'eh „הפטרת ראה“; Shoftim „הפטרת שופטים“; Ki Teitzei „הפטרת כי תצא“; Ki Tavo „הפטרת כי תבא“; Nitzavim „הפטרת נצבים“; Vayeilech „הפטרת וילך“; Ha'Azinu „הפטרת האזינו“
+Absaetze ueber 30000 Zeichen: keine
+
+HINWEISE: 1
+  6 Absaetze ohne fettes Stichwort am Anfang: Introduction 1, Introduction 2, Introduction 3, Introduction 4, Nitzavim 25, Haftarah for Shabbat Rosh Chodesh 9
+
+FEHLER: 0

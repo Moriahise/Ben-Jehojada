@@ -1,0 +1,591 @@
+{
+ "_meta": {
+  "werk": "Aderet Eliyahu",
+  "zweck": "Haeufig zitierte Werke und Autoritaeten (Talmud, Midrasch, Kommentare, Rischonim, Poskim, Kabbala) mit einheitlicher englischer Wiedergabe fuer die Uebersetzung (Anweisung AE 1.0, Regel 31/39). Uebernommen aus Rav Pe’alim, ergaenzt um Midrasch und Torakommentare; Kurzformen, die in Aderet Eliyahu meist Buchstabengruppen/Zahlwerte sind (ש״ך, ב״י, ט״ז), sind entfernt. Formen ohne Praefix; ae_werke.py trennt ו ה ב ל מ כ ש ד ab. Werke des Autors stehen unter \"Autor\".",
+  "stand": "19.12.2026"
+ },
+ "werke": [
+  {
+   "en": "the Talmud",
+   "he": [
+    "ש\"ס",
+    "הש\"ס",
+    "גמרא",
+    "הגמרא",
+    "תלמוד"
+   ],
+   "kategorie": "Talmud"
+  },
+  {
+   "en": "the Jerusalem Talmud",
+   "he": [
+    "ירושלמי",
+    "הירושלמי"
+   ],
+   "kategorie": "Talmud"
+  },
+  {
+   "en": "Targum Onkelos",
+   "he": [
+    "אונקלוס",
+    "אנקלוס",
+    "תרגום אונקלוס"
+   ],
+   "kategorie": "Midrasch"
+  },
+  {
+   "en": "Targum Yonatan",
+   "he": [
+    "יונתן בן עוזיאל",
+    "תרגום יונתן",
+    "התרגום יונתן"
+   ],
+   "kategorie": "Midrasch"
+  },
+  {
+   "en": "Midrash Rabbah",
+   "he": [
+    "מדרש רבה",
+    "מדרש רבא"
+   ],
+   "kategorie": "Midrasch",
+   "mehrdeutig": "מ״ר nicht gezaehlt (meist Buchstabengruppe, REMEZ): je Stelle pruefen"
+  },
+  {
+   "en": "Bereshit Rabbah",
+   "he": [
+    "בראשית רבה",
+    "בראשית רבא"
+   ],
+   "kategorie": "Midrasch",
+   "mehrdeutig": "ב״ר nicht gezaehlt (auch Zahl/Buchstaben)"
+  },
+  {
+   "en": "Tanchuma",
+   "he": [
+    "תנחומא",
+    "מדרש תנחומא"
+   ],
+   "kategorie": "Midrasch"
+  },
+  {
+   "en": "Yalkut Shimoni",
+   "he": [
+    "ילקוט",
+    "הילקוט",
+    "ילקוט שמעוני"
+   ],
+   "kategorie": "Midrasch"
+  },
+  {
+   "en": "the Mekhilta",
+   "he": [
+    "מכילתא",
+    "המכילתא"
+   ],
+   "kategorie": "Midrasch"
+  },
+  {
+   "en": "Sifrei",
+   "he": [
+    "ספרי"
+   ],
+   "kategorie": "Midrasch",
+   "mehrdeutig": "ספרי auch \"Buecher von …\": je Stelle pruefen"
+  },
+  {
+   "en": "Sifra",
+   "he": [
+    "ספרא"
+   ],
+   "kategorie": "Midrasch"
+  },
+  {
+   "en": "Pirkei deRabbi Eliezer",
+   "he": [
+    "פרקי דר\"א",
+    "פרקי דרבי אליעזר",
+    "פדר\"א"
+   ],
+   "kategorie": "Midrasch"
+  },
+  {
+   "en": "Midrash Tehillim",
+   "he": [
+    "מדרש תהלים",
+    "שוחר טוב"
+   ],
+   "kategorie": "Midrasch"
+  },
+  {
+   "en": "the Ibn Ezra",
+   "he": [
+    "ראב\"ע",
+    "הראב\"ע",
+    "אבן עזרא"
+   ],
+   "kategorie": "Kommentar"
+  },
+  {
+   "en": "Rabbeinu Bachya",
+   "he": [
+    "רבינו בחיי",
+    "רבנו בחיי",
+    "רבינו בחייא"
+   ],
+   "kategorie": "Kommentar"
+  },
+  {
+   "en": "the Or HaChayim",
+   "he": [
+    "אור החיים",
+    "אוה\"ח"
+   ],
+   "kategorie": "Kommentar"
+  },
+  {
+   "en": "the Alshikh",
+   "he": [
+    "אלשיך",
+    "האלשיך",
+    "הרב אלשיך"
+   ],
+   "kategorie": "Kommentar"
+  },
+  {
+   "en": "the Kli Yakar",
+   "he": [
+    "כלי יקר"
+   ],
+   "kategorie": "Kommentar"
+  },
+  {
+   "en": "the Shelah",
+   "he": [
+    "של\"ה",
+    "השל\"ה"
+   ],
+   "kategorie": "Kommentar"
+  },
+  {
+   "en": "the Maharsha",
+   "he": [
+    "מהרש\"א",
+    "המהרש\"א"
+   ],
+   "kategorie": "Kommentar"
+  },
+  {
+   "en": "Sefer Yetzirah",
+   "he": [
+    "ספר יצירה"
+   ],
+   "kategorie": "Kabbala"
+  },
+  {
+   "en": "Rashi",
+   "he": [
+    "רש\"י"
+   ],
+   "kategorie": "Rishonim"
+  },
+  {
+   "en": "Tosafot",
+   "he": [
+    "תוספות",
+    "התוספות",
+    "תוס'",
+    "התוס'"
+   ],
+   "kategorie": "Rishonim"
+  },
+  {
+   "en": "the Rif",
+   "he": [
+    "רי\"ף",
+    "הרי\"ף"
+   ],
+   "kategorie": "Rishonim"
+  },
+  {
+   "en": "the Rambam (Maimonides)",
+   "he": [
+    "רמב\"ם",
+    "הרמב\"ם"
+   ],
+   "kategorie": "Rishonim"
+  },
+  {
+   "en": "the Ramban (Nachmanides)",
+   "he": [
+    "רמב\"ן",
+    "הרמב\"ן"
+   ],
+   "kategorie": "Rishonim"
+  },
+  {
+   "en": "the Rosh",
+   "he": [
+    "רא\"ש",
+    "הרא\"ש"
+   ],
+   "kategorie": "Rishonim"
+  },
+  {
+   "en": "the Rashba",
+   "he": [
+    "רשב\"א",
+    "הרשב\"א"
+   ],
+   "kategorie": "Rishonim"
+  },
+  {
+   "en": "the Ritva",
+   "he": [
+    "ריטב\"א",
+    "הריטב\"א"
+   ],
+   "kategorie": "Rishonim"
+  },
+  {
+   "en": "the Ran",
+   "he": [
+    "ר\"ן",
+    "הר\"ן"
+   ],
+   "kategorie": "Rishonim"
+  },
+  {
+   "en": "the Ra'ah",
+   "he": [
+    "רא\"ה",
+    "הרא\"ה"
+   ],
+   "kategorie": "Rishonim"
+  },
+  {
+   "en": "the Ra'avad",
+   "he": [
+    "ראב\"ד",
+    "הראב\"ד"
+   ],
+   "kategorie": "Rishonim"
+  },
+  {
+   "en": "the Mordechai",
+   "he": [
+    "מרדכי",
+    "המרדכי"
+   ],
+   "kategorie": "Rishonim"
+  },
+  {
+   "en": "the Rivash",
+   "he": [
+    "ריב\"ש",
+    "הריב\"ש"
+   ],
+   "kategorie": "Rishonim"
+  },
+  {
+   "en": "the Tashbetz (Rashbatz)",
+   "he": [
+    "תשב\"ץ",
+    "התשב\"ץ",
+    "רשב\"ץ",
+    "הרשב\"ץ"
+   ],
+   "kategorie": "Rishonim"
+  },
+  {
+   "en": "the Tur",
+   "he": [
+    "טור",
+    "הטור"
+   ],
+   "kategorie": "Poskim"
+  },
+  {
+   "en": "the Beit Yosef",
+   "he": [
+    "בית יוסף"
+   ],
+   "kategorie": "Poskim",
+   "mehrdeutig": "ב״י in Aderet Eliyahu meist בני ישראל oder 12 – nicht gezaehlt"
+  },
+  {
+   "en": "Maran (R. Yosef Karo)",
+   "he": [
+    "מרן"
+   ],
+   "kategorie": "Poskim"
+  },
+  {
+   "en": "the Shulchan Arukh",
+   "he": [
+    "ש\"ע",
+    "שלחן ערוך",
+    "שולחן ערוך",
+    "שו\"ע",
+    "הש\"ע"
+   ],
+   "kategorie": "Poskim"
+  },
+  {
+   "en": "the Rema",
+   "he": [
+    "רמ\"א",
+    "מור\"ם",
+    "הרמ\"א"
+   ],
+   "kategorie": "Poskim"
+  },
+  {
+   "en": "the Taz (Turei Zahav)",
+   "he": [
+    "טורי זהב"
+   ],
+   "kategorie": "Poskim",
+   "mehrdeutig": "ט״ז in Aderet Eliyahu meist Zahl 16 – nicht gezaehlt"
+  },
+  {
+   "en": "the Shakh (Siftei Kohen)",
+   "he": [
+    "שפתי כהן"
+   ],
+   "kategorie": "Poskim",
+   "mehrdeutig": "ש״ך in Aderet Eliyahu meist Zahlwert 320 (REMEZ) – nicht gezaehlt"
+  },
+  {
+   "en": "the Magen Avraham",
+   "he": [
+    "מג\"א",
+    "המג\"א",
+    "מגן אברהם"
+   ],
+   "kategorie": "Poskim"
+  },
+  {
+   "en": "the Knesset HaGedolah",
+   "he": [
+    "כנה\"ג",
+    "הכנה\"ג",
+    "כנסת הגדולה"
+   ],
+   "kategorie": "Poskim"
+  },
+  {
+   "en": "the Peri Chadash",
+   "he": [
+    "פר\"ח",
+    "הפר\"ח",
+    "פרי חדש"
+   ],
+   "kategorie": "Poskim"
+  },
+  {
+   "en": "the Chida",
+   "he": [
+    "חיד\"א",
+    "החיד\"א"
+   ],
+   "kategorie": "Poskim"
+  },
+  {
+   "en": "Birkei Yosef",
+   "he": [
+    "ברכי יוסף"
+   ],
+   "kategorie": "Poskim"
+  },
+  {
+   "en": "the Radbaz",
+   "he": [
+    "רדב\"ז",
+    "הרדב\"ז"
+   ],
+   "kategorie": "Poskim"
+  },
+  {
+   "en": "the Mabit",
+   "he": [
+    "מבי\"ט",
+    "המבי\"ט"
+   ],
+   "kategorie": "Poskim"
+  },
+  {
+   "en": "the Maharit",
+   "he": [
+    "מהרי\"ט",
+    "המהרי\"ט",
+    "מהרימ\"ט"
+   ],
+   "kategorie": "Poskim"
+  },
+  {
+   "en": "the Maharashdam",
+   "he": [
+    "מהרשד\"ם",
+    "המהרשד\"ם"
+   ],
+   "kategorie": "Poskim"
+  },
+  {
+   "en": "the Zohar",
+   "he": [
+    "זוהר",
+    "הזוהר",
+    "זוה\"ק",
+    "הזוה\"ק",
+    "זהר"
+   ],
+   "kategorie": "Kabbala"
+  },
+  {
+   "en": "Tikkunei Zohar",
+   "he": [
+    "תיקונים",
+    "התיקונים",
+    "תקוני זהר",
+    "תיקוני הזוהר",
+    "תקו\"ז"
+   ],
+   "kategorie": "Kabbala"
+  },
+  {
+   "en": "the Arizal",
+   "he": [
+    "האר\"י",
+    "אר\"י",
+    "האריז\"ל"
+   ],
+   "kategorie": "Kabbala"
+  },
+  {
+   "en": "R. Chayim Vital",
+   "he": [
+    "מהרח\"ו",
+    "הרח\"ו"
+   ],
+   "kategorie": "Kabbala"
+  },
+  {
+   "en": "Etz Chayim",
+   "he": [
+    "עץ חיים"
+   ],
+   "kategorie": "Kabbala"
+  },
+  {
+   "en": "Sha'ar HaKavanot",
+   "he": [
+    "שער הכונות",
+    "שער הכוונות"
+   ],
+   "kategorie": "Kabbala"
+  },
+  {
+   "en": "Peri Etz Chayim",
+   "he": [
+    "פרי עץ חיים",
+    "פע\"ח"
+   ],
+   "kategorie": "Kabbala"
+  },
+  {
+   "en": "Sha'arei Kedushah",
+   "he": [
+    "שערי קדושה"
+   ],
+   "kategorie": "Kabbala"
+  },
+  {
+   "en": "Sha'ar HaGilgulim",
+   "he": [
+    "שער הגלגולים"
+   ],
+   "kategorie": "Kabbala"
+  },
+  {
+   "en": "the Rashash (R. Shalom Sharabi)",
+   "he": [
+    "רש\"ש",
+    "הרש\"ש",
+    "מוהרש\"ש"
+   ],
+   "kategorie": "Kabbala"
+  },
+  {
+   "en": "Nahar Shalom",
+   "he": [
+    "נהר שלום"
+   ],
+   "kategorie": "Kabbala"
+  },
+  {
+   "en": "R. Moshe Cordovero (Ramak)",
+   "he": [
+    "רמ\"ק",
+    "הרמ\"ק"
+   ],
+   "kategorie": "Kabbala"
+  },
+  {
+   "en": "Ben Ish Chai",
+   "he": [
+    "בן איש חי"
+   ],
+   "kategorie": "Autor"
+  },
+  {
+   "en": "Ben Yehoyada",
+   "he": [
+    "בן יהוידע"
+   ],
+   "kategorie": "Autor"
+  },
+  {
+   "en": "Rav Berakhot",
+   "he": [
+    "רב ברכות"
+   ],
+   "kategorie": "Autor"
+  },
+  {
+   "en": "Od Yosef Chai",
+   "he": [
+    "עוד יוסף חי"
+   ],
+   "kategorie": "Autor"
+  },
+  {
+   "en": "Leshon Chakhamim",
+   "he": [
+    "לשון חכמים"
+   ],
+   "kategorie": "Autor"
+  },
+  {
+   "en": "Aderet Eliyahu",
+   "he": [
+    "אדרת אליהו"
+   ],
+   "kategorie": "Autor"
+  },
+  {
+   "en": "Chasdei Avot",
+   "he": [
+    "חסדי אבות"
+   ],
+   "kategorie": "Autor"
+  },
+  {
+   "en": "Rav Pe’alim",
+   "he": [
+    "רב פעלים"
+   ],
+   "kategorie": "Autor"
+  }
+ ]
+}

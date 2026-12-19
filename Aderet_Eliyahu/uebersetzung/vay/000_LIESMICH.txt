@@ -1,0 +1,1 @@
+## Speicher vay (Vayikra mit Haftarot) – Zeilen "@<Ref> = <Englisch>", "!<Ref> = Prüffall", "%<Ref> = PRUEFEN gesehen" (siehe ae_uebersetzung.py)

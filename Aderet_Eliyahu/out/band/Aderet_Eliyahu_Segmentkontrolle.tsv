@@ -1,0 +1,1283 @@
+volume	segment_id	visible_number	section	he_chars	status	sefaria_ref	he_konsonanten	reihe	gruppe	art	quelle_ref
+1	AEL-0000001	1	שער הספר	896	offen	Title Page 1	896	I	VOR	vorspann	Title Page
+1	AEL-0000002	1	הקדמה	78	offen	Introduction 1	47	I	VOR	vorspann	Introduction
+1	AEL-0000003	2	הקדמה	77	offen	Introduction 2	44	I	VOR	vorspann	Introduction
+1	AEL-0000004	3	הקדמה	81	offen	Introduction 3	51	I	VOR	vorspann	Introduction
+1	AEL-0000005	4	הקדמה	82	offen	Introduction 4	51	I	VOR	vorspann	Introduction
+1	AEL-0000006	5	הקדמה	539	offen	Introduction 5	539	I	VOR	vorspann	Introduction
+1	AEL-0000007	6	הקדמה	526	offen	Introduction 6	526	I	VOR	vorspann	Introduction
+1	AEL-0000008	7	הקדמה	438	offen	Introduction 7	438	I	VOR	vorspann	Introduction
+1	AEL-0000009	8	הקדמה	548	offen	Introduction 8	548	I	VOR	vorspann	Introduction
+1	AEL-0000010	9	הקדמה	470	offen	Introduction 9	470	I	VOR	vorspann	Introduction
+1	AEL-0000011	10	הקדמה	1975	offen	Introduction 10	1975	I	VOR	vorspann	Introduction
+1	AEL-0000012	11	הקדמה	87	offen	Introduction 11	87	I	VOR	vorspann	Introduction
+1	AEL-0000013	12	הקדמה	44	offen	Introduction 12	44	I	VOR	vorspann	Introduction
+1	AEL-0000014	1	פרשת בראשית	511	offen	Bereshit 1	511	I	BER	parascha	Bereshit 1–14
+1	AEL-0000015	2	פרשת בראשית	407	offen	Bereshit 2	407	I	BER	parascha	Bereshit 1–14
+1	AEL-0000016	3	פרשת בראשית	352	offen	Bereshit 3	352	I	BER	parascha	Bereshit 1–14
+1	AEL-0000017	4	פרשת בראשית	492	offen	Bereshit 4	492	I	BER	parascha	Bereshit 1–14
+1	AEL-0000018	5	פרשת בראשית	707	offen	Bereshit 5	707	I	BER	parascha	Bereshit 1–14
+1	AEL-0000019	6	פרשת בראשית	2720	offen	Bereshit 6	2720	I	BER	parascha	Bereshit 1–14
+1	AEL-0000020	7	פרשת בראשית	1695	offen	Bereshit 7	1695	I	BER	parascha	Bereshit 1–14
+1	AEL-0000021	8	פרשת בראשית	900	offen	Bereshit 8	900	I	BER	parascha	Bereshit 1–14
+1	AEL-0000022	9	פרשת בראשית	516	offen	Bereshit 9	516	I	BER	parascha	Bereshit 1–14
+1	AEL-0000023	10	פרשת בראשית	1552	offen	Bereshit 10	1552	I	BER	parascha	Bereshit 1–14
+1	AEL-0000024	11	פרשת בראשית	110	offen	Bereshit 11	110	I	BER	parascha	Bereshit 1–14
+1	AEL-0000025	12	פרשת בראשית	175	offen	Bereshit 12	175	I	BER	parascha	Bereshit 1–14
+1	AEL-0000026	13	פרשת בראשית	1760	offen	Bereshit 13	1760	I	BER	parascha	Bereshit 1–14
+1	AEL-0000027	14	פרשת בראשית	452	offen	Bereshit 14	452	I	BER	parascha	Bereshit 1–14
+1	AEL-0000028	1	הפטרת בראשית	618	offen	Bereshit 15	618	I	BER	haftara	Bereshit 15–15
+1	AEL-0000029	1	פרשת נח	265	offen	Noach 1	265	I	BER	parascha	Noach 1–12
+1	AEL-0000030	2	פרשת נח	1576	offen	Noach 2	1576	I	BER	parascha	Noach 1–12
+1	AEL-0000031	3	פרשת נח	271	offen	Noach 3	271	I	BER	parascha	Noach 1–12
+1	AEL-0000032	4	פרשת נח	882	offen	Noach 4	882	I	BER	parascha	Noach 1–12
+1	AEL-0000033	5	פרשת נח	868	offen	Noach 5	868	I	BER	parascha	Noach 1–12
+1	AEL-0000034	6	פרשת נח	747	offen	Noach 6	747	I	BER	parascha	Noach 1–12
+1	AEL-0000035	7	פרשת נח	921	offen	Noach 7	921	I	BER	parascha	Noach 1–12
+1	AEL-0000036	8	פרשת נח	291	offen	Noach 8	291	I	BER	parascha	Noach 1–12
+1	AEL-0000037	9	פרשת נח	221	offen	Noach 9	221	I	BER	parascha	Noach 1–12
+1	AEL-0000038	10	פרשת נח	182	offen	Noach 10	182	I	BER	parascha	Noach 1–12
+1	AEL-0000039	11	פרשת נח	1344	offen	Noach 11	1344	I	BER	parascha	Noach 1–12
+1	AEL-0000040	12	פרשת נח	875	offen	Noach 12	875	I	BER	parascha	Noach 1–12
+1	AEL-0000041	1	פרשת לך לך	757	offen	Lech Lecha 1	757	I	BER	parascha	Lech Lecha 1–37
+1	AEL-0000042	2	פרשת לך לך	476	offen	Lech Lecha 2	476	I	BER	parascha	Lech Lecha 1–37
+1	AEL-0000043	3	פרשת לך לך	634	offen	Lech Lecha 3	634	I	BER	parascha	Lech Lecha 1–37
+1	AEL-0000044	4	פרשת לך לך	1126	offen	Lech Lecha 4	1126	I	BER	parascha	Lech Lecha 1–37
+1	AEL-0000045	5	פרשת לך לך	866	offen	Lech Lecha 5	866	I	BER	parascha	Lech Lecha 1–37
+1	AEL-0000046	6	פרשת לך לך	644	offen	Lech Lecha 6	644	I	BER	parascha	Lech Lecha 1–37
+1	AEL-0000047	7	פרשת לך לך	2023	offen	Lech Lecha 7	2023	I	BER	parascha	Lech Lecha 1–37
+1	AEL-0000048	8	פרשת לך לך	1451	offen	Lech Lecha 8	1451	I	BER	parascha	Lech Lecha 1–37
+1	AEL-0000049	9	פרשת לך לך	1776	offen	Lech Lecha 9	1776	I	BER	parascha	Lech Lecha 1–37
+1	AEL-0000050	10	פרשת לך לך	3509	offen	Lech Lecha 10	3509	I	BER	parascha	Lech Lecha 1–37
+1	AEL-0000051	11	פרשת לך לך	447	offen	Lech Lecha 11	447	I	BER	parascha	Lech Lecha 1–37
+1	AEL-0000052	12	פרשת לך לך	170	offen	Lech Lecha 12	170	I	BER	parascha	Lech Lecha 1–37
+1	AEL-0000053	13	פרשת לך לך	638	offen	Lech Lecha 13	638	I	BER	parascha	Lech Lecha 1–37
+1	AEL-0000054	14	פרשת לך לך	1148	offen	Lech Lecha 14	1148	I	BER	parascha	Lech Lecha 1–37
+1	AEL-0000055	15	פרשת לך לך	1324	offen	Lech Lecha 15	1324	I	BER	parascha	Lech Lecha 1–37
+1	AEL-0000056	16	פרשת לך לך	750	offen	Lech Lecha 16	750	I	BER	parascha	Lech Lecha 1–37
+1	AEL-0000057	17	פרשת לך לך	118	offen	Lech Lecha 17	118	I	BER	parascha	Lech Lecha 1–37
+1	AEL-0000058	18	פרשת לך לך	70	offen	Lech Lecha 18	70	I	BER	parascha	Lech Lecha 1–37
+1	AEL-0000059	19	פרשת לך לך	278	offen	Lech Lecha 19	278	I	BER	parascha	Lech Lecha 1–37
+1	AEL-0000060	20	פרשת לך לך	690	offen	Lech Lecha 20	690	I	BER	parascha	Lech Lecha 1–37
+1	AEL-0000061	21	פרשת לך לך	1998	offen	Lech Lecha 21	1998	I	BER	parascha	Lech Lecha 1–37
+1	AEL-0000062	22	פרשת לך לך	130	offen	Lech Lecha 22	130	I	BER	parascha	Lech Lecha 1–37
+1	AEL-0000063	23	פרשת לך לך	429	offen	Lech Lecha 23	429	I	BER	parascha	Lech Lecha 1–37
+1	AEL-0000064	24	פרשת לך לך	1119	offen	Lech Lecha 24	1119	I	BER	parascha	Lech Lecha 1–37
+1	AEL-0000065	25	פרשת לך לך	681	offen	Lech Lecha 25	681	I	BER	parascha	Lech Lecha 1–37
+1	AEL-0000066	26	פרשת לך לך	270	offen	Lech Lecha 26	270	I	BER	parascha	Lech Lecha 1–37
+1	AEL-0000067	27	פרשת לך לך	138	offen	Lech Lecha 27	138	I	BER	parascha	Lech Lecha 1–37
+1	AEL-0000068	28	פרשת לך לך	221	offen	Lech Lecha 28	221	I	BER	parascha	Lech Lecha 1–37
+1	AEL-0000069	29	פרשת לך לך	609	offen	Lech Lecha 29	609	I	BER	parascha	Lech Lecha 1–37
+1	AEL-0000070	30	פרשת לך לך	491	offen	Lech Lecha 30	491	I	BER	parascha	Lech Lecha 1–37
+1	AEL-0000071	31	פרשת לך לך	349	offen	Lech Lecha 31	349	I	BER	parascha	Lech Lecha 1–37
+1	AEL-0000072	32	פרשת לך לך	254	offen	Lech Lecha 32	254	I	BER	parascha	Lech Lecha 1–37
+1	AEL-0000073	33	פרשת לך לך	632	offen	Lech Lecha 33	632	I	BER	parascha	Lech Lecha 1–37
+1	AEL-0000074	34	פרשת לך לך	438	offen	Lech Lecha 34	438	I	BER	parascha	Lech Lecha 1–37
+1	AEL-0000075	35	פרשת לך לך	784	offen	Lech Lecha 35	784	I	BER	parascha	Lech Lecha 1–37
+1	AEL-0000076	36	פרשת לך לך	387	offen	Lech Lecha 36	387	I	BER	parascha	Lech Lecha 1–37
+1	AEL-0000077	37	פרשת לך לך	224	offen	Lech Lecha 37	224	I	BER	parascha	Lech Lecha 1–37
+1	AEL-0000078	1	הפטרת לך לך	516	offen	Lech Lecha 38	516	I	BER	haftara	Lech Lecha 38–42
+1	AEL-0000079	2	הפטרת לך לך	1198	offen	Lech Lecha 39	1198	I	BER	haftara	Lech Lecha 38–42
+1	AEL-0000080	3	הפטרת לך לך	1378	offen	Lech Lecha 40	1378	I	BER	haftara	Lech Lecha 38–42
+1	AEL-0000081	4	הפטרת לך לך	289	offen	Lech Lecha 41	289	I	BER	haftara	Lech Lecha 38–42
+1	AEL-0000082	5	הפטרת לך לך	353	offen	Lech Lecha 42	353	I	BER	haftara	Lech Lecha 38–42
+1	AEL-0000083	1	פרשת וירא	603	offen	Vayera 1	603	I	BER	parascha	Vayera 1–12
+1	AEL-0000084	2	פרשת וירא	1562	offen	Vayera 2	1562	I	BER	parascha	Vayera 1–12
+1	AEL-0000085	3	פרשת וירא	883	offen	Vayera 3	883	I	BER	parascha	Vayera 1–12
+1	AEL-0000086	4	פרשת וירא	1459	offen	Vayera 4	1459	I	BER	parascha	Vayera 1–12
+1	AEL-0000087	5	פרשת וירא	561	offen	Vayera 5	561	I	BER	parascha	Vayera 1–12
+1	AEL-0000088	6	פרשת וירא	136	offen	Vayera 6	136	I	BER	parascha	Vayera 1–12
+1	AEL-0000089	7	פרשת וירא	472	offen	Vayera 7	472	I	BER	parascha	Vayera 1–12
+1	AEL-0000090	8	פרשת וירא	848	offen	Vayera 8	848	I	BER	parascha	Vayera 1–12
+1	AEL-0000091	9	פרשת וירא	557	offen	Vayera 9	557	I	BER	parascha	Vayera 1–12
+1	AEL-0000092	10	פרשת וירא	238	offen	Vayera 10	238	I	BER	parascha	Vayera 1–12
+1	AEL-0000093	11	פרשת וירא	109	offen	Vayera 11	109	I	BER	parascha	Vayera 1–12
+1	AEL-0000094	12	פרשת וירא	239	offen	Vayera 12	239	I	BER	parascha	Vayera 1–12
+1	AEL-0000095	1	הפטרת וירא	4572	offen	Vayera 13	4572	I	BER	haftara	Vayera 13–15
+1	AEL-0000096	2	הפטרת וירא	729	offen	Vayera 14	729	I	BER	haftara	Vayera 13–15
+1	AEL-0000097	3	הפטרת וירא	1510	offen	Vayera 15	1510	I	BER	haftara	Vayera 13–15
+1	AEL-0000098	1	פרשת חיי שרה	823	offen	Chayei Sara 1	823	I	BER	parascha	Chayei Sara 1–15
+1	AEL-0000099	2	פרשת חיי שרה	663	offen	Chayei Sara 2	663	I	BER	parascha	Chayei Sara 1–15
+1	AEL-0000100	3	פרשת חיי שרה	497	offen	Chayei Sara 3	497	I	BER	parascha	Chayei Sara 1–15
+1	AEL-0000101	4	פרשת חיי שרה	568	offen	Chayei Sara 4	568	I	BER	parascha	Chayei Sara 1–15
+1	AEL-0000102	5	פרשת חיי שרה	262	offen	Chayei Sara 5	262	I	BER	parascha	Chayei Sara 1–15
+1	AEL-0000103	6	פרשת חיי שרה	676	offen	Chayei Sara 6	676	I	BER	parascha	Chayei Sara 1–15
+1	AEL-0000104	7	פרשת חיי שרה	961	offen	Chayei Sara 7	961	I	BER	parascha	Chayei Sara 1–15
+1	AEL-0000105	8	פרשת חיי שרה	661	offen	Chayei Sara 8	661	I	BER	parascha	Chayei Sara 1–15
+1	AEL-0000106	9	פרשת חיי שרה	160	offen	Chayei Sara 9	160	I	BER	parascha	Chayei Sara 1–15
+1	AEL-0000107	10	פרשת חיי שרה	859	offen	Chayei Sara 10	859	I	BER	parascha	Chayei Sara 1–15
+1	AEL-0000108	11	פרשת חיי שרה	959	offen	Chayei Sara 11	959	I	BER	parascha	Chayei Sara 1–15
+1	AEL-0000109	12	פרשת חיי שרה	583	offen	Chayei Sara 12	583	I	BER	parascha	Chayei Sara 1–15
+1	AEL-0000110	13	פרשת חיי שרה	964	offen	Chayei Sara 13	964	I	BER	parascha	Chayei Sara 1–15
+1	AEL-0000111	14	פרשת חיי שרה	1984	offen	Chayei Sara 14	1984	I	BER	parascha	Chayei Sara 1–15
+1	AEL-0000112	15	פרשת חיי שרה	1039	offen	Chayei Sara 15	1039	I	BER	parascha	Chayei Sara 1–15
+1	AEL-0000113	1	הפטרת חיי שרה	1760	offen	Chayei Sara 16	1760	I	BER	haftara	Chayei Sara 16–16
+1	AEL-0000114	1	פרשת תולדות	608	offen	Toldot 1	608	I	BER	parascha	Toldot 1–18
+1	AEL-0000115	2	פרשת תולדות	419	offen	Toldot 2	419	I	BER	parascha	Toldot 1–18
+1	AEL-0000116	3	פרשת תולדות	2153	offen	Toldot 3	2153	I	BER	parascha	Toldot 1–18
+1	AEL-0000117	4	פרשת תולדות	282	offen	Toldot 4	282	I	BER	parascha	Toldot 1–18
+1	AEL-0000118	5	פרשת תולדות	978	offen	Toldot 5	978	I	BER	parascha	Toldot 1–18
+1	AEL-0000119	6	פרשת תולדות	267	offen	Toldot 6	267	I	BER	parascha	Toldot 1–18
+1	AEL-0000120	7	פרשת תולדות	1059	offen	Toldot 7	1059	I	BER	parascha	Toldot 1–18
+1	AEL-0000121	8	פרשת תולדות	650	offen	Toldot 8	650	I	BER	parascha	Toldot 1–18
+1	AEL-0000122	9	פרשת תולדות	341	offen	Toldot 9	341	I	BER	parascha	Toldot 1–18
+1	AEL-0000123	10	פרשת תולדות	221	offen	Toldot 10	221	I	BER	parascha	Toldot 1–18
+1	AEL-0000124	11	פרשת תולדות	2340	offen	Toldot 11	2340	I	BER	parascha	Toldot 1–18
+1	AEL-0000125	12	פרשת תולדות	1408	offen	Toldot 12	1408	I	BER	parascha	Toldot 1–18
+1	AEL-0000126	13	פרשת תולדות	2244	offen	Toldot 13	2244	I	BER	parascha	Toldot 1–18
+1	AEL-0000127	14	פרשת תולדות	1189	offen	Toldot 14	1189	I	BER	parascha	Toldot 1–18
+1	AEL-0000128	15	פרשת תולדות	3042	offen	Toldot 15	3042	I	BER	parascha	Toldot 1–18
+1	AEL-0000129	16	פרשת תולדות	2239	offen	Toldot 16	2239	I	BER	parascha	Toldot 1–18
+1	AEL-0000130	17	פרשת תולדות	4935	offen	Toldot 17	4935	I	BER	parascha	Toldot 1–18
+1	AEL-0000131	18	פרשת תולדות	183	offen	Toldot 18	183	I	BER	parascha	Toldot 1–18
+1	AEL-0000132	1	הפטרת תולדות	2642	offen	Toldot 19	2642	I	BER	haftara	Toldot 19–20
+1	AEL-0000133	2	הפטרת תולדות	2118	offen	Toldot 20	2118	I	BER	haftara	Toldot 19–20
+1	AEL-0000134	1	פרשת ויצא	184	offen	Vayetzei 1	184	I	BER	parascha	Vayetzei 1–23
+1	AEL-0000135	2	פרשת ויצא	2555	offen	Vayetzei 2	2555	I	BER	parascha	Vayetzei 1–23
+1	AEL-0000136	3	פרשת ויצא	568	offen	Vayetzei 3	568	I	BER	parascha	Vayetzei 1–23
+1	AEL-0000137	4	פרשת ויצא	1529	offen	Vayetzei 4	1529	I	BER	parascha	Vayetzei 1–23
+1	AEL-0000138	5	פרשת ויצא	109	offen	Vayetzei 5	109	I	BER	parascha	Vayetzei 1–23
+1	AEL-0000139	6	פרשת ויצא	180	offen	Vayetzei 6	180	I	BER	parascha	Vayetzei 1–23
+1	AEL-0000140	7	פרשת ויצא	691	offen	Vayetzei 7	691	I	BER	parascha	Vayetzei 1–23
+1	AEL-0000141	8	פרשת ויצא	227	offen	Vayetzei 8	227	I	BER	parascha	Vayetzei 1–23
+1	AEL-0000142	9	פרשת ויצא	162	offen	Vayetzei 9	162	I	BER	parascha	Vayetzei 1–23
+1	AEL-0000143	10	פרשת ויצא	860	offen	Vayetzei 10	860	I	BER	parascha	Vayetzei 1–23
+1	AEL-0000144	11	פרשת ויצא	1488	offen	Vayetzei 11	1488	I	BER	parascha	Vayetzei 1–23
+1	AEL-0000145	12	פרשת ויצא	760	offen	Vayetzei 12	760	I	BER	parascha	Vayetzei 1–23
+1	AEL-0000146	13	פרשת ויצא	1393	offen	Vayetzei 13	1393	I	BER	parascha	Vayetzei 1–23
+1	AEL-0000147	14	פרשת ויצא	942	offen	Vayetzei 14	942	I	BER	parascha	Vayetzei 1–23
+1	AEL-0000148	15	פרשת ויצא	784	offen	Vayetzei 15	784	I	BER	parascha	Vayetzei 1–23
+1	AEL-0000149	16	פרשת ויצא	1261	offen	Vayetzei 16	1261	I	BER	parascha	Vayetzei 1–23
+1	AEL-0000150	17	פרשת ויצא	813	offen	Vayetzei 17	813	I	BER	parascha	Vayetzei 1–23
+1	AEL-0000151	18	פרשת ויצא	857	offen	Vayetzei 18	857	I	BER	parascha	Vayetzei 1–23
+1	AEL-0000152	19	פרשת ויצא	750	offen	Vayetzei 19	750	I	BER	parascha	Vayetzei 1–23
+1	AEL-0000153	20	פרשת ויצא	547	offen	Vayetzei 20	547	I	BER	parascha	Vayetzei 1–23
+1	AEL-0000154	21	פרשת ויצא	390	offen	Vayetzei 21	390	I	BER	parascha	Vayetzei 1–23
+1	AEL-0000155	22	פרשת ויצא	500	offen	Vayetzei 22	500	I	BER	parascha	Vayetzei 1–23
+1	AEL-0000156	23	פרשת ויצא	905	offen	Vayetzei 23	905	I	BER	parascha	Vayetzei 1–23
+1	AEL-0000157	1	הפטרת ויצא	847	offen	Vayetzei 24	847	I	BER	haftara	Vayetzei 24–24
+1	AEL-0000158	1	פרשת וישלח	813	offen	Vayishlach 1	813	I	BER	parascha	Vayishlach 1–28
+1	AEL-0000159	2	פרשת וישלח	581	offen	Vayishlach 2	581	I	BER	parascha	Vayishlach 1–28
+1	AEL-0000160	3	פרשת וישלח	1122	offen	Vayishlach 3	1122	I	BER	parascha	Vayishlach 1–28
+1	AEL-0000161	4	פרשת וישלח	1433	offen	Vayishlach 4	1433	I	BER	parascha	Vayishlach 1–28
+1	AEL-0000162	5	פרשת וישלח	1338	offen	Vayishlach 5	1338	I	BER	parascha	Vayishlach 1–28
+1	AEL-0000163	6	פרשת וישלח	1074	offen	Vayishlach 6	1074	I	BER	parascha	Vayishlach 1–28
+1	AEL-0000164	7	פרשת וישלח	1070	offen	Vayishlach 7	1070	I	BER	parascha	Vayishlach 1–28
+1	AEL-0000165	8	פרשת וישלח	152	offen	Vayishlach 8	152	I	BER	parascha	Vayishlach 1–28
+1	AEL-0000166	9	פרשת וישלח	170	offen	Vayishlach 9	170	I	BER	parascha	Vayishlach 1–28
+1	AEL-0000167	10	פרשת וישלח	297	offen	Vayishlach 10	297	I	BER	parascha	Vayishlach 1–28
+1	AEL-0000168	11	פרשת וישלח	184	offen	Vayishlach 11	184	I	BER	parascha	Vayishlach 1–28
+1	AEL-0000169	12	פרשת וישלח	300	offen	Vayishlach 12	300	I	BER	parascha	Vayishlach 1–28
+1	AEL-0000170	13	פרשת וישלח	428	offen	Vayishlach 13	428	I	BER	parascha	Vayishlach 1–28
+1	AEL-0000171	14	פרשת וישלח	1737	offen	Vayishlach 14	1737	I	BER	parascha	Vayishlach 1–28
+1	AEL-0000172	15	פרשת וישלח	1256	offen	Vayishlach 15	1256	I	BER	parascha	Vayishlach 1–28
+1	AEL-0000173	16	פרשת וישלח	1049	offen	Vayishlach 16	1049	I	BER	parascha	Vayishlach 1–28
+1	AEL-0000174	17	פרשת וישלח	395	offen	Vayishlach 17	395	I	BER	parascha	Vayishlach 1–28
+1	AEL-0000175	18	פרשת וישלח	861	offen	Vayishlach 18	861	I	BER	parascha	Vayishlach 1–28
+1	AEL-0000176	19	פרשת וישלח	788	offen	Vayishlach 19	788	I	BER	parascha	Vayishlach 1–28
+1	AEL-0000177	20	פרשת וישלח	185	offen	Vayishlach 20	185	I	BER	parascha	Vayishlach 1–28
+1	AEL-0000178	21	פרשת וישלח	971	offen	Vayishlach 21	971	I	BER	parascha	Vayishlach 1–28
+1	AEL-0000179	22	פרשת וישלח	344	offen	Vayishlach 22	344	I	BER	parascha	Vayishlach 1–28
+1	AEL-0000180	23	פרשת וישלח	403	offen	Vayishlach 23	403	I	BER	parascha	Vayishlach 1–28
+1	AEL-0000181	24	פרשת וישלח	633	offen	Vayishlach 24	633	I	BER	parascha	Vayishlach 1–28
+1	AEL-0000182	25	פרשת וישלח	405	offen	Vayishlach 25	405	I	BER	parascha	Vayishlach 1–28
+1	AEL-0000183	26	פרשת וישלח	337	offen	Vayishlach 26	337	I	BER	parascha	Vayishlach 1–28
+1	AEL-0000184	27	פרשת וישלח	468	offen	Vayishlach 27	468	I	BER	parascha	Vayishlach 1–28
+1	AEL-0000185	28	פרשת וישלח	177	offen	Vayishlach 28	177	I	BER	parascha	Vayishlach 1–28
+1	AEL-0000186	1	הפטרת וישלח	322	offen	Vayishlach 29	322	I	BER	haftara	Vayishlach 29–31
+1	AEL-0000187	2	הפטרת וישלח	242	offen	Vayishlach 30	242	I	BER	haftara	Vayishlach 29–31
+1	AEL-0000188	3	הפטרת וישלח	305	offen	Vayishlach 31	305	I	BER	haftara	Vayishlach 29–31
+1	AEL-0000189	1	פרשת וישב	287	offen	Vayeshev 1	287	I	BER	parascha	Vayeshev 1–16
+1	AEL-0000190	2	פרשת וישב	1100	offen	Vayeshev 2	1100	I	BER	parascha	Vayeshev 1–16
+1	AEL-0000191	3	פרשת וישב	2720	offen	Vayeshev 3	2720	I	BER	parascha	Vayeshev 1–16
+1	AEL-0000192	4	פרשת וישב	1021	offen	Vayeshev 4	1021	I	BER	parascha	Vayeshev 1–16
+1	AEL-0000193	5	פרשת וישב	1062	offen	Vayeshev 5	1062	I	BER	parascha	Vayeshev 1–16
+1	AEL-0000194	6	פרשת וישב	474	offen	Vayeshev 6	474	I	BER	parascha	Vayeshev 1–16
+1	AEL-0000195	7	פרשת וישב	414	offen	Vayeshev 7	414	I	BER	parascha	Vayeshev 1–16
+1	AEL-0000196	8	פרשת וישב	222	offen	Vayeshev 8	222	I	BER	parascha	Vayeshev 1–16
+1	AEL-0000197	9	פרשת וישב	681	offen	Vayeshev 9	681	I	BER	parascha	Vayeshev 1–16
+1	AEL-0000198	10	פרשת וישב	329	offen	Vayeshev 10	329	I	BER	parascha	Vayeshev 1–16
+1	AEL-0000199	11	פרשת וישב	525	offen	Vayeshev 11	525	I	BER	parascha	Vayeshev 1–16
+1	AEL-0000200	12	פרשת וישב	416	offen	Vayeshev 12	416	I	BER	parascha	Vayeshev 1–16
+1	AEL-0000201	13	פרשת וישב	680	offen	Vayeshev 13	680	I	BER	parascha	Vayeshev 1–16
+1	AEL-0000202	14	פרשת וישב	577	offen	Vayeshev 14	577	I	BER	parascha	Vayeshev 1–16
+1	AEL-0000203	15	פרשת וישב	682	offen	Vayeshev 15	682	I	BER	parascha	Vayeshev 1–16
+1	AEL-0000204	16	פרשת וישב	2412	offen	Vayeshev 16	2412	I	BER	parascha	Vayeshev 1–16
+1	AEL-0000205	1	הפטרת וישב	1271	offen	Vayeshev 17	1271	I	BER	haftara	Vayeshev 17–24
+1	AEL-0000206	2	הפטרת וישב	766	offen	Vayeshev 18	766	I	BER	haftara	Vayeshev 17–24
+1	AEL-0000207	3	הפטרת וישב	810	offen	Vayeshev 19	810	I	BER	haftara	Vayeshev 17–24
+1	AEL-0000208	4	הפטרת וישב	1188	offen	Vayeshev 20	1188	I	BER	haftara	Vayeshev 17–24
+1	AEL-0000209	5	הפטרת וישב	1202	offen	Vayeshev 21	1202	I	BER	haftara	Vayeshev 17–24
+1	AEL-0000210	6	הפטרת וישב	605	offen	Vayeshev 22	605	I	BER	haftara	Vayeshev 17–24
+1	AEL-0000211	7	הפטרת וישב	891	offen	Vayeshev 23	891	I	BER	haftara	Vayeshev 17–24
+1	AEL-0000212	8	הפטרת וישב	813	offen	Vayeshev 24	813	I	BER	haftara	Vayeshev 17–24
+1	AEL-0000213	1	פרשת מקץ	1116	offen	Miketz 1	1116	I	BER	parascha	Miketz 1–40
+1	AEL-0000214	2	פרשת מקץ	1046	offen	Miketz 2	1046	I	BER	parascha	Miketz 1–40
+1	AEL-0000215	3	פרשת מקץ	1430	offen	Miketz 3	1430	I	BER	parascha	Miketz 1–40
+1	AEL-0000216	4	פרשת מקץ	3004	offen	Miketz 4	3004	I	BER	parascha	Miketz 1–40
+1	AEL-0000217	5	פרשת מקץ	490	offen	Miketz 5	490	I	BER	parascha	Miketz 1–40
+1	AEL-0000218	6	פרשת מקץ	240	offen	Miketz 6	240	I	BER	parascha	Miketz 1–40
+1	AEL-0000219	7	פרשת מקץ	705	offen	Miketz 7	705	I	BER	parascha	Miketz 1–40
+1	AEL-0000220	8	פרשת מקץ	323	offen	Miketz 8	323	I	BER	parascha	Miketz 1–40
+1	AEL-0000221	9	פרשת מקץ	822	offen	Miketz 9	822	I	BER	parascha	Miketz 1–40
+1	AEL-0000222	10	פרשת מקץ	704	offen	Miketz 10	704	I	BER	parascha	Miketz 1–40
+1	AEL-0000223	11	פרשת מקץ	1349	offen	Miketz 11	1349	I	BER	parascha	Miketz 1–40
+1	AEL-0000224	12	פרשת מקץ	969	offen	Miketz 12	969	I	BER	parascha	Miketz 1–40
+1	AEL-0000225	13	פרשת מקץ	269	offen	Miketz 13	269	I	BER	parascha	Miketz 1–40
+1	AEL-0000226	14	פרשת מקץ	913	offen	Miketz 14	913	I	BER	parascha	Miketz 1–40
+1	AEL-0000227	15	פרשת מקץ	1232	offen	Miketz 15	1232	I	BER	parascha	Miketz 1–40
+1	AEL-0000228	16	פרשת מקץ	675	offen	Miketz 16	675	I	BER	parascha	Miketz 1–40
+1	AEL-0000229	17	פרשת מקץ	261	offen	Miketz 17	261	I	BER	parascha	Miketz 1–40
+1	AEL-0000230	18	פרשת מקץ	545	offen	Miketz 18	545	I	BER	parascha	Miketz 1–40
+1	AEL-0000231	19	פרשת מקץ	346	offen	Miketz 19	346	I	BER	parascha	Miketz 1–40
+1	AEL-0000232	20	פרשת מקץ	1129	offen	Miketz 20	1129	I	BER	parascha	Miketz 1–40
+1	AEL-0000233	21	פרשת מקץ	715	offen	Miketz 21	715	I	BER	parascha	Miketz 1–40
+1	AEL-0000234	22	פרשת מקץ	628	offen	Miketz 22	628	I	BER	parascha	Miketz 1–40
+1	AEL-0000235	23	פרשת מקץ	835	offen	Miketz 23	835	I	BER	parascha	Miketz 1–40
+1	AEL-0000236	24	פרשת מקץ	260	offen	Miketz 24	260	I	BER	parascha	Miketz 1–40
+1	AEL-0000237	25	פרשת מקץ	314	offen	Miketz 25	314	I	BER	parascha	Miketz 1–40
+1	AEL-0000238	26	פרשת מקץ	570	offen	Miketz 26	570	I	BER	parascha	Miketz 1–40
+1	AEL-0000239	27	פרשת מקץ	394	offen	Miketz 27	394	I	BER	parascha	Miketz 1–40
+1	AEL-0000240	28	פרשת מקץ	341	offen	Miketz 28	341	I	BER	parascha	Miketz 1–40
+1	AEL-0000241	29	פרשת מקץ	772	offen	Miketz 29	772	I	BER	parascha	Miketz 1–40
+1	AEL-0000242	30	פרשת מקץ	314	offen	Miketz 30	314	I	BER	parascha	Miketz 1–40
+1	AEL-0000243	31	פרשת מקץ	231	offen	Miketz 31	231	I	BER	parascha	Miketz 1–40
+1	AEL-0000244	32	פרשת מקץ	1295	offen	Miketz 32	1295	I	BER	parascha	Miketz 1–40
+1	AEL-0000245	33	פרשת מקץ	1502	offen	Miketz 33	1502	I	BER	parascha	Miketz 1–40
+1	AEL-0000246	34	פרשת מקץ	793	offen	Miketz 34	793	I	BER	parascha	Miketz 1–40
+1	AEL-0000247	35	פרשת מקץ	237	offen	Miketz 35	237	I	BER	parascha	Miketz 1–40
+1	AEL-0000248	36	פרשת מקץ	546	offen	Miketz 36	546	I	BER	parascha	Miketz 1–40
+1	AEL-0000249	37	פרשת מקץ	338	offen	Miketz 37	338	I	BER	parascha	Miketz 1–40
+1	AEL-0000250	38	פרשת מקץ	728	offen	Miketz 38	728	I	BER	parascha	Miketz 1–40
+1	AEL-0000251	39	פרשת מקץ	297	offen	Miketz 39	297	I	BER	parascha	Miketz 1–40
+1	AEL-0000252	40	פרשת מקץ	476	offen	Miketz 40	476	I	BER	parascha	Miketz 1–40
+1	AEL-0000253	1	פרשת ויגש	2555	offen	Vayigash 1	2555	I	BER	parascha	Vayigash 1–19
+1	AEL-0000254	2	פרשת ויגש	4470	offen	Vayigash 2	4470	I	BER	parascha	Vayigash 1–19
+1	AEL-0000255	3	פרשת ויגש	856	offen	Vayigash 3	856	I	BER	parascha	Vayigash 1–19
+1	AEL-0000256	4	פרשת ויגש	355	offen	Vayigash 4	355	I	BER	parascha	Vayigash 1–19
+1	AEL-0000257	5	פרשת ויגש	613	offen	Vayigash 5	613	I	BER	parascha	Vayigash 1–19
+1	AEL-0000258	6	פרשת ויגש	755	offen	Vayigash 6	755	I	BER	parascha	Vayigash 1–19
+1	AEL-0000259	7	פרשת ויגש	229	offen	Vayigash 7	229	I	BER	parascha	Vayigash 1–19
+1	AEL-0000260	8	פרשת ויגש	591	offen	Vayigash 8	591	I	BER	parascha	Vayigash 1–19
+1	AEL-0000261	9	פרשת ויגש	642	offen	Vayigash 9	642	I	BER	parascha	Vayigash 1–19
+1	AEL-0000262	10	פרשת ויגש	244	offen	Vayigash 10	244	I	BER	parascha	Vayigash 1–19
+1	AEL-0000263	11	פרשת ויגש	4141	offen	Vayigash 11	4141	I	BER	parascha	Vayigash 1–19
+1	AEL-0000264	12	פרשת ויגש	487	offen	Vayigash 12	487	I	BER	parascha	Vayigash 1–19
+1	AEL-0000265	13	פרשת ויגש	438	offen	Vayigash 13	438	I	BER	parascha	Vayigash 1–19
+1	AEL-0000266	14	פרשת ויגש	926	offen	Vayigash 14	926	I	BER	parascha	Vayigash 1–19
+1	AEL-0000267	15	פרשת ויגש	260	offen	Vayigash 15	260	I	BER	parascha	Vayigash 1–19
+1	AEL-0000268	16	פרשת ויגש	110	offen	Vayigash 16	110	I	BER	parascha	Vayigash 1–19
+1	AEL-0000269	17	פרשת ויגש	629	offen	Vayigash 17	629	I	BER	parascha	Vayigash 1–19
+1	AEL-0000270	18	פרשת ויגש	219	offen	Vayigash 18	219	I	BER	parascha	Vayigash 1–19
+1	AEL-0000271	19	פרשת ויגש	2323	offen	Vayigash 19	2323	I	BER	parascha	Vayigash 1–19
+1	AEL-0000272	1	הפטרת ויגש	285	offen	Vayigash 20	285	I	BER	haftara	Vayigash 20–23
+1	AEL-0000273	2	הפטרת ויגש	414	offen	Vayigash 21	414	I	BER	haftara	Vayigash 20–23
+1	AEL-0000274	3	הפטרת ויגש	478	offen	Vayigash 22	478	I	BER	haftara	Vayigash 20–23
+1	AEL-0000275	4	הפטרת ויגש	518	offen	Vayigash 23	518	I	BER	haftara	Vayigash 20–23
+1	AEL-0000276	1	פרשת ויחי	954	offen	Vayechi 1	954	I	BER	parascha	Vayechi 1–22
+1	AEL-0000277	2	פרשת ויחי	955	offen	Vayechi 2	955	I	BER	parascha	Vayechi 1–22
+1	AEL-0000278	3	פרשת ויחי	485	offen	Vayechi 3	485	I	BER	parascha	Vayechi 1–22
+1	AEL-0000279	4	פרשת ויחי	727	offen	Vayechi 4	727	I	BER	parascha	Vayechi 1–22
+1	AEL-0000280	5	פרשת ויחי	488	offen	Vayechi 5	488	I	BER	parascha	Vayechi 1–22
+1	AEL-0000281	6	פרשת ויחי	294	offen	Vayechi 6	294	I	BER	parascha	Vayechi 1–22
+1	AEL-0000282	7	פרשת ויחי	255	offen	Vayechi 7	255	I	BER	parascha	Vayechi 1–22
+1	AEL-0000283	8	פרשת ויחי	613	offen	Vayechi 8	613	I	BER	parascha	Vayechi 1–22
+1	AEL-0000284	9	פרשת ויחי	1777	offen	Vayechi 9	1777	I	BER	parascha	Vayechi 1–22
+1	AEL-0000285	10	פרשת ויחי	695	offen	Vayechi 10	695	I	BER	parascha	Vayechi 1–22
+1	AEL-0000286	11	פרשת ויחי	480	offen	Vayechi 11	480	I	BER	parascha	Vayechi 1–22
+1	AEL-0000287	12	פרשת ויחי	1044	offen	Vayechi 12	1044	I	BER	parascha	Vayechi 1–22
+1	AEL-0000288	13	פרשת ויחי	551	offen	Vayechi 13	551	I	BER	parascha	Vayechi 1–22
+1	AEL-0000289	14	פרשת ויחי	182	offen	Vayechi 14	182	I	BER	parascha	Vayechi 1–22
+1	AEL-0000290	15	פרשת ויחי	312	offen	Vayechi 15	312	I	BER	parascha	Vayechi 1–22
+1	AEL-0000291	16	פרשת ויחי	156	offen	Vayechi 16	156	I	BER	parascha	Vayechi 1–22
+1	AEL-0000292	17	פרשת ויחי	181	offen	Vayechi 17	181	I	BER	parascha	Vayechi 1–22
+1	AEL-0000293	18	פרשת ויחי	255	offen	Vayechi 18	255	I	BER	parascha	Vayechi 1–22
+1	AEL-0000294	19	פרשת ויחי	615	offen	Vayechi 19	615	I	BER	parascha	Vayechi 1–22
+1	AEL-0000295	20	פרשת ויחי	1058	offen	Vayechi 20	1058	I	BER	parascha	Vayechi 1–22
+1	AEL-0000296	21	פרשת ויחי	391	offen	Vayechi 21	391	I	BER	parascha	Vayechi 1–22
+1	AEL-0000297	22	פרשת ויחי	346	offen	Vayechi 22	346	I	BER	parascha	Vayechi 1–22
+1	AEL-0000298	1	הפטרת ויחי	952	offen	Vayechi 23	952	I	BER	haftara	Vayechi 23–26
+1	AEL-0000299	2	הפטרת ויחי	589	offen	Vayechi 24	589	I	BER	haftara	Vayechi 23–26
+1	AEL-0000300	3	הפטרת ויחי	757	offen	Vayechi 25	757	I	BER	haftara	Vayechi 23–26
+1	AEL-0000301	4	הפטרת ויחי	433	offen	Vayechi 26	433	I	BER	haftara	Vayechi 23–26
+1	AEL-0000302	1	פרשת שמות	2740	offen	Shemot 1	2740	I	SHM	parascha	Shemot 1–20
+1	AEL-0000303	2	פרשת שמות	933	offen	Shemot 2	933	I	SHM	parascha	Shemot 1–20
+1	AEL-0000304	3	פרשת שמות	336	offen	Shemot 3	336	I	SHM	parascha	Shemot 1–20
+1	AEL-0000305	4	פרשת שמות	743	offen	Shemot 4	743	I	SHM	parascha	Shemot 1–20
+1	AEL-0000306	5	פרשת שמות	1027	offen	Shemot 5	1027	I	SHM	parascha	Shemot 1–20
+1	AEL-0000307	6	פרשת שמות	3570	offen	Shemot 6	3570	I	SHM	parascha	Shemot 1–20
+1	AEL-0000308	7	פרשת שמות	2653	offen	Shemot 7	2653	I	SHM	parascha	Shemot 1–20
+1	AEL-0000309	8	פרשת שמות	1027	offen	Shemot 8	1027	I	SHM	parascha	Shemot 1–20
+1	AEL-0000310	9	פרשת שמות	623	offen	Shemot 9	623	I	SHM	parascha	Shemot 1–20
+1	AEL-0000311	10	פרשת שמות	2522	offen	Shemot 10	2522	I	SHM	parascha	Shemot 1–20
+1	AEL-0000312	11	פרשת שמות	823	offen	Shemot 11	823	I	SHM	parascha	Shemot 1–20
+1	AEL-0000313	12	פרשת שמות	225	offen	Shemot 12	225	I	SHM	parascha	Shemot 1–20
+1	AEL-0000314	13	פרשת שמות	2376	offen	Shemot 13	2376	I	SHM	parascha	Shemot 1–20
+1	AEL-0000315	14	פרשת שמות	1278	offen	Shemot 14	1278	I	SHM	parascha	Shemot 1–20
+1	AEL-0000316	15	פרשת שמות	553	offen	Shemot 15	553	I	SHM	parascha	Shemot 1–20
+1	AEL-0000317	16	פרשת שמות	831	offen	Shemot 16	831	I	SHM	parascha	Shemot 1–20
+1	AEL-0000318	17	פרשת שמות	1230	offen	Shemot 17	1230	I	SHM	parascha	Shemot 1–20
+1	AEL-0000319	18	פרשת שמות	183	offen	Shemot 18	183	I	SHM	parascha	Shemot 1–20
+1	AEL-0000320	19	פרשת שמות	2736	offen	Shemot 19	2736	I	SHM	parascha	Shemot 1–20
+1	AEL-0000321	20	פרשת שמות	522	offen	Shemot 20	522	I	SHM	parascha	Shemot 1–20
+1	AEL-0000322	1	הפטרת שמות	2329	offen	Shemot 21	2329	I	SHM	haftara	Shemot 21–40
+1	AEL-0000323	2	הפטרת שמות	743	offen	Shemot 22	743	I	SHM	haftara	Shemot 21–40
+1	AEL-0000324	3	הפטרת שמות	2216	offen	Shemot 23	2216	I	SHM	haftara	Shemot 21–40
+1	AEL-0000325	4	הפטרת שמות	2307	offen	Shemot 24	2307	I	SHM	haftara	Shemot 21–40
+1	AEL-0000326	5	הפטרת שמות	2606	offen	Shemot 25	2606	I	SHM	haftara	Shemot 21–40
+1	AEL-0000327	6	הפטרת שמות	922	offen	Shemot 26	922	I	SHM	haftara	Shemot 21–40
+1	AEL-0000328	7	הפטרת שמות	2361	offen	Shemot 27	2361	I	SHM	haftara	Shemot 21–40
+1	AEL-0000329	8	הפטרת שמות	1049	offen	Shemot 28	1049	I	SHM	haftara	Shemot 21–40
+1	AEL-0000330	9	הפטרת שמות	998	offen	Shemot 29	998	I	SHM	haftara	Shemot 21–40
+1	AEL-0000331	10	הפטרת שמות	1461	offen	Shemot 30	1461	I	SHM	haftara	Shemot 21–40
+1	AEL-0000332	11	הפטרת שמות	340	offen	Shemot 31	340	I	SHM	haftara	Shemot 21–40
+1	AEL-0000333	12	הפטרת שמות	489	offen	Shemot 32	489	I	SHM	haftara	Shemot 21–40
+1	AEL-0000334	13	הפטרת שמות	418	offen	Shemot 33	418	I	SHM	haftara	Shemot 21–40
+1	AEL-0000335	14	הפטרת שמות	232	offen	Shemot 34	232	I	SHM	haftara	Shemot 21–40
+1	AEL-0000336	15	הפטרת שמות	871	offen	Shemot 35	871	I	SHM	haftara	Shemot 21–40
+1	AEL-0000337	16	הפטרת שמות	226	offen	Shemot 36	226	I	SHM	haftara	Shemot 21–40
+1	AEL-0000338	17	הפטרת שמות	869	offen	Shemot 37	869	I	SHM	haftara	Shemot 21–40
+1	AEL-0000339	18	הפטרת שמות	1452	offen	Shemot 38	1452	I	SHM	haftara	Shemot 21–40
+1	AEL-0000340	19	הפטרת שמות	809	offen	Shemot 39	809	I	SHM	haftara	Shemot 21–40
+1	AEL-0000341	20	הפטרת שמות	388	offen	Shemot 40	388	I	SHM	haftara	Shemot 21–40
+1	AEL-0000342	1	פרשת וארא	2276	offen	Vaera 1	2276	I	SHM	parascha	Vaera 1–11
+1	AEL-0000343	2	פרשת וארא	313	offen	Vaera 2	313	I	SHM	parascha	Vaera 1–11
+1	AEL-0000344	3	פרשת וארא	405	offen	Vaera 3	405	I	SHM	parascha	Vaera 1–11
+1	AEL-0000345	4	פרשת וארא	2353	offen	Vaera 4	2353	I	SHM	parascha	Vaera 1–11
+1	AEL-0000346	5	פרשת וארא	2278	offen	Vaera 5	2278	I	SHM	parascha	Vaera 1–11
+1	AEL-0000347	6	פרשת וארא	2307	offen	Vaera 6	2307	I	SHM	parascha	Vaera 1–11
+1	AEL-0000348	7	פרשת וארא	871	offen	Vaera 7	871	I	SHM	parascha	Vaera 1–11
+1	AEL-0000349	8	פרשת וארא	1727	offen	Vaera 8	1727	I	SHM	parascha	Vaera 1–11
+1	AEL-0000350	9	פרשת וארא	474	offen	Vaera 9	474	I	SHM	parascha	Vaera 1–11
+1	AEL-0000351	10	פרשת וארא	432	offen	Vaera 10	432	I	SHM	parascha	Vaera 1–11
+1	AEL-0000352	11	פרשת וארא	1104	offen	Vaera 11	1104	I	SHM	parascha	Vaera 1–11
+1	AEL-0000353	1	הפטרת וארא	554	offen	Vaera 12	554	I	SHM	haftara	Vaera 12–19
+1	AEL-0000354	2	הפטרת וארא	627	offen	Vaera 13	627	I	SHM	haftara	Vaera 12–19
+1	AEL-0000355	3	הפטרת וארא	434	offen	Vaera 14	434	I	SHM	haftara	Vaera 12–19
+1	AEL-0000356	4	הפטרת וארא	165	offen	Vaera 15	165	I	SHM	haftara	Vaera 12–19
+1	AEL-0000357	5	הפטרת וארא	244	offen	Vaera 16	244	I	SHM	haftara	Vaera 12–19
+1	AEL-0000358	6	הפטרת וארא	325	offen	Vaera 17	325	I	SHM	haftara	Vaera 12–19
+1	AEL-0000359	7	הפטרת וארא	276	offen	Vaera 18	276	I	SHM	haftara	Vaera 12–19
+1	AEL-0000360	8	הפטרת וארא	361	offen	Vaera 19	361	I	SHM	haftara	Vaera 12–19
+1	AEL-0000361	1	פרשת בא	1169	offen	Bo 1	1169	I	SHM	parascha	Bo 1–27
+1	AEL-0000362	2	פרשת בא	1222	offen	Bo 2	1222	I	SHM	parascha	Bo 1–27
+1	AEL-0000363	3	פרשת בא	991	offen	Bo 3	991	I	SHM	parascha	Bo 1–27
+1	AEL-0000364	4	פרשת בא	1629	offen	Bo 4	1629	I	SHM	parascha	Bo 1–27
+1	AEL-0000365	5	פרשת בא	600	offen	Bo 5	600	I	SHM	parascha	Bo 1–27
+1	AEL-0000366	6	פרשת בא	145	offen	Bo 6	145	I	SHM	parascha	Bo 1–27
+1	AEL-0000367	7	פרשת בא	869	offen	Bo 7	869	I	SHM	parascha	Bo 1–27
+1	AEL-0000368	8	פרשת בא	926	offen	Bo 8	926	I	SHM	parascha	Bo 1–27
+1	AEL-0000369	9	פרשת בא	2137	offen	Bo 9	2137	I	SHM	parascha	Bo 1–27
+1	AEL-0000370	10	פרשת בא	972	offen	Bo 10	972	I	SHM	parascha	Bo 1–27
+1	AEL-0000371	11	פרשת בא	1755	offen	Bo 11	1755	I	SHM	parascha	Bo 1–27
+1	AEL-0000372	12	פרשת בא	1607	offen	Bo 12	1607	I	SHM	parascha	Bo 1–27
+1	AEL-0000373	13	פרשת בא	790	offen	Bo 13	790	I	SHM	parascha	Bo 1–27
+1	AEL-0000374	14	פרשת בא	600	offen	Bo 14	600	I	SHM	parascha	Bo 1–27
+1	AEL-0000375	15	פרשת בא	175	offen	Bo 15	175	I	SHM	parascha	Bo 1–27
+1	AEL-0000376	16	פרשת בא	237	offen	Bo 16	237	I	SHM	parascha	Bo 1–27
+1	AEL-0000377	17	פרשת בא	255	offen	Bo 17	255	I	SHM	parascha	Bo 1–27
+1	AEL-0000378	18	פרשת בא	317	offen	Bo 18	317	I	SHM	parascha	Bo 1–27
+1	AEL-0000379	19	פרשת בא	1686	offen	Bo 19	1686	I	SHM	parascha	Bo 1–27
+1	AEL-0000380	20	פרשת בא	3714	offen	Bo 20	3714	I	SHM	parascha	Bo 1–27
+1	AEL-0000381	21	פרשת בא	3763	offen	Bo 21	3763	I	SHM	parascha	Bo 1–27
+1	AEL-0000382	22	פרשת בא	585	offen	Bo 22	585	I	SHM	parascha	Bo 1–27
+1	AEL-0000383	23	פרשת בא	920	offen	Bo 23	920	I	SHM	parascha	Bo 1–27
+1	AEL-0000384	24	פרשת בא	654	offen	Bo 24	654	I	SHM	parascha	Bo 1–27
+1	AEL-0000385	25	פרשת בא	1460	offen	Bo 25	1460	I	SHM	parascha	Bo 1–27
+1	AEL-0000386	26	פרשת בא	252	offen	Bo 26	252	I	SHM	parascha	Bo 1–27
+1	AEL-0000387	27	פרשת בא	168	offen	Bo 27	168	I	SHM	parascha	Bo 1–27
+1	AEL-0000388	1	הפטרת בא	1137	offen	Bo 28	1137	I	SHM	haftara	Bo 28–33
+1	AEL-0000389	2	הפטרת בא	690	offen	Bo 29	690	I	SHM	haftara	Bo 28–33
+1	AEL-0000390	3	הפטרת בא	453	offen	Bo 30	453	I	SHM	haftara	Bo 28–33
+1	AEL-0000391	4	הפטרת בא	560	offen	Bo 31	560	I	SHM	haftara	Bo 28–33
+1	AEL-0000392	5	הפטרת בא	550	offen	Bo 32	550	I	SHM	haftara	Bo 28–33
+1	AEL-0000393	6	הפטרת בא	683	offen	Bo 33	683	I	SHM	haftara	Bo 28–33
+1	AEL-0000394	1	פרשת בשלח	514	offen	Beshalach 1	514	I	SHM	parascha	Beshalach 1–20
+1	AEL-0000395	2	פרשת בשלח	473	offen	Beshalach 2	473	I	SHM	parascha	Beshalach 1–20
+1	AEL-0000396	3	פרשת בשלח	932	offen	Beshalach 3	932	I	SHM	parascha	Beshalach 1–20
+1	AEL-0000397	4	פרשת בשלח	728	offen	Beshalach 4	728	I	SHM	parascha	Beshalach 1–20
+1	AEL-0000398	5	פרשת בשלח	1270	offen	Beshalach 5	1270	I	SHM	parascha	Beshalach 1–20
+1	AEL-0000399	6	פרשת בשלח	1479	offen	Beshalach 6	1479	I	SHM	parascha	Beshalach 1–20
+1	AEL-0000400	7	פרשת בשלח	417	offen	Beshalach 7	417	I	SHM	parascha	Beshalach 1–20
+1	AEL-0000401	8	פרשת בשלח	212	offen	Beshalach 8	212	I	SHM	parascha	Beshalach 1–20
+1	AEL-0000402	9	פרשת בשלח	315	offen	Beshalach 9	315	I	SHM	parascha	Beshalach 1–20
+1	AEL-0000403	10	פרשת בשלח	300	offen	Beshalach 10	300	I	SHM	parascha	Beshalach 1–20
+1	AEL-0000404	11	פרשת בשלח	1057	offen	Beshalach 11	1057	I	SHM	parascha	Beshalach 1–20
+1	AEL-0000405	12	פרשת בשלח	105	offen	Beshalach 12	105	I	SHM	parascha	Beshalach 1–20
+1	AEL-0000406	13	פרשת בשלח	440	offen	Beshalach 13	440	I	SHM	parascha	Beshalach 1–20
+1	AEL-0000407	14	פרשת בשלח	442	offen	Beshalach 14	442	I	SHM	parascha	Beshalach 1–20
+1	AEL-0000408	15	פרשת בשלח	125	offen	Beshalach 15	125	I	SHM	parascha	Beshalach 1–20
+1	AEL-0000409	16	פרשת בשלח	282	offen	Beshalach 16	282	I	SHM	parascha	Beshalach 1–20
+1	AEL-0000410	17	פרשת בשלח	242	offen	Beshalach 17	242	I	SHM	parascha	Beshalach 1–20
+1	AEL-0000411	18	פרשת בשלח	439	offen	Beshalach 18	439	I	SHM	parascha	Beshalach 1–20
+1	AEL-0000412	19	פרשת בשלח	1368	offen	Beshalach 19	1368	I	SHM	parascha	Beshalach 1–20
+1	AEL-0000413	20	פרשת בשלח	838	offen	Beshalach 20	838	I	SHM	parascha	Beshalach 1–20
+1	AEL-0000414	1	הפטרת בשלח	1068	offen	Beshalach 21	1068	I	SHM	haftara	Beshalach 21–26
+1	AEL-0000415	2	הפטרת בשלח	705	offen	Beshalach 22	705	I	SHM	haftara	Beshalach 21–26
+1	AEL-0000416	3	הפטרת בשלח	489	offen	Beshalach 23	489	I	SHM	haftara	Beshalach 21–26
+1	AEL-0000417	4	הפטרת בשלח	410	offen	Beshalach 24	410	I	SHM	haftara	Beshalach 21–26
+1	AEL-0000418	5	הפטרת בשלח	695	offen	Beshalach 25	695	I	SHM	haftara	Beshalach 21–26
+1	AEL-0000419	6	הפטרת בשלח	2201	offen	Beshalach 26	2201	I	SHM	haftara	Beshalach 21–26
+1	AEL-0000420	1	פרשת יתרו	1580	offen	Yitro 1	1580	I	SHM	parascha	Yitro 1–30
+1	AEL-0000421	2	פרשת יתרו	928	offen	Yitro 2	928	I	SHM	parascha	Yitro 1–30
+1	AEL-0000422	3	פרשת יתרו	2285	offen	Yitro 3	2285	I	SHM	parascha	Yitro 1–30
+1	AEL-0000423	4	פרשת יתרו	3024	offen	Yitro 4	3024	I	SHM	parascha	Yitro 1–30
+1	AEL-0000424	5	פרשת יתרו	3254	offen	Yitro 5	3254	I	SHM	parascha	Yitro 1–30
+1	AEL-0000425	6	פרשת יתרו	1528	offen	Yitro 6	1528	I	SHM	parascha	Yitro 1–30
+1	AEL-0000426	7	פרשת יתרו	640	offen	Yitro 7	640	I	SHM	parascha	Yitro 1–30
+1	AEL-0000427	8	פרשת יתרו	671	offen	Yitro 8	671	I	SHM	parascha	Yitro 1–30
+1	AEL-0000428	9	פרשת יתרו	1641	offen	Yitro 9	1641	I	SHM	parascha	Yitro 1–30
+1	AEL-0000429	10	פרשת יתרו	1324	offen	Yitro 10	1324	I	SHM	parascha	Yitro 1–30
+1	AEL-0000430	11	פרשת יתרו	830	offen	Yitro 11	830	I	SHM	parascha	Yitro 1–30
+1	AEL-0000431	12	פרשת יתרו	529	offen	Yitro 12	529	I	SHM	parascha	Yitro 1–30
+1	AEL-0000432	13	פרשת יתרו	1228	offen	Yitro 13	1228	I	SHM	parascha	Yitro 1–30
+1	AEL-0000433	14	פרשת יתרו	1448	offen	Yitro 14	1448	I	SHM	parascha	Yitro 1–30
+1	AEL-0000434	15	פרשת יתרו	627	offen	Yitro 15	627	I	SHM	parascha	Yitro 1–30
+1	AEL-0000435	16	פרשת יתרו	281	offen	Yitro 16	281	I	SHM	parascha	Yitro 1–30
+1	AEL-0000436	17	פרשת יתרו	741	offen	Yitro 17	741	I	SHM	parascha	Yitro 1–30
+1	AEL-0000437	18	פרשת יתרו	1074	offen	Yitro 18	1074	I	SHM	parascha	Yitro 1–30
+1	AEL-0000438	19	פרשת יתרו	451	offen	Yitro 19	451	I	SHM	parascha	Yitro 1–30
+1	AEL-0000439	20	פרשת יתרו	625	offen	Yitro 20	625	I	SHM	parascha	Yitro 1–30
+1	AEL-0000440	21	פרשת יתרו	1912	offen	Yitro 21	1912	I	SHM	parascha	Yitro 1–30
+1	AEL-0000441	22	פרשת יתרו	487	offen	Yitro 22	487	I	SHM	parascha	Yitro 1–30
+1	AEL-0000442	23	פרשת יתרו	718	offen	Yitro 23	718	I	SHM	parascha	Yitro 1–30
+1	AEL-0000443	24	פרשת יתרו	1223	offen	Yitro 24	1221	I	SHM	parascha	Yitro 1–30
+1	AEL-0000444	25	פרשת יתרו	257	offen	Yitro 25	257	I	SHM	parascha	Yitro 1–30
+1	AEL-0000445	26	פרשת יתרו	582	offen	Yitro 26	582	I	SHM	parascha	Yitro 1–30
+1	AEL-0000446	27	פרשת יתרו	605	offen	Yitro 27	605	I	SHM	parascha	Yitro 1–30
+1	AEL-0000447	28	פרשת יתרו	386	offen	Yitro 28	386	I	SHM	parascha	Yitro 1–30
+1	AEL-0000448	29	פרשת יתרו	636	offen	Yitro 29	636	I	SHM	parascha	Yitro 1–30
+1	AEL-0000449	30	פרשת יתרו	801	offen	Yitro 30	801	I	SHM	parascha	Yitro 1–30
+1	AEL-0000450	1	הפטרת יתרו	117	offen	Yitro 31	117	I	SHM	haftara	Yitro 31–33
+1	AEL-0000451	2	הפטרת יתרו	209	offen	Yitro 32	209	I	SHM	haftara	Yitro 31–33
+1	AEL-0000452	3	הפטרת יתרו	1542	offen	Yitro 33	1542	I	SHM	haftara	Yitro 31–33
+1	AEL-0000453	1	פרשת משפטים	2132	offen	Mishpatim 1	2132	I	SHM	parascha	Mishpatim 1–24
+1	AEL-0000454	2	פרשת משפטים	2713	offen	Mishpatim 2	2713	I	SHM	parascha	Mishpatim 1–24
+1	AEL-0000455	3	פרשת משפטים	1811	offen	Mishpatim 3	1811	I	SHM	parascha	Mishpatim 1–24
+1	AEL-0000456	4	פרשת משפטים	657	offen	Mishpatim 4	657	I	SHM	parascha	Mishpatim 1–24
+1	AEL-0000457	5	פרשת משפטים	1396	offen	Mishpatim 5	1396	I	SHM	parascha	Mishpatim 1–24
+1	AEL-0000458	6	פרשת משפטים	850	offen	Mishpatim 6	850	I	SHM	parascha	Mishpatim 1–24
+1	AEL-0000459	7	פרשת משפטים	1244	offen	Mishpatim 7	1244	I	SHM	parascha	Mishpatim 1–24
+1	AEL-0000460	8	פרשת משפטים	1156	offen	Mishpatim 8	1156	I	SHM	parascha	Mishpatim 1–24
+1	AEL-0000461	9	פרשת משפטים	1031	offen	Mishpatim 9	1031	I	SHM	parascha	Mishpatim 1–24
+1	AEL-0000462	10	פרשת משפטים	1107	offen	Mishpatim 10	1107	I	SHM	parascha	Mishpatim 1–24
+1	AEL-0000463	11	פרשת משפטים	2331	offen	Mishpatim 11	2331	I	SHM	parascha	Mishpatim 1–24
+1	AEL-0000464	12	פרשת משפטים	1847	offen	Mishpatim 12	1847	I	SHM	parascha	Mishpatim 1–24
+1	AEL-0000465	13	פרשת משפטים	916	offen	Mishpatim 13	916	I	SHM	parascha	Mishpatim 1–24
+1	AEL-0000466	14	פרשת משפטים	245	offen	Mishpatim 14	245	I	SHM	parascha	Mishpatim 1–24
+1	AEL-0000467	15	פרשת משפטים	247	offen	Mishpatim 15	247	I	SHM	parascha	Mishpatim 1–24
+1	AEL-0000468	16	פרשת משפטים	143	offen	Mishpatim 16	143	I	SHM	parascha	Mishpatim 1–24
+1	AEL-0000469	17	פרשת משפטים	459	offen	Mishpatim 17	459	I	SHM	parascha	Mishpatim 1–24
+1	AEL-0000470	18	פרשת משפטים	143	offen	Mishpatim 18	143	I	SHM	parascha	Mishpatim 1–24
+1	AEL-0000471	19	פרשת משפטים	967	offen	Mishpatim 19	967	I	SHM	parascha	Mishpatim 1–24
+1	AEL-0000472	20	פרשת משפטים	483	offen	Mishpatim 20	483	I	SHM	parascha	Mishpatim 1–24
+1	AEL-0000473	21	פרשת משפטים	182	offen	Mishpatim 21	182	I	SHM	parascha	Mishpatim 1–24
+1	AEL-0000474	22	פרשת משפטים	955	offen	Mishpatim 22	955	I	SHM	parascha	Mishpatim 1–24
+1	AEL-0000475	23	פרשת משפטים	826	offen	Mishpatim 23	826	I	SHM	parascha	Mishpatim 1–24
+1	AEL-0000476	24	פרשת משפטים	634	offen	Mishpatim 24	634	I	SHM	parascha	Mishpatim 1–24
+1	AEL-0000477	1	פרשת תרומה	1806	offen	Terumah 1	1806	I	SHM	parascha	Terumah 1–14
+1	AEL-0000478	2	פרשת תרומה	1803	offen	Terumah 2	1803	I	SHM	parascha	Terumah 1–14
+1	AEL-0000479	3	פרשת תרומה	1787	offen	Terumah 3	1787	I	SHM	parascha	Terumah 1–14
+1	AEL-0000480	4	פרשת תרומה	522	offen	Terumah 4	522	I	SHM	parascha	Terumah 1–14
+1	AEL-0000481	5	פרשת תרומה	2513	offen	Terumah 5	2513	I	SHM	parascha	Terumah 1–14
+1	AEL-0000482	6	פרשת תרומה	1753	offen	Terumah 6	1753	I	SHM	parascha	Terumah 1–14
+1	AEL-0000483	7	פרשת תרומה	1475	offen	Terumah 7	1475	I	SHM	parascha	Terumah 1–14
+1	AEL-0000484	8	פרשת תרומה	406	offen	Terumah 8	406	I	SHM	parascha	Terumah 1–14
+1	AEL-0000485	9	פרשת תרומה	3761	offen	Terumah 9	3761	I	SHM	parascha	Terumah 1–14
+1	AEL-0000486	10	פרשת תרומה	418	offen	Terumah 10	418	I	SHM	parascha	Terumah 1–14
+1	AEL-0000487	11	פרשת תרומה	413	offen	Terumah 11	413	I	SHM	parascha	Terumah 1–14
+1	AEL-0000488	12	פרשת תרומה	774	offen	Terumah 12	774	I	SHM	parascha	Terumah 1–14
+1	AEL-0000489	13	פרשת תרומה	2391	offen	Terumah 13	2391	I	SHM	parascha	Terumah 1–14
+1	AEL-0000490	14	פרשת תרומה	505	offen	Terumah 14	505	I	SHM	parascha	Terumah 1–14
+1	AEL-0000491	1	הפטרת תרומה	527	offen	Terumah 15	527	I	SHM	haftara	Terumah 15–20
+1	AEL-0000492	2	הפטרת תרומה	185	offen	Terumah 16	185	I	SHM	haftara	Terumah 15–20
+1	AEL-0000493	3	הפטרת תרומה	618	offen	Terumah 17	618	I	SHM	haftara	Terumah 15–20
+1	AEL-0000494	4	הפטרת תרומה	233	offen	Terumah 18	233	I	SHM	haftara	Terumah 15–20
+1	AEL-0000495	5	הפטרת תרומה	307	offen	Terumah 19	307	I	SHM	haftara	Terumah 15–20
+1	AEL-0000496	6	הפטרת תרומה	593	offen	Terumah 20	593	I	SHM	haftara	Terumah 15–20
+1	AEL-0000497	1	פרשת תצוה	1731	offen	Tetzaveh 1	1731	I	SHM	parascha	Tetzaveh 1–16
+1	AEL-0000498	2	פרשת תצוה	2046	offen	Tetzaveh 2	2046	I	SHM	parascha	Tetzaveh 1–16
+1	AEL-0000499	3	פרשת תצוה	842	offen	Tetzaveh 3	842	I	SHM	parascha	Tetzaveh 1–16
+1	AEL-0000500	4	פרשת תצוה	295	offen	Tetzaveh 4	295	I	SHM	parascha	Tetzaveh 1–16
+1	AEL-0000501	5	פרשת תצוה	307	offen	Tetzaveh 5	307	I	SHM	parascha	Tetzaveh 1–16
+1	AEL-0000502	6	פרשת תצוה	501	offen	Tetzaveh 6	501	I	SHM	parascha	Tetzaveh 1–16
+1	AEL-0000503	7	פרשת תצוה	491	offen	Tetzaveh 7	491	I	SHM	parascha	Tetzaveh 1–16
+1	AEL-0000504	8	פרשת תצוה	347	offen	Tetzaveh 8	347	I	SHM	parascha	Tetzaveh 1–16
+1	AEL-0000505	9	פרשת תצוה	2694	offen	Tetzaveh 9	2694	I	SHM	parascha	Tetzaveh 1–16
+1	AEL-0000506	10	פרשת תצוה	1559	offen	Tetzaveh 10	1559	I	SHM	parascha	Tetzaveh 1–16
+1	AEL-0000507	11	פרשת תצוה	1706	offen	Tetzaveh 11	1706	I	SHM	parascha	Tetzaveh 1–16
+1	AEL-0000508	12	פרשת תצוה	596	offen	Tetzaveh 12	596	I	SHM	parascha	Tetzaveh 1–16
+1	AEL-0000509	13	פרשת תצוה	883	offen	Tetzaveh 13	883	I	SHM	parascha	Tetzaveh 1–16
+1	AEL-0000510	14	פרשת תצוה	1427	offen	Tetzaveh 14	1427	I	SHM	parascha	Tetzaveh 1–16
+1	AEL-0000511	15	פרשת תצוה	3330	offen	Tetzaveh 15	3330	I	SHM	parascha	Tetzaveh 1–16
+1	AEL-0000512	16	פרשת תצוה	1034	offen	Tetzaveh 16	1034	I	SHM	parascha	Tetzaveh 1–16
+1	AEL-0000513	1	פרשת כי תשא	210	offen	Ki Tisa 1	210	I	SHM	parascha	Ki Tisa 1–20
+1	AEL-0000514	2	פרשת כי תשא	1203	offen	Ki Tisa 2	1203	I	SHM	parascha	Ki Tisa 1–20
+1	AEL-0000515	3	פרשת כי תשא	1411	offen	Ki Tisa 3	1411	I	SHM	parascha	Ki Tisa 1–20
+1	AEL-0000516	4	פרשת כי תשא	2750	offen	Ki Tisa 4	2750	I	SHM	parascha	Ki Tisa 1–20
+1	AEL-0000517	5	פרשת כי תשא	624	offen	Ki Tisa 5	624	I	SHM	parascha	Ki Tisa 1–20
+1	AEL-0000518	6	פרשת כי תשא	1866	offen	Ki Tisa 6	1866	I	SHM	parascha	Ki Tisa 1–20
+1	AEL-0000519	7	פרשת כי תשא	2562	offen	Ki Tisa 7	2562	I	SHM	parascha	Ki Tisa 1–20
+1	AEL-0000520	8	פרשת כי תשא	1484	offen	Ki Tisa 8	1484	I	SHM	parascha	Ki Tisa 1–20
+1	AEL-0000521	9	פרשת כי תשא	2258	offen	Ki Tisa 9	2258	I	SHM	parascha	Ki Tisa 1–20
+1	AEL-0000522	10	פרשת כי תשא	981	offen	Ki Tisa 10	981	I	SHM	parascha	Ki Tisa 1–20
+1	AEL-0000523	11	פרשת כי תשא	3619	offen	Ki Tisa 11	3619	I	SHM	parascha	Ki Tisa 1–20
+1	AEL-0000524	12	פרשת כי תשא	2538	offen	Ki Tisa 12	2538	I	SHM	parascha	Ki Tisa 1–20
+1	AEL-0000525	13	פרשת כי תשא	1087	offen	Ki Tisa 13	1087	I	SHM	parascha	Ki Tisa 1–20
+1	AEL-0000526	14	פרשת כי תשא	4129	offen	Ki Tisa 14	4129	I	SHM	parascha	Ki Tisa 1–20
+1	AEL-0000527	15	פרשת כי תשא	2136	offen	Ki Tisa 15	2136	I	SHM	parascha	Ki Tisa 1–20
+1	AEL-0000528	16	פרשת כי תשא	475	offen	Ki Tisa 16	473	I	SHM	parascha	Ki Tisa 1–20
+1	AEL-0000529	17	פרשת כי תשא	714	offen	Ki Tisa 17	714	I	SHM	parascha	Ki Tisa 1–20
+1	AEL-0000530	18	פרשת כי תשא	709	offen	Ki Tisa 18	707	I	SHM	parascha	Ki Tisa 1–20
+1	AEL-0000531	19	פרשת כי תשא	487	offen	Ki Tisa 19	487	I	SHM	parascha	Ki Tisa 1–20
+1	AEL-0000532	20	פרשת כי תשא	695	offen	Ki Tisa 20	695	I	SHM	parascha	Ki Tisa 1–20
+1	AEL-0000533	1	הפטרת כי תשא	2557	offen	Ki Tisa 21	2557	I	SHM	haftara	Ki Tisa 21–35
+1	AEL-0000534	2	הפטרת כי תשא	505	offen	Ki Tisa 22	505	I	SHM	haftara	Ki Tisa 21–35
+1	AEL-0000535	3	הפטרת כי תשא	1168	offen	Ki Tisa 23	1168	I	SHM	haftara	Ki Tisa 21–35
+1	AEL-0000536	4	הפטרת כי תשא	1879	offen	Ki Tisa 24	1879	I	SHM	haftara	Ki Tisa 21–35
+1	AEL-0000537	5	הפטרת כי תשא	3015	offen	Ki Tisa 25	3015	I	SHM	haftara	Ki Tisa 21–35
+1	AEL-0000538	6	הפטרת כי תשא	510	offen	Ki Tisa 26	510	I	SHM	haftara	Ki Tisa 21–35
+1	AEL-0000539	7	הפטרת כי תשא	360	offen	Ki Tisa 27	360	I	SHM	haftara	Ki Tisa 21–35
+1	AEL-0000540	8	הפטרת כי תשא	512	offen	Ki Tisa 28	512	I	SHM	haftara	Ki Tisa 21–35
+1	AEL-0000541	9	הפטרת כי תשא	841	offen	Ki Tisa 29	841	I	SHM	haftara	Ki Tisa 21–35
+1	AEL-0000542	10	הפטרת כי תשא	295	offen	Ki Tisa 30	295	I	SHM	haftara	Ki Tisa 21–35
+1	AEL-0000543	11	הפטרת כי תשא	656	offen	Ki Tisa 31	656	I	SHM	haftara	Ki Tisa 21–35
+1	AEL-0000544	12	הפטרת כי תשא	744	offen	Ki Tisa 32	744	I	SHM	haftara	Ki Tisa 21–35
+1	AEL-0000545	13	הפטרת כי תשא	386	offen	Ki Tisa 33	386	I	SHM	haftara	Ki Tisa 21–35
+1	AEL-0000546	14	הפטרת כי תשא	985	offen	Ki Tisa 34	985	I	SHM	haftara	Ki Tisa 21–35
+1	AEL-0000547	15	הפטרת כי תשא	1281	offen	Ki Tisa 35	1281	I	SHM	haftara	Ki Tisa 21–35
+1	AEL-0000548	1	פרשת ויקהל	845	offen	Vayakhel 1	845	I	SHM	parascha	Vayakhel 1–19
+1	AEL-0000549	2	פרשת ויקהל	879	offen	Vayakhel 2	879	I	SHM	parascha	Vayakhel 1–19
+1	AEL-0000550	3	פרשת ויקהל	578	offen	Vayakhel 3	578	I	SHM	parascha	Vayakhel 1–19
+1	AEL-0000551	4	פרשת ויקהל	539	offen	Vayakhel 4	539	I	SHM	parascha	Vayakhel 1–19
+1	AEL-0000552	5	פרשת ויקהל	305	offen	Vayakhel 5	305	I	SHM	parascha	Vayakhel 1–19
+1	AEL-0000553	6	פרשת ויקהל	340	offen	Vayakhel 6	340	I	SHM	parascha	Vayakhel 1–19
+1	AEL-0000554	7	פרשת ויקהל	885	offen	Vayakhel 7	885	I	SHM	parascha	Vayakhel 1–19
+1	AEL-0000555	8	פרשת ויקהל	2476	offen	Vayakhel 8	2476	I	SHM	parascha	Vayakhel 1–19
+1	AEL-0000556	9	פרשת ויקהל	979	offen	Vayakhel 9	979	I	SHM	parascha	Vayakhel 1–19
+1	AEL-0000557	10	פרשת ויקהל	1526	offen	Vayakhel 10	1526	I	SHM	parascha	Vayakhel 1–19
+1	AEL-0000558	11	פרשת ויקהל	872	offen	Vayakhel 11	872	I	SHM	parascha	Vayakhel 1–19
+1	AEL-0000559	12	פרשת ויקהל	1110	offen	Vayakhel 12	1110	I	SHM	parascha	Vayakhel 1–19
+1	AEL-0000560	13	פרשת ויקהל	1830	offen	Vayakhel 13	1830	I	SHM	parascha	Vayakhel 1–19
+1	AEL-0000561	14	פרשת ויקהל	2436	offen	Vayakhel 14	2436	I	SHM	parascha	Vayakhel 1–19
+1	AEL-0000562	15	פרשת ויקהל	1463	offen	Vayakhel 15	1463	I	SHM	parascha	Vayakhel 1–19
+1	AEL-0000563	16	פרשת ויקהל	335	offen	Vayakhel 16	335	I	SHM	parascha	Vayakhel 1–19
+1	AEL-0000564	17	פרשת ויקהל	858	offen	Vayakhel 17	858	I	SHM	parascha	Vayakhel 1–19
+1	AEL-0000565	18	פרשת ויקהל	394	offen	Vayakhel 18	394	I	SHM	parascha	Vayakhel 1–19
+1	AEL-0000566	19	פרשת ויקהל	3043	offen	Vayakhel 19	3043	I	SHM	parascha	Vayakhel 1–19
+1	AEL-0000567	1	הפטרת ויקהל	904	offen	Vayakhel 20	904	I	SHM	haftara	Vayakhel 20–21
+1	AEL-0000568	2	הפטרת ויקהל	2751	offen	Vayakhel 21	2751	I	SHM	haftara	Vayakhel 20–21
+1	AEL-0000569	1	פרשת פקודי	1234	offen	Pekudei 1	1234	I	SHM	parascha	Pekudei 1–3
+1	AEL-0000570	2	פרשת פקודי	2081	offen	Pekudei 2	2081	I	SHM	parascha	Pekudei 1–3
+1	AEL-0000571	3	פרשת פקודי	861	offen	Pekudei 3	861	I	SHM	parascha	Pekudei 1–3
+2	AEL-0000572	1	פרשת ויקרא	1700	offen	Vayikra 1	1700	II	VAY	parascha	Vayikra 1–14
+2	AEL-0000573	2	פרשת ויקרא	1209	offen	Vayikra 2	1209	II	VAY	parascha	Vayikra 1–14
+2	AEL-0000574	3	פרשת ויקרא	1875	offen	Vayikra 3	1875	II	VAY	parascha	Vayikra 1–14
+2	AEL-0000575	4	פרשת ויקרא	332	offen	Vayikra 4	332	II	VAY	parascha	Vayikra 1–14
+2	AEL-0000576	5	פרשת ויקרא	2077	offen	Vayikra 5	2077	II	VAY	parascha	Vayikra 1–14
+2	AEL-0000577	6	פרשת ויקרא	1836	offen	Vayikra 6	1836	II	VAY	parascha	Vayikra 1–14
+2	AEL-0000578	7	פרשת ויקרא	1838	offen	Vayikra 7	1838	II	VAY	parascha	Vayikra 1–14
+2	AEL-0000579	8	פרשת ויקרא	1171	offen	Vayikra 8	1171	II	VAY	parascha	Vayikra 1–14
+2	AEL-0000580	9	פרשת ויקרא	2307	offen	Vayikra 9	2307	II	VAY	parascha	Vayikra 1–14
+2	AEL-0000581	10	פרשת ויקרא	1228	offen	Vayikra 10	1228	II	VAY	parascha	Vayikra 1–14
+2	AEL-0000582	11	פרשת ויקרא	2592	offen	Vayikra 11	2592	II	VAY	parascha	Vayikra 1–14
+2	AEL-0000583	12	פרשת ויקרא	347	offen	Vayikra 12	347	II	VAY	parascha	Vayikra 1–14
+2	AEL-0000584	13	פרשת ויקרא	246	offen	Vayikra 13	246	II	VAY	parascha	Vayikra 1–14
+2	AEL-0000585	14	פרשת ויקרא	334	offen	Vayikra 14	334	II	VAY	parascha	Vayikra 1–14
+2	AEL-0000586	1	הפטרת ויקרא	1662	offen	Vayikra 15	1662	II	VAY	haftara	Vayikra 15–21
+2	AEL-0000587	2	הפטרת ויקרא	4962	offen	Vayikra 16	4962	II	VAY	haftara	Vayikra 15–21
+2	AEL-0000588	3	הפטרת ויקרא	1520	offen	Vayikra 17	1520	II	VAY	haftara	Vayikra 15–21
+2	AEL-0000589	4	הפטרת ויקרא	117	offen	Vayikra 18	117	II	VAY	haftara	Vayikra 15–21
+2	AEL-0000590	5	הפטרת ויקרא	1509	offen	Vayikra 19	1509	II	VAY	haftara	Vayikra 15–21
+2	AEL-0000591	6	הפטרת ויקרא	826	offen	Vayikra 20	826	II	VAY	haftara	Vayikra 15–21
+2	AEL-0000592	7	הפטרת ויקרא	1270	offen	Vayikra 21	1270	II	VAY	haftara	Vayikra 15–21
+2	AEL-0000593	1	פרשת צו	1922	offen	Tzav 1	1922	II	VAY	parascha	Tzav 1–5
+2	AEL-0000594	2	פרשת צו	853	offen	Tzav 2	853	II	VAY	parascha	Tzav 1–5
+2	AEL-0000595	3	פרשת צו	523	offen	Tzav 3	523	II	VAY	parascha	Tzav 1–5
+2	AEL-0000596	4	פרשת צו	3010	offen	Tzav 4	3010	II	VAY	parascha	Tzav 1–5
+2	AEL-0000597	5	פרשת צו	1268	offen	Tzav 5	1268	II	VAY	parascha	Tzav 1–5
+2	AEL-0000598	1	פרשת שמיני	1092	offen	Shmini 1	1092	II	VAY	parascha	Shmini 1–5
+2	AEL-0000599	2	פרשת שמיני	1024	offen	Shmini 2	1024	II	VAY	parascha	Shmini 1–5
+2	AEL-0000600	3	פרשת שמיני	4081	offen	Shmini 3	4081	II	VAY	parascha	Shmini 1–5
+2	AEL-0000601	4	פרשת שמיני	573	offen	Shmini 4	573	II	VAY	parascha	Shmini 1–5
+2	AEL-0000602	5	פרשת שמיני	599	offen	Shmini 5	599	II	VAY	parascha	Shmini 1–5
+2	AEL-0000603	1	פרשת תזריע	1559	offen	Tazria 1	1559	II	VAY	parascha	Tazria 1–11
+2	AEL-0000604	2	פרשת תזריע	983	offen	Tazria 2	983	II	VAY	parascha	Tazria 1–11
+2	AEL-0000605	3	פרשת תזריע	1587	offen	Tazria 3	1587	II	VAY	parascha	Tazria 1–11
+2	AEL-0000606	4	פרשת תזריע	226	offen	Tazria 4	226	II	VAY	parascha	Tazria 1–11
+2	AEL-0000607	5	פרשת תזריע	1032	offen	Tazria 5	1032	II	VAY	parascha	Tazria 1–11
+2	AEL-0000608	6	פרשת תזריע	545	offen	Tazria 6	545	II	VAY	parascha	Tazria 1–11
+2	AEL-0000609	7	פרשת תזריע	659	offen	Tazria 7	659	II	VAY	parascha	Tazria 1–11
+2	AEL-0000610	8	פרשת תזריע	942	offen	Tazria 8	942	II	VAY	parascha	Tazria 1–11
+2	AEL-0000611	9	פרשת תזריע	725	offen	Tazria 9	725	II	VAY	parascha	Tazria 1–11
+2	AEL-0000612	10	פרשת תזריע	815	offen	Tazria 10	815	II	VAY	parascha	Tazria 1–11
+2	AEL-0000613	11	פרשת תזריע	377	offen	Tazria 11	377	II	VAY	parascha	Tazria 1–11
+2	AEL-0000614	1	פרשת מצורע	2945	offen	Metzora 1	2945	II	VAY	parascha	Metzora 1–18
+2	AEL-0000615	2	פרשת מצורע	1698	offen	Metzora 2	1698	II	VAY	parascha	Metzora 1–18
+2	AEL-0000616	3	פרשת מצורע	1247	offen	Metzora 3	1247	II	VAY	parascha	Metzora 1–18
+2	AEL-0000617	4	פרשת מצורע	1127	offen	Metzora 4	1127	II	VAY	parascha	Metzora 1–18
+2	AEL-0000618	5	פרשת מצורע	422	offen	Metzora 5	422	II	VAY	parascha	Metzora 1–18
+2	AEL-0000619	6	פרשת מצורע	293	offen	Metzora 6	293	II	VAY	parascha	Metzora 1–18
+2	AEL-0000620	7	פרשת מצורע	225	offen	Metzora 7	225	II	VAY	parascha	Metzora 1–18
+2	AEL-0000621	8	פרשת מצורע	556	offen	Metzora 8	556	II	VAY	parascha	Metzora 1–18
+2	AEL-0000622	9	פרשת מצורע	393	offen	Metzora 9	393	II	VAY	parascha	Metzora 1–18
+2	AEL-0000623	10	פרשת מצורע	274	offen	Metzora 10	274	II	VAY	parascha	Metzora 1–18
+2	AEL-0000624	11	פרשת מצורע	564	offen	Metzora 11	564	II	VAY	parascha	Metzora 1–18
+2	AEL-0000625	12	פרשת מצורע	111	offen	Metzora 12	111	II	VAY	parascha	Metzora 1–18
+2	AEL-0000626	13	פרשת מצורע	647	offen	Metzora 13	647	II	VAY	parascha	Metzora 1–18
+2	AEL-0000627	14	פרשת מצורע	188	offen	Metzora 14	188	II	VAY	parascha	Metzora 1–18
+2	AEL-0000628	15	פרשת מצורע	238	offen	Metzora 15	238	II	VAY	parascha	Metzora 1–18
+2	AEL-0000629	16	פרשת מצורע	735	offen	Metzora 16	735	II	VAY	parascha	Metzora 1–18
+2	AEL-0000630	17	פרשת מצורע	3934	offen	Metzora 17	3934	II	VAY	parascha	Metzora 1–18
+2	AEL-0000631	18	פרשת מצורע	1721	offen	Metzora 18	1721	II	VAY	parascha	Metzora 1–18
+2	AEL-0000632	1	פרשת אחרי מות	1000	offen	Achrei Mot 1	1000	II	VAY	parascha	Achrei Mot 1–3
+2	AEL-0000633	2	פרשת אחרי מות	437	offen	Achrei Mot 2	437	II	VAY	parascha	Achrei Mot 1–3
+2	AEL-0000634	3	פרשת אחרי מות	250	offen	Achrei Mot 3	250	II	VAY	parascha	Achrei Mot 1–3
+2	AEL-0000635	1	פרשת קדושים	2161	offen	Kedoshim 1	2161	II	VAY	parascha	Kedoshim 1–12
+2	AEL-0000636	2	פרשת קדושים	123	offen	Kedoshim 2	123	II	VAY	parascha	Kedoshim 1–12
+2	AEL-0000637	3	פרשת קדושים	1181	offen	Kedoshim 3	1181	II	VAY	parascha	Kedoshim 1–12
+2	AEL-0000638	4	פרשת קדושים	867	offen	Kedoshim 4	867	II	VAY	parascha	Kedoshim 1–12
+2	AEL-0000639	5	פרשת קדושים	1496	offen	Kedoshim 5	1496	II	VAY	parascha	Kedoshim 1–12
+2	AEL-0000640	6	פרשת קדושים	497	offen	Kedoshim 6	497	II	VAY	parascha	Kedoshim 1–12
+2	AEL-0000641	7	פרשת קדושים	490	offen	Kedoshim 7	490	II	VAY	parascha	Kedoshim 1–12
+2	AEL-0000642	8	פרשת קדושים	845	offen	Kedoshim 8	845	II	VAY	parascha	Kedoshim 1–12
+2	AEL-0000643	9	פרשת קדושים	576	offen	Kedoshim 9	576	II	VAY	parascha	Kedoshim 1–12
+2	AEL-0000644	10	פרשת קדושים	244	offen	Kedoshim 10	244	II	VAY	parascha	Kedoshim 1–12
+2	AEL-0000645	11	פרשת קדושים	564	offen	Kedoshim 11	564	II	VAY	parascha	Kedoshim 1–12
+2	AEL-0000646	12	פרשת קדושים	1848	offen	Kedoshim 12	1848	II	VAY	parascha	Kedoshim 1–12
+2	AEL-0000647	1	פרשת אמור	3611	offen	Emor 1	3611	II	VAY	parascha	Emor 1–26
+2	AEL-0000648	2	פרשת אמור	2160	offen	Emor 2	2160	II	VAY	parascha	Emor 1–26
+2	AEL-0000649	3	פרשת אמור	344	offen	Emor 3	344	II	VAY	parascha	Emor 1–26
+2	AEL-0000650	4	פרשת אמור	2325	offen	Emor 4	2325	II	VAY	parascha	Emor 1–26
+2	AEL-0000651	5	פרשת אמור	673	offen	Emor 5	673	II	VAY	parascha	Emor 1–26
+2	AEL-0000652	6	פרשת אמור	1141	offen	Emor 6	1141	II	VAY	parascha	Emor 1–26
+2	AEL-0000653	7	פרשת אמור	2271	offen	Emor 7	2271	II	VAY	parascha	Emor 1–26
+2	AEL-0000654	8	פרשת אמור	316	offen	Emor 8	316	II	VAY	parascha	Emor 1–26
+2	AEL-0000655	9	פרשת אמור	2063	offen	Emor 9	2063	II	VAY	parascha	Emor 1–26
+2	AEL-0000656	10	פרשת אמור	976	offen	Emor 10	976	II	VAY	parascha	Emor 1–26
+2	AEL-0000657	11	פרשת אמור	2035	offen	Emor 11	2035	II	VAY	parascha	Emor 1–26
+2	AEL-0000658	12	פרשת אמור	403	offen	Emor 12	403	II	VAY	parascha	Emor 1–26
+2	AEL-0000659	13	פרשת אמור	2853	offen	Emor 13	2853	II	VAY	parascha	Emor 1–26
+2	AEL-0000660	14	פרשת אמור	520	offen	Emor 14	520	II	VAY	parascha	Emor 1–26
+2	AEL-0000661	15	פרשת אמור	735	offen	Emor 15	735	II	VAY	parascha	Emor 1–26
+2	AEL-0000662	16	פרשת אמור	960	offen	Emor 16	960	II	VAY	parascha	Emor 1–26
+2	AEL-0000663	17	פרשת אמור	640	offen	Emor 17	640	II	VAY	parascha	Emor 1–26
+2	AEL-0000664	18	פרשת אמור	828	offen	Emor 18	828	II	VAY	parascha	Emor 1–26
+2	AEL-0000665	19	פרשת אמור	542	offen	Emor 19	542	II	VAY	parascha	Emor 1–26
+2	AEL-0000666	20	פרשת אמור	460	offen	Emor 20	460	II	VAY	parascha	Emor 1–26
+2	AEL-0000667	21	פרשת אמור	1430	offen	Emor 21	1430	II	VAY	parascha	Emor 1–26
+2	AEL-0000668	22	פרשת אמור	636	offen	Emor 22	636	II	VAY	parascha	Emor 1–26
+2	AEL-0000669	23	פרשת אמור	688	offen	Emor 23	688	II	VAY	parascha	Emor 1–26
+2	AEL-0000670	24	פרשת אמור	1568	offen	Emor 24	1568	II	VAY	parascha	Emor 1–26
+2	AEL-0000671	25	פרשת אמור	510	offen	Emor 25	510	II	VAY	parascha	Emor 1–26
+2	AEL-0000672	26	פרשת אמור	433	offen	Emor 26	433	II	VAY	parascha	Emor 1–26
+2	AEL-0000673	1	פרשת בהר	566	offen	Behar 1	566	II	VAY	parascha	Behar 1–6
+2	AEL-0000674	2	פרשת בהר	1076	offen	Behar 2	1076	II	VAY	parascha	Behar 1–6
+2	AEL-0000675	3	פרשת בהר	505	offen	Behar 3	505	II	VAY	parascha	Behar 1–6
+2	AEL-0000676	4	פרשת בהר	1335	offen	Behar 4	1335	II	VAY	parascha	Behar 1–6
+2	AEL-0000677	5	פרשת בהר	1872	offen	Behar 5	1872	II	VAY	parascha	Behar 1–6
+2	AEL-0000678	6	פרשת בהר	2922	offen	Behar 6	2922	II	VAY	parascha	Behar 1–6
+2	AEL-0000679	1	פרשת בחוקתי	1880	offen	Bechukotai 1	1880	II	VAY	parascha	Bechukotai 1–30
+2	AEL-0000680	2	פרשת בחוקתי	726	offen	Bechukotai 2	726	II	VAY	parascha	Bechukotai 1–30
+2	AEL-0000681	3	פרשת בחוקתי	572	offen	Bechukotai 3	572	II	VAY	parascha	Bechukotai 1–30
+2	AEL-0000682	4	פרשת בחוקתי	243	offen	Bechukotai 4	243	II	VAY	parascha	Bechukotai 1–30
+2	AEL-0000683	5	פרשת בחוקתי	599	offen	Bechukotai 5	599	II	VAY	parascha	Bechukotai 1–30
+2	AEL-0000684	6	פרשת בחוקתי	181	offen	Bechukotai 6	181	II	VAY	parascha	Bechukotai 1–30
+2	AEL-0000685	7	פרשת בחוקתי	690	offen	Bechukotai 7	690	II	VAY	parascha	Bechukotai 1–30
+2	AEL-0000686	8	פרשת בחוקתי	1794	offen	Bechukotai 8	1794	II	VAY	parascha	Bechukotai 1–30
+2	AEL-0000687	9	פרשת בחוקתי	1700	offen	Bechukotai 9	1700	II	VAY	parascha	Bechukotai 1–30
+2	AEL-0000688	10	פרשת בחוקתי	2993	offen	Bechukotai 10	2993	II	VAY	parascha	Bechukotai 1–30
+2	AEL-0000689	11	פרשת בחוקתי	5091	offen	Bechukotai 11	5091	II	VAY	parascha	Bechukotai 1–30
+2	AEL-0000690	12	פרשת בחוקתי	614	offen	Bechukotai 12	614	II	VAY	parascha	Bechukotai 1–30
+2	AEL-0000691	13	פרשת בחוקתי	480	offen	Bechukotai 13	480	II	VAY	parascha	Bechukotai 1–30
+2	AEL-0000692	14	פרשת בחוקתי	624	offen	Bechukotai 14	624	II	VAY	parascha	Bechukotai 1–30
+2	AEL-0000693	15	פרשת בחוקתי	1940	offen	Bechukotai 15	1940	II	VAY	parascha	Bechukotai 1–30
+2	AEL-0000694	16	פרשת בחוקתי	644	offen	Bechukotai 16	644	II	VAY	parascha	Bechukotai 1–30
+2	AEL-0000695	17	פרשת בחוקתי	1188	offen	Bechukotai 17	1188	II	VAY	parascha	Bechukotai 1–30
+2	AEL-0000696	18	פרשת בחוקתי	3201	offen	Bechukotai 18	3201	II	VAY	parascha	Bechukotai 1–30
+2	AEL-0000697	19	פרשת בחוקתי	1519	offen	Bechukotai 19	1519	II	VAY	parascha	Bechukotai 1–30
+2	AEL-0000698	20	פרשת בחוקתי	1048	offen	Bechukotai 20	1048	II	VAY	parascha	Bechukotai 1–30
+2	AEL-0000699	21	פרשת בחוקתי	861	offen	Bechukotai 21	861	II	VAY	parascha	Bechukotai 1–30
+2	AEL-0000700	22	פרשת בחוקתי	641	offen	Bechukotai 22	641	II	VAY	parascha	Bechukotai 1–30
+2	AEL-0000701	23	פרשת בחוקתי	333	offen	Bechukotai 23	333	II	VAY	parascha	Bechukotai 1–30
+2	AEL-0000702	24	פרשת בחוקתי	329	offen	Bechukotai 24	329	II	VAY	parascha	Bechukotai 1–30
+2	AEL-0000703	25	פרשת בחוקתי	301	offen	Bechukotai 25	301	II	VAY	parascha	Bechukotai 1–30
+2	AEL-0000704	26	פרשת בחוקתי	381	offen	Bechukotai 26	381	II	VAY	parascha	Bechukotai 1–30
+2	AEL-0000705	27	פרשת בחוקתי	1433	offen	Bechukotai 27	1433	II	VAY	parascha	Bechukotai 1–30
+2	AEL-0000706	28	פרשת בחוקתי	483	offen	Bechukotai 28	483	II	VAY	parascha	Bechukotai 1–30
+2	AEL-0000707	29	פרשת בחוקתי	684	offen	Bechukotai 29	684	II	VAY	parascha	Bechukotai 1–30
+2	AEL-0000708	30	פרשת בחוקתי	663	offen	Bechukotai 30	663	II	VAY	parascha	Bechukotai 1–30
+2	AEL-0000709	1	פרשת במדבר	946	offen	Bamidbar 1	946	II	BAM	parascha	Bamidbar 1–9
+2	AEL-0000710	2	פרשת במדבר	877	offen	Bamidbar 2	877	II	BAM	parascha	Bamidbar 1–9
+2	AEL-0000711	3	פרשת במדבר	238	offen	Bamidbar 3	238	II	BAM	parascha	Bamidbar 1–9
+2	AEL-0000712	4	פרשת במדבר	797	offen	Bamidbar 4	797	II	BAM	parascha	Bamidbar 1–9
+2	AEL-0000713	5	פרשת במדבר	305	offen	Bamidbar 5	305	II	BAM	parascha	Bamidbar 1–9
+2	AEL-0000714	6	פרשת במדבר	1651	offen	Bamidbar 6	1651	II	BAM	parascha	Bamidbar 1–9
+2	AEL-0000715	7	פרשת במדבר	2768	offen	Bamidbar 7	2768	II	BAM	parascha	Bamidbar 1–9
+2	AEL-0000716	8	פרשת במדבר	999	offen	Bamidbar 8	999	II	BAM	parascha	Bamidbar 1–9
+2	AEL-0000717	9	פרשת במדבר	1424	offen	Bamidbar 9	1424	II	BAM	parascha	Bamidbar 1–9
+2	AEL-0000718	1	הפטרת במדבר	242	offen	Bamidbar 10	242	II	BAM	haftara	Bamidbar 10–11
+2	AEL-0000719	2	הפטרת במדבר	508	offen	Bamidbar 11	508	II	BAM	haftara	Bamidbar 10–11
+2	AEL-0000720	1	פרשת נשא	211	offen	Nasso 1	211	II	BAM	parascha	Nasso 1–10
+2	AEL-0000721	2	פרשת נשא	974	offen	Nasso 2	974	II	BAM	parascha	Nasso 1–10
+2	AEL-0000722	3	פרשת נשא	522	offen	Nasso 3	522	II	BAM	parascha	Nasso 1–10
+2	AEL-0000723	4	פרשת נשא	921	offen	Nasso 4	921	II	BAM	parascha	Nasso 1–10
+2	AEL-0000724	5	פרשת נשא	672	offen	Nasso 5	672	II	BAM	parascha	Nasso 1–10
+2	AEL-0000725	6	פרשת נשא	359	offen	Nasso 6	359	II	BAM	parascha	Nasso 1–10
+2	AEL-0000726	7	פרשת נשא	354	offen	Nasso 7	354	II	BAM	parascha	Nasso 1–10
+2	AEL-0000727	8	פרשת נשא	718	offen	Nasso 8	718	II	BAM	parascha	Nasso 1–10
+2	AEL-0000728	9	פרשת נשא	897	offen	Nasso 9	897	II	BAM	parascha	Nasso 1–10
+2	AEL-0000729	10	פרשת נשא	1440	offen	Nasso 10	1440	II	BAM	parascha	Nasso 1–10
+2	AEL-0000730	1	הפטרת נשא	705	offen	Nasso 11	705	II	BAM	haftara	Nasso 11–12
+2	AEL-0000731	2	הפטרת נשא	225	offen	Nasso 12	225	II	BAM	haftara	Nasso 11–12
+2	AEL-0000732	1	פרשת בהעלותך	286	offen	Beha'alotcha 1	286	II	BAM	parascha	Beha'alotcha 1–22
+2	AEL-0000733	2	פרשת בהעלותך	1266	offen	Beha'alotcha 2	1266	II	BAM	parascha	Beha'alotcha 1–22
+2	AEL-0000734	3	פרשת בהעלותך	1610	offen	Beha'alotcha 3	1610	II	BAM	parascha	Beha'alotcha 1–22
+2	AEL-0000735	4	פרשת בהעלותך	999	offen	Beha'alotcha 4	999	II	BAM	parascha	Beha'alotcha 1–22
+2	AEL-0000736	5	פרשת בהעלותך	849	offen	Beha'alotcha 5	849	II	BAM	parascha	Beha'alotcha 1–22
+2	AEL-0000737	6	פרשת בהעלותך	526	offen	Beha'alotcha 6	526	II	BAM	parascha	Beha'alotcha 1–22
+2	AEL-0000738	7	פרשת בהעלותך	589	offen	Beha'alotcha 7	589	II	BAM	parascha	Beha'alotcha 1–22
+2	AEL-0000739	8	פרשת בהעלותך	256	offen	Beha'alotcha 8	256	II	BAM	parascha	Beha'alotcha 1–22
+2	AEL-0000740	9	פרשת בהעלותך	465	offen	Beha'alotcha 9	465	II	BAM	parascha	Beha'alotcha 1–22
+2	AEL-0000741	10	פרשת בהעלותך	948	offen	Beha'alotcha 10	948	II	BAM	parascha	Beha'alotcha 1–22
+2	AEL-0000742	11	פרשת בהעלותך	1293	offen	Beha'alotcha 11	1293	II	BAM	parascha	Beha'alotcha 1–22
+2	AEL-0000743	12	פרשת בהעלותך	713	offen	Beha'alotcha 12	713	II	BAM	parascha	Beha'alotcha 1–22
+2	AEL-0000744	13	פרשת בהעלותך	1496	offen	Beha'alotcha 13	1496	II	BAM	parascha	Beha'alotcha 1–22
+2	AEL-0000745	14	פרשת בהעלותך	875	offen	Beha'alotcha 14	875	II	BAM	parascha	Beha'alotcha 1–22
+2	AEL-0000746	15	פרשת בהעלותך	2027	offen	Beha'alotcha 15	2027	II	BAM	parascha	Beha'alotcha 1–22
+2	AEL-0000747	16	פרשת בהעלותך	2559	offen	Beha'alotcha 16	2559	II	BAM	parascha	Beha'alotcha 1–22
+2	AEL-0000748	17	פרשת בהעלותך	1986	offen	Beha'alotcha 17	1986	II	BAM	parascha	Beha'alotcha 1–22
+2	AEL-0000749	18	פרשת בהעלותך	906	offen	Beha'alotcha 18	906	II	BAM	parascha	Beha'alotcha 1–22
+2	AEL-0000750	19	פרשת בהעלותך	2226	offen	Beha'alotcha 19	2226	II	BAM	parascha	Beha'alotcha 1–22
+2	AEL-0000751	20	פרשת בהעלותך	238	offen	Beha'alotcha 20	238	II	BAM	parascha	Beha'alotcha 1–22
+2	AEL-0000752	21	פרשת בהעלותך	287	offen	Beha'alotcha 21	287	II	BAM	parascha	Beha'alotcha 1–22
+2	AEL-0000753	22	פרשת בהעלותך	1416	offen	Beha'alotcha 22	1416	II	BAM	parascha	Beha'alotcha 1–22
+2	AEL-0000754	1	הפטרת בהעלותך	729	offen	Beha'alotcha 23	729	II	BAM	haftara	Beha'alotcha 23–25
+2	AEL-0000755	2	הפטרת בהעלותך	481	offen	Beha'alotcha 24	481	II	BAM	haftara	Beha'alotcha 23–25
+2	AEL-0000756	3	הפטרת בהעלותך	614	offen	Beha'alotcha 25	614	II	BAM	haftara	Beha'alotcha 23–25
+2	AEL-0000757	1	פרשת שלח	664	offen	Sh'lach 1	664	II	BAM	parascha	Sh'lach 1–15
+2	AEL-0000758	2	פרשת שלח	463	offen	Sh'lach 2	463	II	BAM	parascha	Sh'lach 1–15
+2	AEL-0000759	3	פרשת שלח	762	offen	Sh'lach 3	762	II	BAM	parascha	Sh'lach 1–15
+2	AEL-0000760	4	פרשת שלח	697	offen	Sh'lach 4	697	II	BAM	parascha	Sh'lach 1–15
+2	AEL-0000761	5	פרשת שלח	1166	offen	Sh'lach 5	1166	II	BAM	parascha	Sh'lach 1–15
+2	AEL-0000762	6	פרשת שלח	2685	offen	Sh'lach 6	2685	II	BAM	parascha	Sh'lach 1–15
+2	AEL-0000763	7	פרשת שלח	574	offen	Sh'lach 7	574	II	BAM	parascha	Sh'lach 1–15
+2	AEL-0000764	8	פרשת שלח	687	offen	Sh'lach 8	687	II	BAM	parascha	Sh'lach 1–15
+2	AEL-0000765	9	פרשת שלח	343	offen	Sh'lach 9	343	II	BAM	parascha	Sh'lach 1–15
+2	AEL-0000766	10	פרשת שלח	461	offen	Sh'lach 10	461	II	BAM	parascha	Sh'lach 1–15
+2	AEL-0000767	11	פרשת שלח	830	offen	Sh'lach 11	830	II	BAM	parascha	Sh'lach 1–15
+2	AEL-0000768	12	פרשת שלח	464	offen	Sh'lach 12	464	II	BAM	parascha	Sh'lach 1–15
+2	AEL-0000769	13	פרשת שלח	2519	offen	Sh'lach 13	2519	II	BAM	parascha	Sh'lach 1–15
+2	AEL-0000770	14	פרשת שלח	371	offen	Sh'lach 14	371	II	BAM	parascha	Sh'lach 1–15
+2	AEL-0000771	15	פרשת שלח	437	offen	Sh'lach 15	437	II	BAM	parascha	Sh'lach 1–15
+2	AEL-0000772	1	הפטרת שלח	1549	offen	Sh'lach 16	1549	II	BAM	haftara	Sh'lach 16–18
+2	AEL-0000773	2	הפטרת שלח	1403	offen	Sh'lach 17	1403	II	BAM	haftara	Sh'lach 16–18
+2	AEL-0000774	3	הפטרת שלח	1276	offen	Sh'lach 18	1276	II	BAM	haftara	Sh'lach 16–18
+2	AEL-0000775	1	פרשת קרח	1526	offen	Korach 1	1526	II	BAM	parascha	Korach 1–42
+2	AEL-0000776	2	פרשת קרח	1301	offen	Korach 2	1301	II	BAM	parascha	Korach 1–42
+2	AEL-0000777	3	פרשת קרח	516	offen	Korach 3	511	II	BAM	parascha	Korach 1–42
+2	AEL-0000778	4	פרשת קרח	1696	offen	Korach 4	1696	II	BAM	parascha	Korach 1–42
+2	AEL-0000779	5	פרשת קרח	1844	offen	Korach 5	1844	II	BAM	parascha	Korach 1–42
+2	AEL-0000780	6	פרשת קרח	239	offen	Korach 6	239	II	BAM	parascha	Korach 1–42
+2	AEL-0000781	7	פרשת קרח	912	offen	Korach 7	912	II	BAM	parascha	Korach 1–42
+2	AEL-0000782	8	פרשת קרח	846	offen	Korach 8	846	II	BAM	parascha	Korach 1–42
+2	AEL-0000783	9	פרשת קרח	1972	offen	Korach 9	1966	II	BAM	parascha	Korach 1–42
+2	AEL-0000784	10	פרשת קרח	587	offen	Korach 10	587	II	BAM	parascha	Korach 1–42
+2	AEL-0000785	11	פרשת קרח	761	offen	Korach 11	761	II	BAM	parascha	Korach 1–42
+2	AEL-0000786	12	פרשת קרח	1660	offen	Korach 12	1660	II	BAM	parascha	Korach 1–42
+2	AEL-0000787	13	פרשת קרח	1493	offen	Korach 13	1493	II	BAM	parascha	Korach 1–42
+2	AEL-0000788	14	פרשת קרח	2138	offen	Korach 14	2138	II	BAM	parascha	Korach 1–42
+2	AEL-0000789	15	פרשת קרח	2737	offen	Korach 15	2737	II	BAM	parascha	Korach 1–42
+2	AEL-0000790	16	פרשת קרח	566	offen	Korach 16	566	II	BAM	parascha	Korach 1–42
+2	AEL-0000791	17	פרשת קרח	577	offen	Korach 17	577	II	BAM	parascha	Korach 1–42
+2	AEL-0000792	18	פרשת קרח	865	offen	Korach 18	865	II	BAM	parascha	Korach 1–42
+2	AEL-0000793	19	פרשת קרח	1936	offen	Korach 19	1936	II	BAM	parascha	Korach 1–42
+2	AEL-0000794	20	פרשת קרח	1027	offen	Korach 20	1027	II	BAM	parascha	Korach 1–42
+2	AEL-0000795	21	פרשת קרח	1699	offen	Korach 21	1699	II	BAM	parascha	Korach 1–42
+2	AEL-0000796	22	פרשת קרח	1170	offen	Korach 22	1170	II	BAM	parascha	Korach 1–42
+2	AEL-0000797	23	פרשת קרח	2959	offen	Korach 23	2959	II	BAM	parascha	Korach 1–42
+2	AEL-0000798	24	פרשת קרח	5374	offen	Korach 24	5374	II	BAM	parascha	Korach 1–42
+2	AEL-0000799	25	פרשת קרח	2803	offen	Korach 25	2801	II	BAM	parascha	Korach 1–42
+2	AEL-0000800	26	פרשת קרח	445	offen	Korach 26	445	II	BAM	parascha	Korach 1–42
+2	AEL-0000801	27	פרשת קרח	388	offen	Korach 27	388	II	BAM	parascha	Korach 1–42
+2	AEL-0000802	28	פרשת קרח	472	offen	Korach 28	472	II	BAM	parascha	Korach 1–42
+2	AEL-0000803	29	פרשת קרח	970	offen	Korach 29	970	II	BAM	parascha	Korach 1–42
+2	AEL-0000804	30	פרשת קרח	2343	offen	Korach 30	2343	II	BAM	parascha	Korach 1–42
+2	AEL-0000805	31	פרשת קרח	2251	offen	Korach 31	2251	II	BAM	parascha	Korach 1–42
+2	AEL-0000806	32	פרשת קרח	906	offen	Korach 32	906	II	BAM	parascha	Korach 1–42
+2	AEL-0000807	33	פרשת קרח	834	offen	Korach 33	834	II	BAM	parascha	Korach 1–42
+2	AEL-0000808	34	פרשת קרח	302	offen	Korach 34	302	II	BAM	parascha	Korach 1–42
+2	AEL-0000809	35	פרשת קרח	246	offen	Korach 35	246	II	BAM	parascha	Korach 1–42
+2	AEL-0000810	36	פרשת קרח	250	offen	Korach 36	250	II	BAM	parascha	Korach 1–42
+2	AEL-0000811	37	פרשת קרח	773	offen	Korach 37	773	II	BAM	parascha	Korach 1–42
+2	AEL-0000812	38	פרשת קרח	523	offen	Korach 38	523	II	BAM	parascha	Korach 1–42
+2	AEL-0000813	39	פרשת קרח	1374	offen	Korach 39	1374	II	BAM	parascha	Korach 1–42
+2	AEL-0000814	40	פרשת קרח	867	offen	Korach 40	867	II	BAM	parascha	Korach 1–42
+2	AEL-0000815	41	פרשת קרח	594	offen	Korach 41	594	II	BAM	parascha	Korach 1–42
+2	AEL-0000816	42	פרשת קרח	1575	offen	Korach 42	1575	II	BAM	parascha	Korach 1–42
+2	AEL-0000817	1	פרשת חקת	2249	offen	Chukat 1	2249	II	BAM	parascha	Chukat 1–46
+2	AEL-0000818	2	פרשת חקת	1812	offen	Chukat 2	1812	II	BAM	parascha	Chukat 1–46
+2	AEL-0000819	3	פרשת חקת	1694	offen	Chukat 3	1694	II	BAM	parascha	Chukat 1–46
+2	AEL-0000820	4	פרשת חקת	1407	offen	Chukat 4	1407	II	BAM	parascha	Chukat 1–46
+2	AEL-0000821	5	פרשת חקת	2796	offen	Chukat 5	2796	II	BAM	parascha	Chukat 1–46
+2	AEL-0000822	6	פרשת חקת	1234	offen	Chukat 6	1234	II	BAM	parascha	Chukat 1–46
+2	AEL-0000823	7	פרשת חקת	834	offen	Chukat 7	834	II	BAM	parascha	Chukat 1–46
+2	AEL-0000824	8	פרשת חקת	1004	offen	Chukat 8	1004	II	BAM	parascha	Chukat 1–46
+2	AEL-0000825	9	פרשת חקת	1224	offen	Chukat 9	1224	II	BAM	parascha	Chukat 1–46
+2	AEL-0000826	10	פרשת חקת	745	offen	Chukat 10	745	II	BAM	parascha	Chukat 1–46
+2	AEL-0000827	11	פרשת חקת	613	offen	Chukat 11	613	II	BAM	parascha	Chukat 1–46
+2	AEL-0000828	12	פרשת חקת	456	offen	Chukat 12	456	II	BAM	parascha	Chukat 1–46
+2	AEL-0000829	13	פרשת חקת	331	offen	Chukat 13	331	II	BAM	parascha	Chukat 1–46
+2	AEL-0000830	14	פרשת חקת	989	offen	Chukat 14	989	II	BAM	parascha	Chukat 1–46
+2	AEL-0000831	15	פרשת חקת	650	offen	Chukat 15	650	II	BAM	parascha	Chukat 1–46
+2	AEL-0000832	16	פרשת חקת	1158	offen	Chukat 16	1158	II	BAM	parascha	Chukat 1–46
+2	AEL-0000833	17	פרשת חקת	254	offen	Chukat 17	254	II	BAM	parascha	Chukat 1–46
+2	AEL-0000834	18	פרשת חקת	1021	offen	Chukat 18	1021	II	BAM	parascha	Chukat 1–46
+2	AEL-0000835	19	פרשת חקת	1350	offen	Chukat 19	1350	II	BAM	parascha	Chukat 1–46
+2	AEL-0000836	20	פרשת חקת	806	offen	Chukat 20	806	II	BAM	parascha	Chukat 1–46
+2	AEL-0000837	21	פרשת חקת	6262	offen	Chukat 21	6262	II	BAM	parascha	Chukat 1–46
+2	AEL-0000838	22	פרשת חקת	1063	offen	Chukat 22	1063	II	BAM	parascha	Chukat 1–46
+2	AEL-0000839	23	פרשת חקת	739	offen	Chukat 23	739	II	BAM	parascha	Chukat 1–46
+2	AEL-0000840	24	פרשת חקת	976	offen	Chukat 24	976	II	BAM	parascha	Chukat 1–46
+2	AEL-0000841	25	פרשת חקת	513	offen	Chukat 25	509	II	BAM	parascha	Chukat 1–46
+2	AEL-0000842	26	פרשת חקת	1826	offen	Chukat 26	1826	II	BAM	parascha	Chukat 1–46
+2	AEL-0000843	27	פרשת חקת	276	offen	Chukat 27	276	II	BAM	parascha	Chukat 1–46
+2	AEL-0000844	28	פרשת חקת	486	offen	Chukat 28	486	II	BAM	parascha	Chukat 1–46
+2	AEL-0000845	29	פרשת חקת	1211	offen	Chukat 29	1211	II	BAM	parascha	Chukat 1–46
+2	AEL-0000846	30	פרשת חקת	799	offen	Chukat 30	799	II	BAM	parascha	Chukat 1–46
+2	AEL-0000847	31	פרשת חקת	407	offen	Chukat 31	407	II	BAM	parascha	Chukat 1–46
+2	AEL-0000848	32	פרשת חקת	362	offen	Chukat 32	362	II	BAM	parascha	Chukat 1–46
+2	AEL-0000849	33	פרשת חקת	398	offen	Chukat 33	398	II	BAM	parascha	Chukat 1–46
+2	AEL-0000850	34	פרשת חקת	393	offen	Chukat 34	391	II	BAM	parascha	Chukat 1–46
+2	AEL-0000851	35	פרשת חקת	249	offen	Chukat 35	249	II	BAM	parascha	Chukat 1–46
+2	AEL-0000852	36	פרשת חקת	329	offen	Chukat 36	329	II	BAM	parascha	Chukat 1–46
+2	AEL-0000853	37	פרשת חקת	433	offen	Chukat 37	431	II	BAM	parascha	Chukat 1–46
+2	AEL-0000854	38	פרשת חקת	1217	offen	Chukat 38	1217	II	BAM	parascha	Chukat 1–46
+2	AEL-0000855	39	פרשת חקת	2200	offen	Chukat 39	2200	II	BAM	parascha	Chukat 1–46
+2	AEL-0000856	40	פרשת חקת	2255	offen	Chukat 40	2255	II	BAM	parascha	Chukat 1–46
+2	AEL-0000857	41	פרשת חקת	567	offen	Chukat 41	567	II	BAM	parascha	Chukat 1–46
+2	AEL-0000858	42	פרשת חקת	767	offen	Chukat 42	767	II	BAM	parascha	Chukat 1–46
+2	AEL-0000859	43	פרשת חקת	391	offen	Chukat 43	391	II	BAM	parascha	Chukat 1–46
+2	AEL-0000860	44	פרשת חקת	738	offen	Chukat 44	738	II	BAM	parascha	Chukat 1–46
+2	AEL-0000861	45	פרשת חקת	525	offen	Chukat 45	525	II	BAM	parascha	Chukat 1–46
+2	AEL-0000862	46	פרשת חקת	985	offen	Chukat 46	985	II	BAM	parascha	Chukat 1–46
+2	AEL-0000863	1	פרשת בלק	1373	offen	Balak 1	1373	II	BAM	parascha	Balak 1–80
+2	AEL-0000864	2	פרשת בלק	353	offen	Balak 2	353	II	BAM	parascha	Balak 1–80
+2	AEL-0000865	3	פרשת בלק	948	offen	Balak 3	948	II	BAM	parascha	Balak 1–80
+2	AEL-0000866	4	פרשת בלק	1245	offen	Balak 4	1245	II	BAM	parascha	Balak 1–80
+2	AEL-0000867	5	פרשת בלק	1449	offen	Balak 5	1449	II	BAM	parascha	Balak 1–80
+2	AEL-0000868	6	פרשת בלק	826	offen	Balak 6	826	II	BAM	parascha	Balak 1–80
+2	AEL-0000869	7	פרשת בלק	1526	offen	Balak 7	1526	II	BAM	parascha	Balak 1–80
+2	AEL-0000870	8	פרשת בלק	779	offen	Balak 8	779	II	BAM	parascha	Balak 1–80
+2	AEL-0000871	9	פרשת בלק	2049	offen	Balak 9	2049	II	BAM	parascha	Balak 1–80
+2	AEL-0000872	10	פרשת בלק	1018	offen	Balak 10	1018	II	BAM	parascha	Balak 1–80
+2	AEL-0000873	11	פרשת בלק	475	offen	Balak 11	475	II	BAM	parascha	Balak 1–80
+2	AEL-0000874	12	פרשת בלק	810	offen	Balak 12	810	II	BAM	parascha	Balak 1–80
+2	AEL-0000875	13	פרשת בלק	2044	offen	Balak 13	2044	II	BAM	parascha	Balak 1–80
+2	AEL-0000876	14	פרשת בלק	553	offen	Balak 14	553	II	BAM	parascha	Balak 1–80
+2	AEL-0000877	15	פרשת בלק	529	offen	Balak 15	529	II	BAM	parascha	Balak 1–80
+2	AEL-0000878	16	פרשת בלק	670	offen	Balak 16	670	II	BAM	parascha	Balak 1–80
+2	AEL-0000879	17	פרשת בלק	797	offen	Balak 17	797	II	BAM	parascha	Balak 1–80
+2	AEL-0000880	18	פרשת בלק	1114	offen	Balak 18	1114	II	BAM	parascha	Balak 1–80
+2	AEL-0000881	19	פרשת בלק	1063	offen	Balak 19	1063	II	BAM	parascha	Balak 1–80
+2	AEL-0000882	20	פרשת בלק	576	offen	Balak 20	576	II	BAM	parascha	Balak 1–80
+2	AEL-0000883	21	פרשת בלק	829	offen	Balak 21	829	II	BAM	parascha	Balak 1–80
+2	AEL-0000884	22	פרשת בלק	769	offen	Balak 22	769	II	BAM	parascha	Balak 1–80
+2	AEL-0000885	23	פרשת בלק	758	offen	Balak 23	758	II	BAM	parascha	Balak 1–80
+2	AEL-0000886	24	פרשת בלק	776	offen	Balak 24	776	II	BAM	parascha	Balak 1–80
+2	AEL-0000887	25	פרשת בלק	533	offen	Balak 25	533	II	BAM	parascha	Balak 1–80
+2	AEL-0000888	26	פרשת בלק	2510	offen	Balak 26	2509	II	BAM	parascha	Balak 1–80
+2	AEL-0000889	27	פרשת בלק	1155	offen	Balak 27	1153	II	BAM	parascha	Balak 1–80
+2	AEL-0000890	28	פרשת בלק	1131	offen	Balak 28	1131	II	BAM	parascha	Balak 1–80
+2	AEL-0000891	29	פרשת בלק	772	offen	Balak 29	772	II	BAM	parascha	Balak 1–80
+2	AEL-0000892	30	פרשת בלק	368	offen	Balak 30	368	II	BAM	parascha	Balak 1–80
+2	AEL-0000893	31	פרשת בלק	1225	offen	Balak 31	1225	II	BAM	parascha	Balak 1–80
+2	AEL-0000894	32	פרשת בלק	715	offen	Balak 32	715	II	BAM	parascha	Balak 1–80
+2	AEL-0000895	33	פרשת בלק	446	offen	Balak 33	446	II	BAM	parascha	Balak 1–80
+2	AEL-0000896	34	פרשת בלק	1473	offen	Balak 34	1473	II	BAM	parascha	Balak 1–80
+2	AEL-0000897	35	פרשת בלק	436	offen	Balak 35	436	II	BAM	parascha	Balak 1–80
+2	AEL-0000898	36	פרשת בלק	1663	offen	Balak 36	1663	II	BAM	parascha	Balak 1–80
+2	AEL-0000899	37	פרשת בלק	1795	offen	Balak 37	1795	II	BAM	parascha	Balak 1–80
+2	AEL-0000900	38	פרשת בלק	1030	offen	Balak 38	1030	II	BAM	parascha	Balak 1–80
+2	AEL-0000901	39	פרשת בלק	506	offen	Balak 39	506	II	BAM	parascha	Balak 1–80
+2	AEL-0000902	40	פרשת בלק	833	offen	Balak 40	833	II	BAM	parascha	Balak 1–80
+2	AEL-0000903	41	פרשת בלק	3478	offen	Balak 41	3478	II	BAM	parascha	Balak 1–80
+2	AEL-0000904	42	פרשת בלק	3291	offen	Balak 42	3291	II	BAM	parascha	Balak 1–80
+2	AEL-0000905	43	פרשת בלק	1416	offen	Balak 43	1416	II	BAM	parascha	Balak 1–80
+2	AEL-0000906	44	פרשת בלק	327	offen	Balak 44	327	II	BAM	parascha	Balak 1–80
+2	AEL-0000907	45	פרשת בלק	2024	offen	Balak 45	2024	II	BAM	parascha	Balak 1–80
+2	AEL-0000908	46	פרשת בלק	558	offen	Balak 46	558	II	BAM	parascha	Balak 1–80
+2	AEL-0000909	47	פרשת בלק	915	offen	Balak 47	915	II	BAM	parascha	Balak 1–80
+2	AEL-0000910	48	פרשת בלק	678	offen	Balak 48	678	II	BAM	parascha	Balak 1–80
+2	AEL-0000911	49	פרשת בלק	968	offen	Balak 49	968	II	BAM	parascha	Balak 1–80
+2	AEL-0000912	50	פרשת בלק	840	offen	Balak 50	840	II	BAM	parascha	Balak 1–80
+2	AEL-0000913	51	פרשת בלק	2623	offen	Balak 51	2623	II	BAM	parascha	Balak 1–80
+2	AEL-0000914	52	פרשת בלק	1022	offen	Balak 52	1022	II	BAM	parascha	Balak 1–80
+2	AEL-0000915	53	פרשת בלק	2561	offen	Balak 53	2561	II	BAM	parascha	Balak 1–80
+2	AEL-0000916	54	פרשת בלק	707	offen	Balak 54	707	II	BAM	parascha	Balak 1–80
+2	AEL-0000917	55	פרשת בלק	422	offen	Balak 55	422	II	BAM	parascha	Balak 1–80
+2	AEL-0000918	56	פרשת בלק	276	offen	Balak 56	276	II	BAM	parascha	Balak 1–80
+2	AEL-0000919	57	פרשת בלק	1233	offen	Balak 57	1233	II	BAM	parascha	Balak 1–80
+2	AEL-0000920	58	פרשת בלק	402	offen	Balak 58	402	II	BAM	parascha	Balak 1–80
+2	AEL-0000921	59	פרשת בלק	1548	offen	Balak 59	1548	II	BAM	parascha	Balak 1–80
+2	AEL-0000922	60	פרשת בלק	223	offen	Balak 60	223	II	BAM	parascha	Balak 1–80
+2	AEL-0000923	61	פרשת בלק	287	offen	Balak 61	287	II	BAM	parascha	Balak 1–80
+2	AEL-0000924	62	פרשת בלק	264	offen	Balak 62	264	II	BAM	parascha	Balak 1–80
+2	AEL-0000925	63	פרשת בלק	602	offen	Balak 63	602	II	BAM	parascha	Balak 1–80
+2	AEL-0000926	64	פרשת בלק	2388	offen	Balak 64	2388	II	BAM	parascha	Balak 1–80
+2	AEL-0000927	65	פרשת בלק	2060	offen	Balak 65	2060	II	BAM	parascha	Balak 1–80
+2	AEL-0000928	66	פרשת בלק	1456	offen	Balak 66	1456	II	BAM	parascha	Balak 1–80
+2	AEL-0000929	67	פרשת בלק	721	offen	Balak 67	721	II	BAM	parascha	Balak 1–80
+2	AEL-0000930	68	פרשת בלק	498	offen	Balak 68	498	II	BAM	parascha	Balak 1–80
+2	AEL-0000931	69	פרשת בלק	373	offen	Balak 69	373	II	BAM	parascha	Balak 1–80
+2	AEL-0000932	70	פרשת בלק	359	offen	Balak 70	359	II	BAM	parascha	Balak 1–80
+2	AEL-0000933	71	פרשת בלק	299	offen	Balak 71	299	II	BAM	parascha	Balak 1–80
+2	AEL-0000934	72	פרשת בלק	1416	offen	Balak 72	1416	II	BAM	parascha	Balak 1–80
+2	AEL-0000935	73	פרשת בלק	202	offen	Balak 73	202	II	BAM	parascha	Balak 1–80
+2	AEL-0000936	74	פרשת בלק	1050	offen	Balak 74	1050	II	BAM	parascha	Balak 1–80
+2	AEL-0000937	75	פרשת בלק	280	offen	Balak 75	280	II	BAM	parascha	Balak 1–80
+2	AEL-0000938	76	פרשת בלק	493	offen	Balak 76	493	II	BAM	parascha	Balak 1–80
+2	AEL-0000939	77	פרשת בלק	418	offen	Balak 77	418	II	BAM	parascha	Balak 1–80
+2	AEL-0000940	78	פרשת בלק	236	offen	Balak 78	236	II	BAM	parascha	Balak 1–80
+2	AEL-0000941	79	פרשת בלק	273	offen	Balak 79	273	II	BAM	parascha	Balak 1–80
+2	AEL-0000942	80	פרשת בלק	275	offen	Balak 80	275	II	BAM	parascha	Balak 1–80
+2	AEL-0000943	1	הפטרת בלק	1142	offen	Balak 81	1142	II	BAM	haftara	Balak 81–82
+2	AEL-0000944	2	הפטרת בלק	398	offen	Balak 82	396	II	BAM	haftara	Balak 81–82
+2	AEL-0000945	1	פרשת פנחס	4351	offen	Pinchas 1	4351	II	BAM	parascha	Pinchas 1–27
+2	AEL-0000946	2	פרשת פנחס	2404	offen	Pinchas 2	2404	II	BAM	parascha	Pinchas 1–27
+2	AEL-0000947	3	פרשת פנחס	679	offen	Pinchas 3	679	II	BAM	parascha	Pinchas 1–27
+2	AEL-0000948	4	פרשת פנחס	1599	offen	Pinchas 4	1599	II	BAM	parascha	Pinchas 1–27
+2	AEL-0000949	5	פרשת פנחס	254	offen	Pinchas 5	254	II	BAM	parascha	Pinchas 1–27
+2	AEL-0000950	6	פרשת פנחס	1122	offen	Pinchas 6	1122	II	BAM	parascha	Pinchas 1–27
+2	AEL-0000951	7	פרשת פנחס	590	offen	Pinchas 7	590	II	BAM	parascha	Pinchas 1–27
+2	AEL-0000952	8	פרשת פנחס	529	offen	Pinchas 8	529	II	BAM	parascha	Pinchas 1–27
+2	AEL-0000953	9	פרשת פנחס	208	offen	Pinchas 9	208	II	BAM	parascha	Pinchas 1–27
+2	AEL-0000954	10	פרשת פנחס	968	offen	Pinchas 10	968	II	BAM	parascha	Pinchas 1–27
+2	AEL-0000955	11	פרשת פנחס	1322	offen	Pinchas 11	1322	II	BAM	parascha	Pinchas 1–27
+2	AEL-0000956	12	פרשת פנחס	1550	offen	Pinchas 12	1550	II	BAM	parascha	Pinchas 1–27
+2	AEL-0000957	13	פרשת פנחס	1230	offen	Pinchas 13	1230	II	BAM	parascha	Pinchas 1–27
+2	AEL-0000958	14	פרשת פנחס	901	offen	Pinchas 14	901	II	BAM	parascha	Pinchas 1–27
+2	AEL-0000959	15	פרשת פנחס	453	offen	Pinchas 15	453	II	BAM	parascha	Pinchas 1–27
+2	AEL-0000960	16	פרשת פנחס	504	offen	Pinchas 16	504	II	BAM	parascha	Pinchas 1–27
+2	AEL-0000961	17	פרשת פנחס	317	offen	Pinchas 17	317	II	BAM	parascha	Pinchas 1–27
+2	AEL-0000962	18	פרשת פנחס	562	offen	Pinchas 18	562	II	BAM	parascha	Pinchas 1–27
+2	AEL-0000963	19	פרשת פנחס	598	offen	Pinchas 19	598	II	BAM	parascha	Pinchas 1–27
+2	AEL-0000964	20	פרשת פנחס	234	offen	Pinchas 20	234	II	BAM	parascha	Pinchas 1–27
+2	AEL-0000965	21	פרשת פנחס	451	offen	Pinchas 21	451	II	BAM	parascha	Pinchas 1–27
+2	AEL-0000966	22	פרשת פנחס	183	offen	Pinchas 22	183	II	BAM	parascha	Pinchas 1–27
+2	AEL-0000967	23	פרשת פנחס	479	offen	Pinchas 23	479	II	BAM	parascha	Pinchas 1–27
+2	AEL-0000968	24	פרשת פנחס	1388	offen	Pinchas 24	1388	II	BAM	parascha	Pinchas 1–27
+2	AEL-0000969	25	פרשת פנחס	355	offen	Pinchas 25	355	II	BAM	parascha	Pinchas 1–27
+2	AEL-0000970	26	פרשת פנחס	467	offen	Pinchas 26	467	II	BAM	parascha	Pinchas 1–27
+2	AEL-0000971	27	פרשת פנחס	1207	offen	Pinchas 27	1207	II	BAM	parascha	Pinchas 1–27
+2	AEL-0000972	1	הפטרת פנחס	1413	offen	Pinchas 28	1413	II	BAM	haftara	Pinchas 28–31
+2	AEL-0000973	2	הפטרת פנחס	524	offen	Pinchas 29	524	II	BAM	haftara	Pinchas 28–31
+2	AEL-0000974	3	הפטרת פנחס	1764	offen	Pinchas 30	1764	II	BAM	haftara	Pinchas 28–31
+2	AEL-0000975	4	הפטרת פנחס	832	offen	Pinchas 31	832	II	BAM	haftara	Pinchas 28–31
+2	AEL-0000976	1	פרשת מטות	1105	offen	Matot 1	1105	II	BAM	parascha	Matot 1–19
+2	AEL-0000977	2	פרשת מטות	2719	offen	Matot 2	2719	II	BAM	parascha	Matot 1–19
+2	AEL-0000978	3	פרשת מטות	1506	offen	Matot 3	1506	II	BAM	parascha	Matot 1–19
+2	AEL-0000979	4	פרשת מטות	481	offen	Matot 4	481	II	BAM	parascha	Matot 1–19
+2	AEL-0000980	5	פרשת מטות	1441	offen	Matot 5	1441	II	BAM	parascha	Matot 1–19
+2	AEL-0000981	6	פרשת מטות	774	offen	Matot 6	774	II	BAM	parascha	Matot 1–19
+2	AEL-0000982	7	פרשת מטות	852	offen	Matot 7	852	II	BAM	parascha	Matot 1–19
+2	AEL-0000983	8	פרשת מטות	440	offen	Matot 8	440	II	BAM	parascha	Matot 1–19
+2	AEL-0000984	9	פרשת מטות	402	offen	Matot 9	402	II	BAM	parascha	Matot 1–19
+2	AEL-0000985	10	פרשת מטות	1400	offen	Matot 10	1400	II	BAM	parascha	Matot 1–19
+2	AEL-0000986	11	פרשת מטות	642	offen	Matot 11	642	II	BAM	parascha	Matot 1–19
+2	AEL-0000987	12	פרשת מטות	1430	offen	Matot 12	1430	II	BAM	parascha	Matot 1–19
+2	AEL-0000988	13	פרשת מטות	779	offen	Matot 13	779	II	BAM	parascha	Matot 1–19
+2	AEL-0000989	14	פרשת מטות	1364	offen	Matot 14	1364	II	BAM	parascha	Matot 1–19
+2	AEL-0000990	15	פרשת מטות	1665	offen	Matot 15	1665	II	BAM	parascha	Matot 1–19
+2	AEL-0000991	16	פרשת מטות	974	offen	Matot 16	974	II	BAM	parascha	Matot 1–19
+2	AEL-0000992	17	פרשת מטות	1007	offen	Matot 17	1007	II	BAM	parascha	Matot 1–19
+2	AEL-0000993	18	פרשת מטות	1091	offen	Matot 18	1091	II	BAM	parascha	Matot 1–19
+2	AEL-0000994	19	פרשת מטות	1557	offen	Matot 19	1557	II	BAM	parascha	Matot 1–19
+2	AEL-0000995	1	הפטרת מטות	1773	offen	Matot 20	1773	II	BAM	haftara	Matot 20–21
+2	AEL-0000996	2	הפטרת מטות	667	offen	Matot 21	667	II	BAM	haftara	Matot 20–21
+2	AEL-0000997	1	פרשת מסעי	1137	offen	Masei 1	1137	II	BAM	parascha	Masei 1–10
+2	AEL-0000998	2	פרשת מסעי	934	offen	Masei 2	934	II	BAM	parascha	Masei 1–10
+2	AEL-0000999	3	פרשת מסעי	945	offen	Masei 3	945	II	BAM	parascha	Masei 1–10
+2	AEL-0001000	4	פרשת מסעי	861	offen	Masei 4	861	II	BAM	parascha	Masei 1–10
+2	AEL-0001001	5	פרשת מסעי	1666	offen	Masei 5	1666	II	BAM	parascha	Masei 1–10
+2	AEL-0001002	6	פרשת מסעי	253	offen	Masei 6	253	II	BAM	parascha	Masei 1–10
+2	AEL-0001003	7	פרשת מסעי	872	offen	Masei 7	872	II	BAM	parascha	Masei 1–10
+2	AEL-0001004	8	פרשת מסעי	701	offen	Masei 8	701	II	BAM	parascha	Masei 1–10
+2	AEL-0001005	9	פרשת מסעי	404	offen	Masei 9	404	II	BAM	parascha	Masei 1–10
+2	AEL-0001006	10	פרשת מסעי	234	offen	Masei 10	234	II	BAM	parascha	Masei 1–10
+2	AEL-0001007	1	הפטרת מסעי	2337	offen	Masei 11	2337	II	BAM	haftara	Masei 11–19
+2	AEL-0001008	2	הפטרת מסעי	688	offen	Masei 12	688	II	BAM	haftara	Masei 11–19
+2	AEL-0001009	3	הפטרת מסעי	765	offen	Masei 13	765	II	BAM	haftara	Masei 11–19
+2	AEL-0001010	4	הפטרת מסעי	213	offen	Masei 14	213	II	BAM	haftara	Masei 11–19
+2	AEL-0001011	5	הפטרת מסעי	1359	offen	Masei 15	1359	II	BAM	haftara	Masei 11–19
+2	AEL-0001012	6	הפטרת מסעי	254	offen	Masei 16	254	II	BAM	haftara	Masei 11–19
+2	AEL-0001013	7	הפטרת מסעי	601	offen	Masei 17	601	II	BAM	haftara	Masei 11–19
+2	AEL-0001014	8	הפטרת מסעי	1620	offen	Masei 18	1620	II	BAM	haftara	Masei 11–19
+2	AEL-0001015	9	הפטרת מסעי	384	offen	Masei 19	384	II	BAM	haftara	Masei 11–19
+3	AEL-0001016	1	פרשת דברים	1648	offen	Devarim 1	1648	III	DEV	parascha	Devarim 1–18
+3	AEL-0001017	2	פרשת דברים	1803	offen	Devarim 2	1803	III	DEV	parascha	Devarim 1–18
+3	AEL-0001018	3	פרשת דברים	604	offen	Devarim 3	604	III	DEV	parascha	Devarim 1–18
+3	AEL-0001019	4	פרשת דברים	872	offen	Devarim 4	872	III	DEV	parascha	Devarim 1–18
+3	AEL-0001020	5	פרשת דברים	858	offen	Devarim 5	858	III	DEV	parascha	Devarim 1–18
+3	AEL-0001021	6	פרשת דברים	728	offen	Devarim 6	728	III	DEV	parascha	Devarim 1–18
+3	AEL-0001022	7	פרשת דברים	1290	offen	Devarim 7	1290	III	DEV	parascha	Devarim 1–18
+3	AEL-0001023	8	פרשת דברים	1255	offen	Devarim 8	1255	III	DEV	parascha	Devarim 1–18
+3	AEL-0001024	9	פרשת דברים	1885	offen	Devarim 9	1885	III	DEV	parascha	Devarim 1–18
+3	AEL-0001025	10	פרשת דברים	458	offen	Devarim 10	458	III	DEV	parascha	Devarim 1–18
+3	AEL-0001026	11	פרשת דברים	1258	offen	Devarim 11	1258	III	DEV	parascha	Devarim 1–18
+3	AEL-0001027	12	פרשת דברים	1910	offen	Devarim 12	1910	III	DEV	parascha	Devarim 1–18
+3	AEL-0001028	13	פרשת דברים	1719	offen	Devarim 13	1719	III	DEV	parascha	Devarim 1–18
+3	AEL-0001029	14	פרשת דברים	1229	offen	Devarim 14	1229	III	DEV	parascha	Devarim 1–18
+3	AEL-0001030	15	פרשת דברים	1770	offen	Devarim 15	1770	III	DEV	parascha	Devarim 1–18
+3	AEL-0001031	16	פרשת דברים	1305	offen	Devarim 16	1305	III	DEV	parascha	Devarim 1–18
+3	AEL-0001032	17	פרשת דברים	881	offen	Devarim 17	881	III	DEV	parascha	Devarim 1–18
+3	AEL-0001033	18	פרשת דברים	2204	offen	Devarim 18	2204	III	DEV	parascha	Devarim 1–18
+3	AEL-0001034	1	הפטרת דברים	1613	offen	Devarim 19	1613	III	DEV	haftara	Devarim 19–24
+3	AEL-0001035	2	הפטרת דברים	418	offen	Devarim 20	418	III	DEV	haftara	Devarim 19–24
+3	AEL-0001036	3	הפטרת דברים	286	offen	Devarim 21	286	III	DEV	haftara	Devarim 19–24
+3	AEL-0001037	4	הפטרת דברים	3403	offen	Devarim 22	3403	III	DEV	haftara	Devarim 19–24
+3	AEL-0001038	5	הפטרת דברים	1643	offen	Devarim 23	1643	III	DEV	haftara	Devarim 19–24
+3	AEL-0001039	6	הפטרת דברים	765	offen	Devarim 24	765	III	DEV	haftara	Devarim 19–24
+3	AEL-0001040	1	פרשת ואתחנן	750	offen	Vaetchanan 1	750	III	DEV	parascha	Vaetchanan 1–26
+3	AEL-0001041	2	פרשת ואתחנן	315	offen	Vaetchanan 2	315	III	DEV	parascha	Vaetchanan 1–26
+3	AEL-0001042	3	פרשת ואתחנן	2471	offen	Vaetchanan 3	2471	III	DEV	parascha	Vaetchanan 1–26
+3	AEL-0001043	4	פרשת ואתחנן	660	offen	Vaetchanan 4	660	III	DEV	parascha	Vaetchanan 1–26
+3	AEL-0001044	5	פרשת ואתחנן	207	offen	Vaetchanan 5	207	III	DEV	parascha	Vaetchanan 1–26
+3	AEL-0001045	6	פרשת ואתחנן	1095	offen	Vaetchanan 6	1095	III	DEV	parascha	Vaetchanan 1–26
+3	AEL-0001046	7	פרשת ואתחנן	565	offen	Vaetchanan 7	565	III	DEV	parascha	Vaetchanan 1–26
+3	AEL-0001047	8	פרשת ואתחנן	2237	offen	Vaetchanan 8	2237	III	DEV	parascha	Vaetchanan 1–26
+3	AEL-0001048	9	פרשת ואתחנן	1046	offen	Vaetchanan 9	1046	III	DEV	parascha	Vaetchanan 1–26
+3	AEL-0001049	10	פרשת ואתחנן	1286	offen	Vaetchanan 10	1286	III	DEV	parascha	Vaetchanan 1–26
+3	AEL-0001050	11	פרשת ואתחנן	1633	offen	Vaetchanan 11	1633	III	DEV	parascha	Vaetchanan 1–26
+3	AEL-0001051	12	פרשת ואתחנן	2016	offen	Vaetchanan 12	2016	III	DEV	parascha	Vaetchanan 1–26
+3	AEL-0001052	13	פרשת ואתחנן	4030	offen	Vaetchanan 13	4030	III	DEV	parascha	Vaetchanan 1–26
+3	AEL-0001053	14	פרשת ואתחנן	691	offen	Vaetchanan 14	691	III	DEV	parascha	Vaetchanan 1–26
+3	AEL-0001054	15	פרשת ואתחנן	138	offen	Vaetchanan 15	138	III	DEV	parascha	Vaetchanan 1–26
+3	AEL-0001055	16	פרשת ואתחנן	377	offen	Vaetchanan 16	377	III	DEV	parascha	Vaetchanan 1–26
+3	AEL-0001056	17	פרשת ואתחנן	1461	offen	Vaetchanan 17	1461	III	DEV	parascha	Vaetchanan 1–26
+3	AEL-0001057	18	פרשת ואתחנן	1554	offen	Vaetchanan 18	1554	III	DEV	parascha	Vaetchanan 1–26
+3	AEL-0001058	19	פרשת ואתחנן	1195	offen	Vaetchanan 19	1195	III	DEV	parascha	Vaetchanan 1–26
+3	AEL-0001059	20	פרשת ואתחנן	601	offen	Vaetchanan 20	601	III	DEV	parascha	Vaetchanan 1–26
+3	AEL-0001060	21	פרשת ואתחנן	679	offen	Vaetchanan 21	679	III	DEV	parascha	Vaetchanan 1–26
+3	AEL-0001061	22	פרשת ואתחנן	1827	offen	Vaetchanan 22	1827	III	DEV	parascha	Vaetchanan 1–26
+3	AEL-0001062	23	פרשת ואתחנן	307	offen	Vaetchanan 23	307	III	DEV	parascha	Vaetchanan 1–26
+3	AEL-0001063	24	פרשת ואתחנן	487	offen	Vaetchanan 24	487	III	DEV	parascha	Vaetchanan 1–26
+3	AEL-0001064	25	פרשת ואתחנן	253	offen	Vaetchanan 25	253	III	DEV	parascha	Vaetchanan 1–26
+3	AEL-0001065	26	פרשת ואתחנן	651	offen	Vaetchanan 26	651	III	DEV	parascha	Vaetchanan 1–26
+3	AEL-0001066	1	הפטרת ואתחנן	1073	offen	Vaetchanan 27	1073	III	DEV	haftara	Vaetchanan 27–36
+3	AEL-0001067	2	הפטרת ואתחנן	172	offen	Vaetchanan 28	172	III	DEV	haftara	Vaetchanan 27–36
+3	AEL-0001068	3	הפטרת ואתחנן	331	offen	Vaetchanan 29	331	III	DEV	haftara	Vaetchanan 27–36
+3	AEL-0001069	4	הפטרת ואתחנן	482	offen	Vaetchanan 30	482	III	DEV	haftara	Vaetchanan 27–36
+3	AEL-0001070	5	הפטרת ואתחנן	156	offen	Vaetchanan 31	156	III	DEV	haftara	Vaetchanan 27–36
+3	AEL-0001071	6	הפטרת ואתחנן	1695	offen	Vaetchanan 32	1695	III	DEV	haftara	Vaetchanan 27–36
+3	AEL-0001072	7	הפטרת ואתחנן	1081	offen	Vaetchanan 33	1081	III	DEV	haftara	Vaetchanan 27–36
+3	AEL-0001073	8	הפטרת ואתחנן	461	offen	Vaetchanan 34	461	III	DEV	haftara	Vaetchanan 27–36
+3	AEL-0001074	9	הפטרת ואתחנן	787	offen	Vaetchanan 35	787	III	DEV	haftara	Vaetchanan 27–36
+3	AEL-0001075	10	הפטרת ואתחנן	544	offen	Vaetchanan 36	544	III	DEV	haftara	Vaetchanan 27–36
+3	AEL-0001076	1	פרשת עקב	1432	offen	Eikev 1	1432	III	DEV	parascha	Eikev 1–27
+3	AEL-0001077	2	פרשת עקב	954	offen	Eikev 2	954	III	DEV	parascha	Eikev 1–27
+3	AEL-0001078	3	פרשת עקב	701	offen	Eikev 3	701	III	DEV	parascha	Eikev 1–27
+3	AEL-0001079	4	פרשת עקב	727	offen	Eikev 4	727	III	DEV	parascha	Eikev 1–27
+3	AEL-0001080	5	פרשת עקב	795	offen	Eikev 5	795	III	DEV	parascha	Eikev 1–27
+3	AEL-0001081	6	פרשת עקב	1774	offen	Eikev 6	1774	III	DEV	parascha	Eikev 1–27
+3	AEL-0001082	7	פרשת עקב	1033	offen	Eikev 7	1033	III	DEV	parascha	Eikev 1–27
+3	AEL-0001083	8	פרשת עקב	327	offen	Eikev 8	327	III	DEV	parascha	Eikev 1–27
+3	AEL-0001084	9	פרשת עקב	367	offen	Eikev 9	367	III	DEV	parascha	Eikev 1–27
+3	AEL-0001085	10	פרשת עקב	670	offen	Eikev 10	667	III	DEV	parascha	Eikev 1–27
+3	AEL-0001086	11	פרשת עקב	386	offen	Eikev 11	382	III	DEV	parascha	Eikev 1–27
+3	AEL-0001087	12	פרשת עקב	163	offen	Eikev 12	163	III	DEV	parascha	Eikev 1–27
+3	AEL-0001088	13	פרשת עקב	610	offen	Eikev 13	610	III	DEV	parascha	Eikev 1–27
+3	AEL-0001089	14	פרשת עקב	2074	offen	Eikev 14	2074	III	DEV	parascha	Eikev 1–27
+3	AEL-0001090	15	פרשת עקב	1152	offen	Eikev 15	1152	III	DEV	parascha	Eikev 1–27
+3	AEL-0001091	16	פרשת עקב	1594	offen	Eikev 16	1594	III	DEV	parascha	Eikev 1–27
+3	AEL-0001092	17	פרשת עקב	492	offen	Eikev 17	492	III	DEV	parascha	Eikev 1–27
+3	AEL-0001093	18	פרשת עקב	1599	offen	Eikev 18	1599	III	DEV	parascha	Eikev 1–27
+3	AEL-0001094	19	פרשת עקב	929	offen	Eikev 19	929	III	DEV	parascha	Eikev 1–27
+3	AEL-0001095	20	פרשת עקב	2239	offen	Eikev 20	2239	III	DEV	parascha	Eikev 1–27
+3	AEL-0001096	21	פרשת עקב	875	offen	Eikev 21	875	III	DEV	parascha	Eikev 1–27
+3	AEL-0001097	22	פרשת עקב	1448	offen	Eikev 22	1448	III	DEV	parascha	Eikev 1–27
+3	AEL-0001098	23	פרשת עקב	512	offen	Eikev 23	512	III	DEV	parascha	Eikev 1–27
+3	AEL-0001099	24	פרשת עקב	572	offen	Eikev 24	572	III	DEV	parascha	Eikev 1–27
+3	AEL-0001100	25	פרשת עקב	1116	offen	Eikev 25	1116	III	DEV	parascha	Eikev 1–27
+3	AEL-0001101	26	פרשת עקב	643	offen	Eikev 26	643	III	DEV	parascha	Eikev 1–27
+3	AEL-0001102	27	פרשת עקב	903	offen	Eikev 27	903	III	DEV	parascha	Eikev 1–27
+3	AEL-0001103	1	הפטרת עקב	301	offen	Eikev 28	301	III	DEV	haftara	Eikev 28–31
+3	AEL-0001104	2	הפטרת עקב	668	offen	Eikev 29	668	III	DEV	haftara	Eikev 28–31
+3	AEL-0001105	3	הפטרת עקב	505	offen	Eikev 30	505	III	DEV	haftara	Eikev 28–31
+3	AEL-0001106	4	הפטרת עקב	1884	offen	Eikev 31	1884	III	DEV	haftara	Eikev 28–31
+3	AEL-0001107	1	פרשת ראה	1045	offen	Re'eh 1	1045	III	DEV	parascha	Re'eh 1–7
+3	AEL-0001108	2	פרשת ראה	1242	offen	Re'eh 2	1242	III	DEV	parascha	Re'eh 1–7
+3	AEL-0001109	3	פרשת ראה	1081	offen	Re'eh 3	1081	III	DEV	parascha	Re'eh 1–7
+3	AEL-0001110	4	פרשת ראה	1147	offen	Re'eh 4	1147	III	DEV	parascha	Re'eh 1–7
+3	AEL-0001111	5	פרשת ראה	980	offen	Re'eh 5	980	III	DEV	parascha	Re'eh 1–7
+3	AEL-0001112	6	פרשת ראה	2113	offen	Re'eh 6	2113	III	DEV	parascha	Re'eh 1–7
+3	AEL-0001113	7	פרשת ראה	429	offen	Re'eh 7	429	III	DEV	parascha	Re'eh 1–7
+3	AEL-0001114	1	הפטרת ראה	687	offen	Re'eh 8	687	III	DEV	haftara	Re'eh 8–14
+3	AEL-0001115	2	הפטרת ראה	1481	offen	Re'eh 9	1481	III	DEV	haftara	Re'eh 8–14
+3	AEL-0001116	3	הפטרת ראה	272	offen	Re'eh 10	272	III	DEV	haftara	Re'eh 8–14
+3	AEL-0001117	4	הפטרת ראה	271	offen	Re'eh 11	271	III	DEV	haftara	Re'eh 8–14
+3	AEL-0001118	5	הפטרת ראה	229	offen	Re'eh 12	229	III	DEV	haftara	Re'eh 8–14
+3	AEL-0001119	6	הפטרת ראה	1934	offen	Re'eh 13	1934	III	DEV	haftara	Re'eh 8–14
+3	AEL-0001120	7	הפטרת ראה	845	offen	Re'eh 14	845	III	DEV	haftara	Re'eh 8–14
+3	AEL-0001121	1	פרשת שופטים	777	offen	Shoftim 1	777	III	DEV	parascha	Shoftim 1–13
+3	AEL-0001122	2	פרשת שופטים	1387	offen	Shoftim 2	1387	III	DEV	parascha	Shoftim 1–13
+3	AEL-0001123	3	פרשת שופטים	395	offen	Shoftim 3	395	III	DEV	parascha	Shoftim 1–13
+3	AEL-0001124	4	פרשת שופטים	646	offen	Shoftim 4	646	III	DEV	parascha	Shoftim 1–13
+3	AEL-0001125	5	פרשת שופטים	704	offen	Shoftim 5	704	III	DEV	parascha	Shoftim 1–13
+3	AEL-0001126	6	פרשת שופטים	695	offen	Shoftim 6	695	III	DEV	parascha	Shoftim 1–13
+3	AEL-0001127	7	פרשת שופטים	187	offen	Shoftim 7	185	III	DEV	parascha	Shoftim 1–13
+3	AEL-0001128	8	פרשת שופטים	225	offen	Shoftim 8	223	III	DEV	parascha	Shoftim 1–13
+3	AEL-0001129	9	פרשת שופטים	655	offen	Shoftim 9	655	III	DEV	parascha	Shoftim 1–13
+3	AEL-0001130	10	פרשת שופטים	2336	offen	Shoftim 10	2336	III	DEV	parascha	Shoftim 1–13
+3	AEL-0001131	11	פרשת שופטים	1344	offen	Shoftim 11	1344	III	DEV	parascha	Shoftim 1–13
+3	AEL-0001132	12	פרשת שופטים	553	offen	Shoftim 12	553	III	DEV	parascha	Shoftim 1–13
+3	AEL-0001133	13	פרשת שופטים	419	offen	Shoftim 13	419	III	DEV	parascha	Shoftim 1–13
+3	AEL-0001134	1	הפטרת שופטים	390	offen	Shoftim 14	390	III	DEV	haftara	Shoftim 14–17
+3	AEL-0001135	2	הפטרת שופטים	268	offen	Shoftim 15	268	III	DEV	haftara	Shoftim 14–17
+3	AEL-0001136	3	הפטרת שופטים	768	offen	Shoftim 16	768	III	DEV	haftara	Shoftim 14–17
+3	AEL-0001137	4	הפטרת שופטים	383	offen	Shoftim 17	383	III	DEV	haftara	Shoftim 14–17
+3	AEL-0001138	1	פרשת כי תצא	1364	offen	Ki Teitzei 1	1364	III	DEV	parascha	Ki Teitzei 1–17
+3	AEL-0001139	2	פרשת כי תצא	2901	offen	Ki Teitzei 2	2901	III	DEV	parascha	Ki Teitzei 1–17
+3	AEL-0001140	3	פרשת כי תצא	6152	offen	Ki Teitzei 3	6152	III	DEV	parascha	Ki Teitzei 1–17
+3	AEL-0001141	4	פרשת כי תצא	2411	offen	Ki Teitzei 4	2411	III	DEV	parascha	Ki Teitzei 1–17
+3	AEL-0001142	5	פרשת כי תצא	1629	offen	Ki Teitzei 5	1629	III	DEV	parascha	Ki Teitzei 1–17
+3	AEL-0001143	6	פרשת כי תצא	691	offen	Ki Teitzei 6	691	III	DEV	parascha	Ki Teitzei 1–17
+3	AEL-0001144	7	פרשת כי תצא	814	offen	Ki Teitzei 7	814	III	DEV	parascha	Ki Teitzei 1–17
+3	AEL-0001145	8	פרשת כי תצא	1150	offen	Ki Teitzei 8	1150	III	DEV	parascha	Ki Teitzei 1–17
+3	AEL-0001146	9	פרשת כי תצא	239	offen	Ki Teitzei 9	239	III	DEV	parascha	Ki Teitzei 1–17
+3	AEL-0001147	10	פרשת כי תצא	931	offen	Ki Teitzei 10	931	III	DEV	parascha	Ki Teitzei 1–17
+3	AEL-0001148	11	פרשת כי תצא	491	offen	Ki Teitzei 11	491	III	DEV	parascha	Ki Teitzei 1–17
+3	AEL-0001149	12	פרשת כי תצא	898	offen	Ki Teitzei 12	898	III	DEV	parascha	Ki Teitzei 1–17
+3	AEL-0001150	13	פרשת כי תצא	3060	offen	Ki Teitzei 13	3060	III	DEV	parascha	Ki Teitzei 1–17
+3	AEL-0001151	14	פרשת כי תצא	520	offen	Ki Teitzei 14	520	III	DEV	parascha	Ki Teitzei 1–17
+3	AEL-0001152	15	פרשת כי תצא	676	offen	Ki Teitzei 15	676	III	DEV	parascha	Ki Teitzei 1–17
+3	AEL-0001153	16	פרשת כי תצא	637	offen	Ki Teitzei 16	637	III	DEV	parascha	Ki Teitzei 1–17
+3	AEL-0001154	17	פרשת כי תצא	842	offen	Ki Teitzei 17	842	III	DEV	parascha	Ki Teitzei 1–17
+3	AEL-0001155	1	הפטרת כי תצא	1705	offen	Ki Teitzei 18	1705	III	DEV	haftara	Ki Teitzei 18–23
+3	AEL-0001156	2	הפטרת כי תצא	479	offen	Ki Teitzei 19	479	III	DEV	haftara	Ki Teitzei 18–23
+3	AEL-0001157	3	הפטרת כי תצא	423	offen	Ki Teitzei 20	423	III	DEV	haftara	Ki Teitzei 18–23
+3	AEL-0001158	4	הפטרת כי תצא	616	offen	Ki Teitzei 21	616	III	DEV	haftara	Ki Teitzei 18–23
+3	AEL-0001159	5	הפטרת כי תצא	413	offen	Ki Teitzei 22	413	III	DEV	haftara	Ki Teitzei 18–23
+3	AEL-0001160	6	הפטרת כי תצא	1569	offen	Ki Teitzei 23	1569	III	DEV	haftara	Ki Teitzei 18–23
+3	AEL-0001161	1	פרשת כי תבוא	454	offen	Ki Tavo 1	454	III	DEV	parascha	Ki Tavo 1–23
+3	AEL-0001162	2	פרשת כי תבוא	1081	offen	Ki Tavo 2	1081	III	DEV	parascha	Ki Tavo 1–23
+3	AEL-0001163	3	פרשת כי תבוא	625	offen	Ki Tavo 3	625	III	DEV	parascha	Ki Tavo 1–23
+3	AEL-0001164	4	פרשת כי תבוא	682	offen	Ki Tavo 4	682	III	DEV	parascha	Ki Tavo 1–23
+3	AEL-0001165	5	פרשת כי תבוא	1245	offen	Ki Tavo 5	1245	III	DEV	parascha	Ki Tavo 1–23
+3	AEL-0001166	6	פרשת כי תבוא	624	offen	Ki Tavo 6	624	III	DEV	parascha	Ki Tavo 1–23
+3	AEL-0001167	7	פרשת כי תבוא	603	offen	Ki Tavo 7	603	III	DEV	parascha	Ki Tavo 1–23
+3	AEL-0001168	8	פרשת כי תבוא	856	offen	Ki Tavo 8	856	III	DEV	parascha	Ki Tavo 1–23
+3	AEL-0001169	9	פרשת כי תבוא	832	offen	Ki Tavo 9	832	III	DEV	parascha	Ki Tavo 1–23
+3	AEL-0001170	10	פרשת כי תבוא	450	offen	Ki Tavo 10	450	III	DEV	parascha	Ki Tavo 1–23
+3	AEL-0001171	11	פרשת כי תבוא	1033	offen	Ki Tavo 11	1033	III	DEV	parascha	Ki Tavo 1–23
+3	AEL-0001172	12	פרשת כי תבוא	716	offen	Ki Tavo 12	716	III	DEV	parascha	Ki Tavo 1–23
+3	AEL-0001173	13	פרשת כי תבוא	747	offen	Ki Tavo 13	747	III	DEV	parascha	Ki Tavo 1–23
+3	AEL-0001174	14	פרשת כי תבוא	641	offen	Ki Tavo 14	641	III	DEV	parascha	Ki Tavo 1–23
+3	AEL-0001175	15	פרשת כי תבוא	365	offen	Ki Tavo 15	365	III	DEV	parascha	Ki Tavo 1–23
+3	AEL-0001176	16	פרשת כי תבוא	2331	offen	Ki Tavo 16	2331	III	DEV	parascha	Ki Tavo 1–23
+3	AEL-0001177	17	פרשת כי תבוא	1893	offen	Ki Tavo 17	1893	III	DEV	parascha	Ki Tavo 1–23
+3	AEL-0001178	18	פרשת כי תבוא	1809	offen	Ki Tavo 18	1809	III	DEV	parascha	Ki Tavo 1–23
+3	AEL-0001179	19	פרשת כי תבוא	2514	offen	Ki Tavo 19	2514	III	DEV	parascha	Ki Tavo 1–23
+3	AEL-0001180	20	פרשת כי תבוא	692	offen	Ki Tavo 20	692	III	DEV	parascha	Ki Tavo 1–23
+3	AEL-0001181	21	פרשת כי תבוא	1235	offen	Ki Tavo 21	1235	III	DEV	parascha	Ki Tavo 1–23
+3	AEL-0001182	22	פרשת כי תבוא	1265	offen	Ki Tavo 22	1265	III	DEV	parascha	Ki Tavo 1–23
+3	AEL-0001183	23	פרשת כי תבוא	1416	offen	Ki Tavo 23	1416	III	DEV	parascha	Ki Tavo 1–23
+3	AEL-0001184	1	הפטרת כי תבוא	690	offen	Ki Tavo 24	690	III	DEV	haftara	Ki Tavo 24–25
+3	AEL-0001185	2	הפטרת כי תבוא	986	offen	Ki Tavo 25	986	III	DEV	haftara	Ki Tavo 24–25
+3	AEL-0001186	1	פרשת נצבים	1675	offen	Nitzavim 1	1675	III	DEV	parascha	Nitzavim 1–25
+3	AEL-0001187	2	פרשת נצבים	754	offen	Nitzavim 2	754	III	DEV	parascha	Nitzavim 1–25
+3	AEL-0001188	3	פרשת נצבים	248	offen	Nitzavim 3	248	III	DEV	parascha	Nitzavim 1–25
+3	AEL-0001189	4	פרשת נצבים	980	offen	Nitzavim 4	980	III	DEV	parascha	Nitzavim 1–25
+3	AEL-0001190	5	פרשת נצבים	1064	offen	Nitzavim 5	1064	III	DEV	parascha	Nitzavim 1–25
+3	AEL-0001191	6	פרשת נצבים	613	offen	Nitzavim 6	613	III	DEV	parascha	Nitzavim 1–25
+3	AEL-0001192	7	פרשת נצבים	520	offen	Nitzavim 7	520	III	DEV	parascha	Nitzavim 1–25
+3	AEL-0001193	8	פרשת נצבים	639	offen	Nitzavim 8	639	III	DEV	parascha	Nitzavim 1–25
+3	AEL-0001194	9	פרשת נצבים	169	offen	Nitzavim 9	169	III	DEV	parascha	Nitzavim 1–25
+3	AEL-0001195	10	פרשת נצבים	534	offen	Nitzavim 10	534	III	DEV	parascha	Nitzavim 1–25
+3	AEL-0001196	11	פרשת נצבים	872	offen	Nitzavim 11	872	III	DEV	parascha	Nitzavim 1–25
+3	AEL-0001197	12	פרשת נצבים	1587	offen	Nitzavim 12	1587	III	DEV	parascha	Nitzavim 1–25
+3	AEL-0001198	13	פרשת נצבים	366	offen	Nitzavim 13	366	III	DEV	parascha	Nitzavim 1–25
+3	AEL-0001199	14	פרשת נצבים	476	offen	Nitzavim 14	476	III	DEV	parascha	Nitzavim 1–25
+3	AEL-0001200	15	פרשת נצבים	598	offen	Nitzavim 15	595	III	DEV	parascha	Nitzavim 1–25
+3	AEL-0001201	16	פרשת נצבים	1062	offen	Nitzavim 16	1062	III	DEV	parascha	Nitzavim 1–25
+3	AEL-0001202	17	פרשת נצבים	221	offen	Nitzavim 17	221	III	DEV	parascha	Nitzavim 1–25
+3	AEL-0001203	18	פרשת נצבים	233	offen	Nitzavim 18	233	III	DEV	parascha	Nitzavim 1–25
+3	AEL-0001204	19	פרשת נצבים	740	offen	Nitzavim 19	740	III	DEV	parascha	Nitzavim 1–25
+3	AEL-0001205	20	פרשת נצבים	269	offen	Nitzavim 20	269	III	DEV	parascha	Nitzavim 1–25
+3	AEL-0001206	21	פרשת נצבים	137	offen	Nitzavim 21	137	III	DEV	parascha	Nitzavim 1–25
+3	AEL-0001207	22	פרשת נצבים	317	offen	Nitzavim 22	317	III	DEV	parascha	Nitzavim 1–25
+3	AEL-0001208	23	פרשת נצבים	371	offen	Nitzavim 23	371	III	DEV	parascha	Nitzavim 1–25
+3	AEL-0001209	24	פרשת נצבים	1366	offen	Nitzavim 24	1366	III	DEV	parascha	Nitzavim 1–25
+3	AEL-0001210	25	פרשת נצבים	1	offen	Nitzavim 25	1	III	DEV	parascha	Nitzavim 1–25
+3	AEL-0001211	1	הפטרת נצבים	116	offen	Nitzavim 26	116	III	DEV	haftara	Nitzavim 26–35
+3	AEL-0001212	2	הפטרת נצבים	1084	offen	Nitzavim 27	1084	III	DEV	haftara	Nitzavim 26–35
+3	AEL-0001213	3	הפטרת נצבים	491	offen	Nitzavim 28	491	III	DEV	haftara	Nitzavim 26–35
+3	AEL-0001214	4	הפטרת נצבים	1168	offen	Nitzavim 29	1168	III	DEV	haftara	Nitzavim 26–35
+3	AEL-0001215	5	הפטרת נצבים	1423	offen	Nitzavim 30	1423	III	DEV	haftara	Nitzavim 26–35
+3	AEL-0001216	6	הפטרת נצבים	2036	offen	Nitzavim 31	2036	III	DEV	haftara	Nitzavim 26–35
+3	AEL-0001217	7	הפטרת נצבים	769	offen	Nitzavim 32	769	III	DEV	haftara	Nitzavim 26–35
+3	AEL-0001218	8	הפטרת נצבים	1174	offen	Nitzavim 33	1174	III	DEV	haftara	Nitzavim 26–35
+3	AEL-0001219	9	הפטרת נצבים	878	offen	Nitzavim 34	878	III	DEV	haftara	Nitzavim 26–35
+3	AEL-0001220	10	הפטרת נצבים	1024	offen	Nitzavim 35	1024	III	DEV	haftara	Nitzavim 26–35
+3	AEL-0001221	1	פרשת וילך	2256	offen	Vayeilech 1	2256	III	DEV	parascha	Vayeilech 1–4
+3	AEL-0001222	2	פרשת וילך	1391	offen	Vayeilech 2	1391	III	DEV	parascha	Vayeilech 1–4
+3	AEL-0001223	3	פרשת וילך	511	offen	Vayeilech 3	511	III	DEV	parascha	Vayeilech 1–4
+3	AEL-0001224	4	פרשת וילך	419	offen	Vayeilech 4	419	III	DEV	parascha	Vayeilech 1–4
+3	AEL-0001225	1	הפטרת וילך	770	offen	Vayeilech 5	770	III	DEV	haftara	Vayeilech 5–12
+3	AEL-0001226	2	הפטרת וילך	476	offen	Vayeilech 6	476	III	DEV	haftara	Vayeilech 5–12
+3	AEL-0001227	3	הפטרת וילך	683	offen	Vayeilech 7	683	III	DEV	haftara	Vayeilech 5–12
+3	AEL-0001228	4	הפטרת וילך	293	offen	Vayeilech 8	293	III	DEV	haftara	Vayeilech 5–12
+3	AEL-0001229	5	הפטרת וילך	688	offen	Vayeilech 9	688	III	DEV	haftara	Vayeilech 5–12
+3	AEL-0001230	6	הפטרת וילך	2066	offen	Vayeilech 10	2066	III	DEV	haftara	Vayeilech 5–12
+3	AEL-0001231	7	הפטרת וילך	2383	offen	Vayeilech 11	2383	III	DEV	haftara	Vayeilech 5–12
+3	AEL-0001232	8	הפטרת וילך	894	offen	Vayeilech 12	894	III	DEV	haftara	Vayeilech 5–12
+3	AEL-0001233	1	פרשת האזינו	1134	offen	Ha'Azinu 1	1134	III	DEV	parascha	Ha'Azinu 1–14
+3	AEL-0001234	2	פרשת האזינו	637	offen	Ha'Azinu 2	637	III	DEV	parascha	Ha'Azinu 1–14
+3	AEL-0001235	3	פרשת האזינו	744	offen	Ha'Azinu 3	744	III	DEV	parascha	Ha'Azinu 1–14
+3	AEL-0001236	4	פרשת האזינו	1126	offen	Ha'Azinu 4	1126	III	DEV	parascha	Ha'Azinu 1–14
+3	AEL-0001237	5	פרשת האזינו	1286	offen	Ha'Azinu 5	1286	III	DEV	parascha	Ha'Azinu 1–14
+3	AEL-0001238	6	פרשת האזינו	1129	offen	Ha'Azinu 6	1129	III	DEV	parascha	Ha'Azinu 1–14
+3	AEL-0001239	7	פרשת האזינו	1884	offen	Ha'Azinu 7	1884	III	DEV	parascha	Ha'Azinu 1–14
+3	AEL-0001240	8	פרשת האזינו	1143	offen	Ha'Azinu 8	1143	III	DEV	parascha	Ha'Azinu 1–14
+3	AEL-0001241	9	פרשת האזינו	819	offen	Ha'Azinu 9	819	III	DEV	parascha	Ha'Azinu 1–14
+3	AEL-0001242	10	פרשת האזינו	729	offen	Ha'Azinu 10	729	III	DEV	parascha	Ha'Azinu 1–14
+3	AEL-0001243	11	פרשת האזינו	557	offen	Ha'Azinu 11	557	III	DEV	parascha	Ha'Azinu 1–14
+3	AEL-0001244	12	פרשת האזינו	780	offen	Ha'Azinu 12	780	III	DEV	parascha	Ha'Azinu 1–14
+3	AEL-0001245	13	פרשת האזינו	1393	offen	Ha'Azinu 13	1393	III	DEV	parascha	Ha'Azinu 1–14
+3	AEL-0001246	14	פרשת האזינו	671	offen	Ha'Azinu 14	671	III	DEV	parascha	Ha'Azinu 1–14
+3	AEL-0001247	1	הפטרת האזינו	1038	offen	Ha'Azinu 15	1038	III	DEV	haftara	Ha'Azinu 15–20
+3	AEL-0001248	2	הפטרת האזינו	712	offen	Ha'Azinu 16	712	III	DEV	haftara	Ha'Azinu 15–20
+3	AEL-0001249	3	הפטרת האזינו	516	offen	Ha'Azinu 17	516	III	DEV	haftara	Ha'Azinu 15–20
+3	AEL-0001250	4	הפטרת האזינו	940	offen	Ha'Azinu 18	940	III	DEV	haftara	Ha'Azinu 15–20
+3	AEL-0001251	5	הפטרת האזינו	976	offen	Ha'Azinu 19	976	III	DEV	haftara	Ha'Azinu 15–20
+3	AEL-0001252	6	הפטרת האזינו	1080	offen	Ha'Azinu 20	1080	III	DEV	haftara	Ha'Azinu 15–20
+3	AEL-0001253	1	פרשת וזאת הברכה	622	offen	V'Zot HaBerachah 1	622	III	DEV	parascha	V'Zot HaBerachah 1–14
+3	AEL-0001254	2	פרשת וזאת הברכה	575	offen	V'Zot HaBerachah 2	575	III	DEV	parascha	V'Zot HaBerachah 1–14
+3	AEL-0001255	3	פרשת וזאת הברכה	668	offen	V'Zot HaBerachah 3	668	III	DEV	parascha	V'Zot HaBerachah 1–14
+3	AEL-0001256	4	פרשת וזאת הברכה	1222	offen	V'Zot HaBerachah 4	1222	III	DEV	parascha	V'Zot HaBerachah 1–14
+3	AEL-0001257	5	פרשת וזאת הברכה	932	offen	V'Zot HaBerachah 5	932	III	DEV	parascha	V'Zot HaBerachah 1–14
+3	AEL-0001258	6	פרשת וזאת הברכה	362	offen	V'Zot HaBerachah 6	362	III	DEV	parascha	V'Zot HaBerachah 1–14
+3	AEL-0001259	7	פרשת וזאת הברכה	2303	offen	V'Zot HaBerachah 7	2303	III	DEV	parascha	V'Zot HaBerachah 1–14
+3	AEL-0001260	8	פרשת וזאת הברכה	614	offen	V'Zot HaBerachah 8	614	III	DEV	parascha	V'Zot HaBerachah 1–14
+3	AEL-0001261	9	פרשת וזאת הברכה	1170	offen	V'Zot HaBerachah 9	1170	III	DEV	parascha	V'Zot HaBerachah 1–14
+3	AEL-0001262	10	פרשת וזאת הברכה	447	offen	V'Zot HaBerachah 10	447	III	DEV	parascha	V'Zot HaBerachah 1–14
+3	AEL-0001263	11	פרשת וזאת הברכה	709	offen	V'Zot HaBerachah 11	709	III	DEV	parascha	V'Zot HaBerachah 1–14
+3	AEL-0001264	12	פרשת וזאת הברכה	408	offen	V'Zot HaBerachah 12	408	III	DEV	parascha	V'Zot HaBerachah 1–14
+3	AEL-0001265	13	פרשת וזאת הברכה	546	offen	V'Zot HaBerachah 13	546	III	DEV	parascha	V'Zot HaBerachah 1–14
+3	AEL-0001266	14	פרשת וזאת הברכה	576	offen	V'Zot HaBerachah 14	576	III	DEV	parascha	V'Zot HaBerachah 1–14
+3	AEL-0001267	1	הפטרת שבת ערב ראש חודש	731	offen	Haftarah for Shabbat Erev Rosh Chodesh 1	731	III	HAF	anhang	Haftarah for Shabbat Erev Rosh Chodesh
+3	AEL-0001268	2	הפטרת שבת ערב ראש חודש	137	offen	Haftarah for Shabbat Erev Rosh Chodesh 2	137	III	HAF	anhang	Haftarah for Shabbat Erev Rosh Chodesh
+3	AEL-0001269	3	הפטרת שבת ערב ראש חודש	174	offen	Haftarah for Shabbat Erev Rosh Chodesh 3	174	III	HAF	anhang	Haftarah for Shabbat Erev Rosh Chodesh
+3	AEL-0001270	4	הפטרת שבת ערב ראש חודש	1261	offen	Haftarah for Shabbat Erev Rosh Chodesh 4	1261	III	HAF	anhang	Haftarah for Shabbat Erev Rosh Chodesh
+3	AEL-0001271	5	הפטרת שבת ערב ראש חודש	1653	offen	Haftarah for Shabbat Erev Rosh Chodesh 5	1650	III	HAF	anhang	Haftarah for Shabbat Erev Rosh Chodesh
+3	AEL-0001272	6	הפטרת שבת ערב ראש חודש	770	offen	Haftarah for Shabbat Erev Rosh Chodesh 6	767	III	HAF	anhang	Haftarah for Shabbat Erev Rosh Chodesh
+3	AEL-0001273	7	הפטרת שבת ערב ראש חודש	314	offen	Haftarah for Shabbat Erev Rosh Chodesh 7	313	III	HAF	anhang	Haftarah for Shabbat Erev Rosh Chodesh
+3	AEL-0001274	1	הפטרת שבת ראש חודש	1025	offen	Haftarah for Shabbat Rosh Chodesh 1	1025	III	HAF	anhang	Haftarah for Shabbat Rosh Chodesh
+3	AEL-0001275	2	הפטרת שבת ראש חודש	365	offen	Haftarah for Shabbat Rosh Chodesh 2	365	III	HAF	anhang	Haftarah for Shabbat Rosh Chodesh
+3	AEL-0001276	3	הפטרת שבת ראש חודש	725	offen	Haftarah for Shabbat Rosh Chodesh 3	725	III	HAF	anhang	Haftarah for Shabbat Rosh Chodesh
+3	AEL-0001277	4	הפטרת שבת ראש חודש	1952	offen	Haftarah for Shabbat Rosh Chodesh 4	1952	III	HAF	anhang	Haftarah for Shabbat Rosh Chodesh
+3	AEL-0001278	5	הפטרת שבת ראש חודש	651	offen	Haftarah for Shabbat Rosh Chodesh 5	651	III	HAF	anhang	Haftarah for Shabbat Rosh Chodesh
+3	AEL-0001279	6	הפטרת שבת ראש חודש	496	offen	Haftarah for Shabbat Rosh Chodesh 6	496	III	HAF	anhang	Haftarah for Shabbat Rosh Chodesh
+3	AEL-0001280	7	הפטרת שבת ראש חודש	433	offen	Haftarah for Shabbat Rosh Chodesh 7	433	III	HAF	anhang	Haftarah for Shabbat Rosh Chodesh
+3	AEL-0001281	8	הפטרת שבת ראש חודש	955	offen	Haftarah for Shabbat Rosh Chodesh 8	955	III	HAF	anhang	Haftarah for Shabbat Rosh Chodesh
+3	AEL-0001282	9	הפטרת שבת ראש חודש	11	offen	Haftarah for Shabbat Rosh Chodesh 9	11	III	HAF	anhang	Haftarah for Shabbat Rosh Chodesh

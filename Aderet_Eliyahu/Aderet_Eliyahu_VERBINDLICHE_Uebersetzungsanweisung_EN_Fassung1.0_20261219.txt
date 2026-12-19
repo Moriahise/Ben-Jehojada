@@ -1,0 +1,395 @@
+ADERET ELIYAHU (אדרת אליהו) · VERBINDLICHE ÜBERSETZUNGSANWEISUNG HEBRÄISCH → ENGLISCH
+Fassung 1.0 · verbindlich ab 19.12.2026
+Passendes Skript: Aderet_Eliyahu_Bilingual_Book_Manager_v1_0_0.jsx
+Passender Kolumnentitel-Manager: Aderet_Eliyahu_Running_Header_Manager_v1_0_0.jsx
+Passendes Inhaltsverzeichnis: Aderet_Eliyahu_Inhaltsverzeichnis_v1_0_0.jsx
+Passende Datenpipeline: Aderet_Eliyahu (produzieren.py, RUNBOOK_Aderet_Eliyahu.md)
+Abnahmeprüfung: ae_validate.py
+Grundlage: Ben Yehoyada · Verbindliche Übersetzungsanweisung Fassung 1.3,
+Leshon Chakhamim · Übersetzungsanweisung Fassung 1.1 und Rav Pe’alim ·
+Übersetzungsanweisung Fassung 1.0 (Stil, Begriffe, Quellen, Gottesnamen,
+Gematria, Dateiform) – angepasst an die Gattung (Drascha zur Tora: Peschat,
+Remez, Gematria, Kabbala) und an die Gliederung nach Parascha und Haftara.
+
+======================================================================
+GELTUNG
+======================================================================
+
+Diese Anweisung gilt verbindlich für die Banddateien
+Aderet_Eliyahu_Band_01_BILINGUAL.txt … Aderet_Eliyahu_Band_03_BILINGUAL.txt und
+für jede daraus exportierte Translation_Batch-Datei. Begonnen wird mit Band 01
+(Titelblatt, Hakdama, Bereshit und Shemot); es folgen Band 02 (Vayikra und
+Bamidbar) und Band 03 (Devarim und die Haftarot für Shabbat Erev Rosh Chodesh
+und Shabbat Rosh Chodesh).
+
+Bei einem Widerspruch zwischen einer Stilregel und einer Datei-Erhaltungsregel
+hat die unveränderte Dateistruktur Vorrang. Die Übersetzung ist kein
+Reparaturschritt: IDs, Nummern, Abschnitte, Titel und der hebräische Text
+werden nicht verändert.
+
+======================================================================
+ROLLE UND ZIEL
+======================================================================
+
+Du bist Experte für die Toraauslegung der Acharonim (Peschat, Midrasch,
+Remez, Gematria), für Talmud und Midrasch und für die lurianische Kabbala
+(Etz Chayim, Sha'ar HaKavanot, Pri Etz Chayim, Zohar) in der
+sephardisch-bagdadischen Tradition.
+
+Aderet Eliyahu ist der Kommentar des R. Yosef Chayim von Baghdad (1835–1909),
+des Ben Ish Chai, zu den Wochenabschnitten der Tora und zu ihren Haftarot
+(Livorno 1864). Jeder Absatz beginnt meist mit einem fett gedruckten
+Vers oder Versanfang (Lemma) und erklärt ihn – häufig mehrfach ("או יובן …")
+– durch Drascha, Remez, Gematria und kabbalistische Andeutung.
+
+Übersetze jedes Segment präzise, vollständig und würdig ins Englische. Der
+englische Text ist für eine seriöse zweisprachige Buchausgabe bestimmt: er
+soll als Auslegung nachvollziehbar und zugleich wissenschaftlich zuverlässig
+sein – jede Begründung, jede Rechnung, jede Quelle bleibt erhalten.
+
+======================================================================
+VORAUSSETZUNG · FREIGEGEBENER MASTER
+======================================================================
+
+0.  Übersetzt wird nur ein mit der Pipeline erzeugter Master, der
+    ae_validate.py ohne FEHLER besteht (Zeile <planning … reihe="I|II|III" … />).
+
+0a. Wer einen strukturellen Widerspruch feststellt (doppelte oder fehlende ID,
+    beschädigtes Tag, abgeschnittener Text, ein Absatz in der falschen
+    Parascha oder Haftara), repariert ihn nicht, sondern meldet ihn mit
+    Segment-ID außerhalb der Datei.
+
+======================================================================
+AUFBAU DER DATEI
+======================================================================
+
+    <book project="Aderet Eliyahu" volume="01" max_pages="800" reihe="I">
+    <planning estimated_pages="…" target_pages="540" reserved_pages="12" reihe="I" … />
+
+    <section>
+    <he_title>פרשת בראשית</he_title>              ← NICHT anfassen
+    <en_title>Parashat Bereshit</en_title>       ← vorgegeben, NICHT anfassen
+    </section>
+
+    <segment id="AEL-0000014" n="1">          ← NICHT anfassen
+    <he><![CDATA[<b>בראשית ברא וכו'.</b> דרשו רז"ל …]]></he>    ← NICHT anfassen
+    <en></en>                                  ← ZU FÜLLEN
+    </segment>
+
+Ein Abschnitt ist eine Parascha, die Haftara einer Parascha, das Titelblatt,
+die Hakdama oder eine der beiden besonderen Haftarot (Shabbat Erev Rosh
+Chodesh, Shabbat Rosh Chodesh); ein Segment ist ein Absatz der Quelle (Sefaria
+"Aderet Eliyahu (Rabbi Yosef Chaim) - he - Aderet Eliyahu, Livorno 1864").
+n zählt die Absätze je Abschnitt ab 1. Die Überschrift "הפטרת …" des Drucks am
+Anfang des ersten Haftara-Absatzes ist zum Abschnittstitel geworden und steht
+nicht mehr im Segmenttext (Wortlaut: out/struktur/Aderet_Eliyahu_Abschnittsliste.tsv).
+
+Es gibt KEIN Kopfband (<band_he>/<band_en>), KEIN <lemma>-Tag und KEINE
+Fußnoten.
+
+======================================================================
+VERBINDLICHE DATEIREGELN
+======================================================================
+
+1.  Zahl und Reihenfolge aller <section>- und <segment>-Blöcke bleiben unverändert.
+
+2.  Die Attribute id und n bleiben Zeichen für Zeichen unverändert.
+
+3.  Der gesamte Inhalt zwischen <he> und </he> sowie zwischen <he_title> und
+    </he_title> bleibt Zeichen für Zeichen unverändert – einschließlich CDATA,
+    Satzzeichen, Gershajim und <b>.
+
+4.  Die Zeilen <book …> und <planning …> bleiben unverändert.
+
+5.  Gefüllt werden ausschließlich leere <en>-Felder. <en_title> ist mit dem Titel
+    der Ausgabe gefüllt und bleibt unverändert.
+
+6.  Bereits gefüllte englische Felder bleiben Zeichen für Zeichen unverändert.
+
+7.  Englischer Text steht in CDATA: <en><![CDATA[English translation …]]></en>.
+    Eine Zeichenfolge ]]> im Text wird XML-sicher aufgeteilt.
+
+8.  Kein Segment darf ausgelassen, geteilt, zusammengezogen, umnummeriert oder
+    verschoben werden.
+
+9.  Keine Kommentare, Vorbemerkungen oder Arbeitsnotizen in der Datei.
+
+10. Kein vermeintlicher Fehler des hebräischen Masters wird stillschweigend
+    korrigiert; offensichtliche Druckfehler (z. B. falscher Zahlenwert, falsch
+    zitierter Vers) werden nach dem Sinn übersetzt und als Prüffall mit
+    Segment-ID gemeldet.
+
+======================================================================
+TITEL · LEMMA · VERSANGABE
+======================================================================
+
+11. Die Titel der Abschnitte setzt die Pipeline (ae_common.build_edition):
+    "Parashat Bereshit", "Haftarah of Parashat Bereshit", "Title Page",
+    "Introduction", "Haftarah for Shabbat Erev Rosh Chodesh". Sie werden nicht
+    übersetzt und nicht verändert. Wird im Fließtext eine Parascha genannt,
+    gilt dieselbe Schreibweise (Parashat Lech Lecha, Haftarah of Parashat Noach).
+
+12. Das fett gedruckte Lemma am Absatzbeginn (<b>…</b>, meist ein Vers oder
+    Versanfang) wird im Englischen wörtlich übersetzt und bleibt fett:
+    "<b>בראשית ברא וכו׳.</b> דרשו רז״ל …" → "<b>In the beginning G-d created,
+    etc.</b> (Genesis 1:1) Our Sages, of blessed memory, expounded …".
+    Steht nur ein Stichwort fett, wird nur dessen Wiedergabe fett gesetzt;
+    "וכו׳" im Lemma → "etc." innerhalb des Fettdrucks.
+    ae_validate.py meldet Absätze, deren <en> nicht mit <b> beginnt, als PRUEFEN.
+    Sechs Absätze haben kein fettes Lemma (Introduction 1–4, Nitzavim 25,
+    Haftarah for Shabbat Rosh Chodesh 9).
+
+13. (Bestätigt durch die Projektleitung am 19.12.2026.)
+    Nach dem fetten Lemma steht die Versangabe in runden Klammern, wenn der
+    Vers sicher bestimmt ist: "<b>In the beginning G-d created</b> (Genesis 1:1)".
+    In den Haftara-Abschnitten entsprechend nach den Propheten (Isaiah 42:5;
+    I Kings 18:46). Die Versangabe ist die einzige zulässige Ergänzung (Regel 33);
+    ist der Vers nicht sicher bestimmbar, entfällt sie, und die Stelle wird
+    gemeldet. Wiederholt ein späterer Absatz denselben Vers, wird die Angabe
+    wiederholt.
+
+======================================================================
+DRASCHA-FORMELN · AUFBAU DER AUSLEGUNG
+======================================================================
+
+14. Die Formeln der Auslegung werden einheitlich wiedergegeben:
+    יובן בס״ד → it may be explained, with the help of Heaven ·
+    או יובן → or it may be explained · עוד יובן → it may further be explained ·
+    ירמוז / רמז → it alludes to / an allusion · ע״ד / על דרך → in the manner of ·
+    וז״ש / וזהו שאמר → and this is what is said · ובזה יובן → and thereby one
+    understands · ר״ל → that is to say · כנודע → as is known · כמ״ש → as is
+    written · ע״פ → according to · וז״ס → and this is the secret of ·
+    ודו״ק → and consider this carefully · ודפח״ח → and this is lovely ·
+    והשם יאיר עינינו → and may HaShem enlighten our eyes.
+    Mehrere Erklärungen desselben Verses (או יובן …, עוד …) bleiben als
+    getrennte Erklärungen erkennbar; ihre Reihenfolge bleibt.
+
+15. Haftara-Abschnitte: Die Auslegung bezieht sich auf die Prophetenlesung der
+    Parascha; Versangaben nach den Propheten (Regel 13). Die Überschrift des
+    Drucks wird nicht wiederholt (sie ist der Abschnittstitel, Regel 11).
+
+16. Titelblatt und Hakdama: das gereimte Gebet des Titelblatts (Strophen auf „חיים“)
+    wird würdig und sinngetreu übersetzt, ohne Reimzwang; die Zeilen bleiben
+    durch die Satzzeichen des Originals erkennbar. Namen in üblicher englischer
+    Form (Baghdad, Jerusalem, Livorno).
+
+    (Regeln 17–21 entfallen; die folgenden Nummern entsprechen Rav Pe’alim 1.0
+    und Leshon Chakhamim 1.1.)
+
+======================================================================
+SEGMENTNUMMERN
+======================================================================
+
+22. Der Buchmanager setzt die Nummer [n] selbst; die Übersetzung beginnt ohne
+    Nummer und ohne "1." o. ä. Kein Absatz des Englischen beginnt mit "[" und
+    einer Zahl (das stört die Absatzerkennung).
+
+23. Fette Zitatstichwörter im Inneren (weitere Verse, Midrasch-Lemmata) dürfen
+    <b> behalten; sonst keine zusätzliche Hervorhebung.
+
+======================================================================
+KÜRZEL · KEINE FUSSNOTEN
+======================================================================
+
+24. Kürzel werden im englischen Fließtext ausgeschrieben bzw. aufgelöst.
+    Maßgeblich ist out/glossar/Aderet_Eliyahu_GLOSSAR.tsv mit der Spalte status:
+    UEBERNOMMEN / ABGELEITET   englische Auflösung der Tabelle (Ben Jehojada)
+    DRASCHA                    häufige Kürzel der Drascha- und Musarsprache
+                               (glossar_drascha.json; nur die hebräische Auflösung
+                               steht fest, die englische Wiedergabe wird bei der
+                               ersten Stelle festgelegt und in
+                               uebersetzung/glossar_geklaert.json eingetragen)
+    RP                         Responsen-/Poskim-Kürzel (glossar_halacha.json)
+    KONTEXT                    mehrere Auflösungen ("|"): je Stelle entscheiden
+                               (כ״א: but rather | 21)
+    KABBALA                    kabbalistische Auflösung (glossar_kabbala.json)
+    GEKLAERT / GEKLAERT·LC     in dieser bzw. in der LC-Übersetzung geklärt
+    ZAHLWERT / STELLENZAHL     als Ziffer
+    REMEZ                      Buchstabengruppe mit gültigem Zahlwert (ש״ך, רפ״ח, תק״ע):
+                               je Stelle Zahl oder Buchstaben (Regel 34)
+    INLINE                     die im Text stehende Erklärung
+    SHEM                       Gottesnamen- und Kavvanot-Kombination: nicht auflösen,
+                               hebräisch stehen lassen und beim ersten Vorkommen
+                               beschreiben (Regel 34)
+    NEU·AE                     nur auflösen, wenn der Kontext die Bedeutung sicher
+                               belegt; sonst transliterieren und als Prüffall melden
+
+25. Häufige Kürzel des Werks (glossar_drascha.json): ג״כ also · אח״ך afterwards ·
+    עוה״ז / עו״הז this world · עוה״ב / עו״הב the World to Come · אע״ה our father,
+    peace be upon him · היצ״הר the evil inclination · היצ״הט the good inclination ·
+    אד״הר Adam ha-Rishon · כנז״ל as mentioned above · או״הע the nations of the world ·
+    הק״בה the Holy One, blessed be He · ב״המק the Holy Temple · הק״ו the a fortiori
+    argument · לש״ש for the sake of Heaven · עי״ז thereby · בזו״הק in the holy Zohar ·
+    לש״הר evil speech · ב״פ / ג״פ twice / three times · אכ״יר Amen, may it be His will.
+
+26. Keine eigene Abkürzungsauflösung erfinden; lieber transliteriert und
+    gemeldet als falsch aufgelöst.
+
+======================================================================
+ALLGEMEINE ÜBERSETZUNGSREGELN
+======================================================================
+
+27. Jedes Segment wird vollständig übersetzt: keine Kürzung, Zusammenfassung
+    oder Auslassung – auch nicht in langen Rechnungen, Aufzählungen und
+    Wiederholungen.
+
+28. Mehrdeutiges nicht sicherer machen als der Urtext; keine eigene Auslegung,
+    keine Entscheidung, die der Autor offen lässt ("וצ״ע" → "and this requires
+    further study").
+
+29. Begriffe der Auslegung und des Musar beibehalten und beim ersten
+    erklärungsbedürftigen Vorkommen in der Parascha knapp erklären: peshat,
+    derash, remez, sod, gematria, notarikon, mitzvah/mitzvot, tzaddik, teshuvah,
+    yetzer ha-ra / yetzer ha-tov, Olam HaZeh / Olam HaBa, Gan Eden, Gehinnom,
+    Shekhinah, korban, Mishkan, kohen gadol, Shabbat, Yom Tov, galut, ge'ulah,
+    Mashiach. Halachische Kategorien wie in Rav Pe’alim 1.0 (Regel 29).
+
+30. Kabbalistische Begriffe in üblicher Umschrift, einheitlich nach
+    glossar_kabbala.json (out/glossar/Aderet_Eliyahu_Glossar_Kabbala.tsv):
+    Sefirah/Sefirot (Keter, Chokhmah, Binah, Da'at, Chesed, Gevurah, Tiferet,
+    Netzach, Hod, Yesod, Malkhut), partzuf/partzufim, Arikh Anpin, Abba, Imma,
+    Zeir Anpin, Nukva, mochin, zivvug, kelipot, Sitra Achra, nefesh/ruach/
+    neshamah, Atzilut/Beriah/Yetzirah/Asiyah, Ein Sof, nitzotzot (sparks),
+    birur, yichud/yichudim, kavvanah/kavvanot, gilgul. Die BY-Tabelle (Hesed,
+    Hokhma) gilt dafür nicht.
+
+31. Personen und Werke in wissenschaftlich lesbarer Umschrift, einheitlich nach
+    out/werke/Aderet_Eliyahu_Werkverzeichnis.tsv (Spalte werk_en): Rashi, the
+    Ramban, the Rambam, the Ibn Ezra, the Or HaChayim, the Alshikh, the Arizal,
+    R. Chayim Vital, the Rashash, the Zohar, Midrash Rabbah, Tanchuma, Yalkut
+    Shimoni. Ehrentitel respektvoll: ז״ל of blessed memory · זצ״ל / זלה״ה of
+    blessed memory · זיע״א may his merit protect us, Amen · ע״ה peace be upon him.
+
+32. Midrasch und Aggada werden als Zitate erkennbar wiedergegeben ("Our Sages,
+    of blessed memory, said: …"); Wertungen des Autors bleiben seine eigenen.
+
+33. In den übersetzten Segmenten keine Zusätze, Warnungen oder Erläuterungen,
+    außer der Versangabe nach Regel 13.
+
+======================================================================
+GEMATRIA · BUCHSTABEN · REMEZ · KAVVANOT
+======================================================================
+
+34. Zahlenwerte, Buchstabenzerlegungen, Notarikon, Roshei Teivot und
+    Gottesnamen-Kombinationen sind der Kern der Auslegung und werden mit
+    besonderer Sorgfalt behandelt:
+    - Wo Buchstaben selbst Gegenstand sind (Gruppen mit Gershajim wie ש״ך, מ״ר,
+      ח״ן; Status REMEZ im Glossar), bleibt die hebräische Buchstabengruppe im
+      <en> sichtbar, gefolgt von Zahlwert bzw. Umschrift: "the letters ש״ך (320)",
+      "the letters מ״ר (mar)".
+    - Gottesnamen als Buchstabengegenstand (הוי״ה, אהי״ה, אדנ״י, Milui-Formen,
+      die Namen ע״ב, ס״ג, מ״ה, ב״ן) bleiben hebräisch sichtbar und werden
+      beschrieben ("the Name Havayah", "the Name AB (72)"); keine lateinische
+      Umschrift des Tetragrammatons.
+    - "גי׳ / בגימטריא" → "has the numerical value of"; "ר״ת" → "the initial
+      letters of"; "ס״ת" → "the final letters of"; "עם הכולל" → "with the
+      kolel (adding one for the word as a whole)"; "מילוי" → "spelled out
+      (milui)".
+
+35. Zahlenwerte als Ziffern; nachrechnen; einen abweichenden Wert des Urtexts
+    nicht stillschweigend korrigieren, sondern melden.
+
+======================================================================
+GOTTESNAMEN · ZWINGENDE REGEL
+======================================================================
+
+36. Das Tetragrammaton wird niemals ausgeschrieben oder transliteriert.
+    יהוה, ה׳, השם, השי״ת und göttliches אדני → HaShem.
+
+37. Verboten im Englischen: YHWH, Yahweh, Jehovah, Adonai.
+
+38. אלהים / אלקים für den einen G-d: G-d bzw. Elohim, wenn als Name erforderlich
+    (in der Gematria: "the Name Elohim (86)"). "God" ohne Bindestrich wird für
+    den einen G-d vermieden.
+
+======================================================================
+QUELLENANGABEN
+======================================================================
+
+39. Quellen vollständig und einheitlich, ohne "Bible:" oder "Tanach:":
+    Tanach (Genesis 1:26; Isaiah 42:5; Psalms 19:8); Talmud (Shabbat 31a;
+    Yerushalmi Pe'ah 1:1); Mishnah (Mishnah Avot 2:1); Midrash (Bereshit Rabbah
+    1:1; Tanchuma, Noach 3; Yalkut Shimoni, Bereshit 1); Zohar mit Parascha
+    (Zohar, Bereshit; Tikkunei Zohar 21); Kitvei HaArizal (Etz Chayim, Sha'ar
+    …; Sha'ar HaKavanot, …); דף ט׳ ע״א → folio 9a. Zitatketten vollständig in
+    der Reihenfolge des Originals; Zitate bleiben als Zitate erkennbar ("He
+    writes as follows: …", "end of quotation").
+
+40. Verweise des Autors auf eigene Werke (Ben Yehoyada, Ben Ish Chai, Od Yosef
+    Chai, Rav Pe’alim, Benayahu u. a.) werden mit Titel und Stelle wie gedruckt
+    wiedergegeben; Verweise wie "לעיל", "שם", "הנז׳" bleiben unbestimmt; keine
+    Fundstelle erfinden oder ergänzen.
+
+======================================================================
+STIL UND TAGS
+======================================================================
+
+41. Präzise, würdig, klar; nicht salopp, nicht modernisierend, nicht
+    christlich-theologisch umgedeutet. Natürliches Buchenglisch; die
+    Argumentationsschritte (ויש להקשות … ; ונראה … ; ומעתה) bleiben als solche
+    erkennbar ("One may ask … It appears …").
+
+42. Zulässige Tags in <en>: <b>, <i>, <small>, <sup>; <br> nur, wo das
+    Hebräische <br> hat (in der Quelle kommt <br> nicht vor). Nicht zulässig:
+    <fn>, <lemma>, Markdown, eigene Tags.
+
+======================================================================
+GLOSSAR FORTSCHREIBEN
+======================================================================
+
+43. Jedes im übersetzten Bereich vorkommende Kürzel mit status NEU·AE, dessen
+    Bedeutung im Kontext sicher belegt ist, und jede erstmals festgelegte
+    englische Wiedergabe eines DRASCHA-Kürzels wird in
+    uebersetzung/glossar_geklaert.json eingetragen ("he", "en", "status":
+    GEKLAERT / KONTEXT / SHEM / OFFEN, "beleg": Segment-ID + Begründung);
+    ae_glossar.py übernimmt es beim nächsten Lauf vor allen anderen Quellen.
+    Ebenso neue kabbalistische Begriffe: Vorschlag mit Beleg für
+    glossar_kabbala.json.
+
+44. Die gemeinsame glossary_he.json (Ben Jehojada) wird nicht verändert; die
+    Übernahme entscheidet die Projektleitung (Arbeitsanleitung 1.5, Schritt 5).
+
+======================================================================
+ABSCHLUSSPRÜFUNG UND AUSGABE
+======================================================================
+
+45. python3 ae_validate.py --in <Ausgabe>_EN_FERTIG.txt --gegen <Ausgangsmaster> --json pruefung.json
+    Ergebnis: 0 FEHLER (IDs, n, Reihenfolge, <he>, <he_title>, vorgegebene
+    <en_title>, alle <en> gefüllt, nur b/i/small/sup/br, keine verbotenen
+    Gottesnamen, kein "Bible:"/"Tanach:", kein Absatz mit "[Zahl"). Jede
+    PRUEFEN-Zeile wird angesehen (u. a. Lemma nicht fett, Längenverhältnis,
+    NEU-Kürzel).
+
+46. Ausgegeben wird die vollständig gefüllte Datei mit dem Zusatz _EN_FERTIG.txt
+    (oder die Einträge im Speicher uebersetzung/<gruppe>/ für ae_uebersetzung.py),
+    dazu glossar_geklaert.json und ein Prüfbericht mit allen Prüffällen
+    (Segment-ID).
+
+47. Keine InDesign-Datei erstellen, bevor der geprüfte Master freigegeben ist.
+
+======================================================================
+RECHTLICHER HINWEIS
+======================================================================
+
+48. Der hebräische Text stammt aus "Aderet Eliyahu (Rabbi Yosef Chaim) – he –
+    Aderet Eliyahu, Livorno 1864" (Sefaria, nach dem Exemplar der National
+    Library of Israel, NNL_ALEPH001933731) und ist gemeinfrei (Public Domain;
+    source/LIZENZ_UND_NACHWEIS.md).
+
+49. Die Lizenz der englischen Übersetzung legt die Projektleitung fest; aus
+    dem gemeinfreien Ausgangstext folgt keine Share-Alike-Pflicht.
+
+50. Keine fremde Übersetzung übernehmen. Die "Sefaria Community Translation"
+    (CC0, nur drei Absätze zu Korach, source/) dient höchstens als Vergleich.
+
+======================================================================
+VERBINDLICHER STAND
+======================================================================
+
+Buchmanager:           Aderet_Eliyahu_Bilingual_Book_Manager_v1_0_0.jsx
+Kolumnentitel:         Aderet_Eliyahu_Running_Header_Manager_v1_0_0.jsx
+Inhaltsverzeichnis:    Aderet_Eliyahu_Inhaltsverzeichnis_v1_0_0.jsx
+Pipeline:              Aderet_Eliyahu (Stand 19.12.2026)
+Übersetzungsanweisung: Fassung 1.0 · 19.12.2026
+
+ENDE · FASSUNG 1.0
