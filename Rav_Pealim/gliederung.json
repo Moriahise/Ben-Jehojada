@@ -1,0 +1,41 @@
+{
+ "_hinweis": "Gliederung der Ausgabe Rav Pe’alim nach Abteilungen ueber alle vier Teile (Projektentscheidung 07.11.2026). Jede Reihe beginnt einen neuen Band; innerhalb einer Reihe teilt rp_bandplan.py gleichmaessig zwischen Simanim. Pilot: Sod Yesharim (64 Simanim aus den vier Teilen, durchnummeriert 1–64). Titel der Simanim erzeugt rp_common.abschnitt_titel(); <en_title> ist damit schon im Master gefuellt.",
+ "teile": {
+  "Volume I": {"nr": 1, "he": "חלק א׳", "kurz_he": "ח״א", "en": "Part I"},
+  "Volume II": {"nr": 2, "he": "חלק ב׳", "kurz_he": "ח״ב", "en": "Part II"},
+  "Volume III": {"nr": 3, "he": "חלק ג׳", "kurz_he": "ח״ג", "en": "Part III"},
+  "Volume IV": {"nr": 4, "he": "חלק ד׳", "kurz_he": "ח״ד", "en": "Part IV"}
+ },
+ "abteilungen": {
+  "Orach Chayim": {"key": "OC", "he": "אורח חיים", "kurz_he": "או״ח", "en": "Orach Chayim", "kuerzel": ["או\"ח", "אורח חיים", "חאו\"ח", "באו\"ח", "בחאו\"ח", "באורח חיים", "א\"ח", "בא\"ח"]},
+  "Yoreh Deah": {"key": "YD", "he": "יורה דעה", "kurz_he": "יו״ד", "en": "Yoreh Deah", "kuerzel": ["יו\"ד", "יורה דעה", "חיו\"ד", "ביו\"ד", "בחיו\"ד", "ביורה דעה"]},
+  "Even HaEzer": {"key": "EH", "he": "אבן העזר", "kurz_he": "אה״ע", "en": "Even HaEzer", "kuerzel": ["אה\"ע", "אבן העזר", "חאה\"ע", "באה\"ע", "בחאה\"ע", "באבן העזר", "אבה\"ע", "באבה\"ע"]},
+  "Choshen Mishpat": {"key": "CM", "he": "חושן משפט", "kurz_he": "חו״מ", "en": "Choshen Mishpat", "kuerzel": ["חו\"מ", "חושן משפט", "חשן משפט", "חחו\"מ", "בחו\"מ", "בחחו\"מ", "בחושן משפט"]},
+  "Sod Yesharim": {"key": "SY", "he": "סוד ישרים", "kurz_he": "סו״י", "en": "Sod Yesharim", "kuerzel": ["סוד ישרים", "בסוד ישרים", "קונטרס סוד ישרים", "בקונטרס סוד ישרים"]}
+ },
+ "reihen": [
+  {"key": "SY", "abteilung": "Sod Yesharim", "durchnummerieren": true, "pilot": true,
+   "beschreibung": "Pilotband: die 64 kabbalistischen Responsen aus den Anhaengen der vier Teile, durchnummeriert 1–64 (Konkordanz zur Zaehlung des Drucks)."},
+  {"key": "OC", "abteilung": "Orach Chayim",
+   "beschreibung": "Orach Chayim aus den vier Teilen (185 Simanim); vorn die Hakdamot und die Petichah, am Ende der Kuntres Beit Tefillah (Teil III).",
+   "vorspann": [
+    {"quelle": "Volume I, Introduction", "he": "הקדמת המחבר · חלק א׳", "en": "Author’s Introduction · Part I", "he_kurz": "הקדמת המחבר ח״א", "en_kurz": "Introduction, Part I", "gruppe": "VOR", "gruppe_he": "הקדמות", "gruppe_en": "Introductions"},
+    {"quelle": "Volume I, Preface", "he": "פתיחת הספר · חלק א׳", "en": "Opening of the Book · Part I", "he_kurz": "פתיחת הספר", "en_kurz": "Opening of the Book", "gruppe": "VOR", "gruppe_he": "הקדמות", "gruppe_en": "Introductions"},
+    {"quelle": "Volume II, Introduction", "he": "הקדמת המחבר · חלק ב׳", "en": "Author’s Introduction · Part II", "he_kurz": "הקדמת המחבר ח״ב", "en_kurz": "Introduction, Part II", "gruppe": "VOR", "gruppe_he": "הקדמות", "gruppe_en": "Introductions"},
+    {"quelle": "Volume III, Introduction", "he": "הקדמת המחבר · חלק ג׳", "en": "Author’s Introduction · Part III", "he_kurz": "הקדמת המחבר ח״ג", "en_kurz": "Introduction, Part III", "gruppe": "VOR", "gruppe_he": "הקדמות", "gruppe_en": "Introductions"}
+   ],
+   "anhang": [
+    {"quelle": "Volume III, Kuntres Beit Tefillah", "he": "קונטרס בית תפלה", "en": "Kuntres Beit Tefillah", "he_kurz": "קונטרס בית תפלה", "en_kurz": "Kuntres Beit Tefillah", "gruppe": "BT", "gruppe_he": "קונטרס בית תפלה (חלק ג׳)", "gruppe_en": "Kuntres Beit Tefillah (Part III)"}
+   ]},
+  {"key": "YD", "abteilung": "Yoreh Deah", "beschreibung": "Yoreh Deah aus den vier Teilen (169 Simanim)."},
+  {"key": "EH", "abteilung": "Even HaEzer", "beschreibung": "Even HaEzer aus den vier Teilen (72 Simanim)."},
+  {"key": "CM", "abteilung": "Choshen Mishpat", "beschreibung": "Choshen Mishpat aus Teil II–IV (31 Simanim)."}
+ ],
+ "auslassen": [
+  {"bereich": "Index", "grund": "Mafteachot des Drucks (je Teil eine Liste je Abteilung mit der Inhaltsangabe jeder Frage). Im Band ersetzt durch das neue Inhaltsverzeichnis (indesign/Rav_Pealim_Inhaltsverzeichnis_v1_0_0.jsx); die Inhaltsangaben stehen je Siman in out/konkordanz/Rav_Pealim_Konkordanz.tsv."}
+ ],
+ "erwartet": {
+  "_hinweis": "Projektvorgabe 07.11.2026; rp_struktur.py prueft die Zaehlung der Quelle dagegen (nicht leere Simanim).",
+  "Orach Chayim": 185, "Yoreh Deah": 169, "Even HaEzer": 72, "Choshen Mishpat": 31, "Sod Yesharim": 64
+ }
+}

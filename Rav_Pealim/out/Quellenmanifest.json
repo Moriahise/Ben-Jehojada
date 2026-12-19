@@ -1,0 +1,293 @@
+{
+ "repository": "Moriahise/Ben-Jehojada",
+ "basis_commit": "7c0230fb2f8a01b2aeeacb99c6451a22556af6ee",
+ "erzeugt": "2026-12-19",
+ "werk": "Rav Pe’alim",
+ "werk_he": "שו״ת רב פעלים",
+ "sefaria_url": "https://www.sefaria.org/download/version/Responsa%20Rav%20Pealim%20-%20he%20-%20Rav%20Pealim%2C%20Jerusalem%201901-1912.json",
+ "lizenz": "Public Domain",
+ "pipeline": "ben-yehoyada-pipeline v3.2.1 (nur by_parse/by_glossary)",
+ "buchmanager": "Ben_Ish_Chai_Bilingual_Book_Manager_v1_0_17 (Format, Dateiform); Ziel 600 / Sperre 800 Seiten, EN-Erweiterung 2.375",
+ "eingaben": [
+  {
+   "datei": "Rav_Pealim/Responsa Rav Pealim - he - Rav Pealim, Jerusalem 1901-1912.json",
+   "git_blob_sha": "5d58bc09253fd5efe20d1bccccb515d682e2ef29",
+   "sha256": "9f93272b88795936ee47b15e449725d2968cdf70b44133a256f8c30a9ae32bbf"
+  },
+  {
+   "datei": "ben-yehoyada-pipeline-v3_2_1_2026-10-05.zip",
+   "git_blob_sha": "2eab4448a8e1e0beec0c9cc2304e6154f06d95f5",
+   "sha256": "47a42c16dc672cb967c1cbf3230b86b239973082e8871e3e54bdb4a1194ba357"
+  },
+  {
+   "datei": "glossary_he.json",
+   "git_blob_sha": "94ea03c0de16e3a4f96c7587b019b2cd1708ae0f",
+   "sha256": "1b6a2a15cf9e18b0cd903e194659132eb7512d327eae94dea91a177039b643ed"
+  },
+  {
+   "datei": "Ben_Ish_Chai_Bilingual_Book_Manager_v1_0_17-Milestone.jsx",
+   "git_blob_sha": "d13275d219777593dbba638cfc9e189af7d55321",
+   "sha256": "a43579952a04d79ae0a40bc1134f0e409fd93fa56433a11dd1abe544f054a869"
+  },
+  {
+   "datei": "Ben_Ish_Chai_Running_Header_Manager_v1_0_3.jsx",
+   "git_blob_sha": "ad3f733fb53b9270d9344a07ce89c6724e011aa8",
+   "sha256": "efd9fb6548406d9d60fcd896bd9a82c375abbc3972f322134e1aa60ac7462651"
+  },
+  {
+   "datei": "Rav_Pealim/gliederung.json",
+   "git_blob_sha": "70bdcf0b601874cbd216e5af2b06b05042384682",
+   "sha256": "b021219df7a1642a9b2b9c6b34e6130f2e6b042a474c1328af7994d6e759dc8f"
+  },
+  {
+   "datei": "Rav_Pealim/glossar_halacha.json",
+   "git_blob_sha": "de7df5941cb2709ce505de354b9523e37d45ba95",
+   "sha256": "a3d4e2ed16e666fed61f3f3c700392389e008307b82a0776073f2dfa6eaf0339"
+  },
+  {
+   "datei": "Rav_Pealim/glossar_kabbala.json",
+   "git_blob_sha": "30da849ccece35a467dee4b6753d0e3b85d2b7a5",
+   "sha256": "a5289d9a981b1856c46d0d4b5788b8d3a33d4628b53b3218f4722518f921dd3d"
+  },
+  {
+   "datei": "Rav_Pealim/werke_zitiert.json",
+   "git_blob_sha": "a1f8e80569c251ee91e5e929507a66f9ece21467",
+   "sha256": "2e9a4622e065f4cf0a3b7f4e5e4c509c841ceab940f900613b674eb2a48f216a"
+  },
+  {
+   "datei": "Rav_Pealim/glossar_regeln.json",
+   "git_blob_sha": "1d155bf86586276065da926ada98ad43a4661585",
+   "sha256": "3abfcd42586c0ef0c42557d26fd648c658915c9a5fcfa17add8aca9c10e247d1"
+  },
+  {
+   "datei": "Rav_Pealim/glossar_geklaert.json",
+   "git_blob_sha": "3e68ba5ab5d83f8c56d64743c60c51d55a65e031",
+   "sha256": "bf2c70ef47a7374622b835d0f18b868956fdc20219179e487c6e759d29091966"
+  },
+  {
+   "datei": "Rav_Pealim/indesign/rh_abschnitte_bausteine.js",
+   "git_blob_sha": "5afdb43aac1956b6814bb9d0f31841764c2649a7",
+   "sha256": "aacd1647fed46f178936cc46e5fbde84790e39c4d0583dc9d96bbce085e7a8f9"
+  },
+  {
+   "datei": "Rav_Pealim/indesign/vorlage_Inhaltsverzeichnis.jsx",
+   "git_blob_sha": "6bcd71167905f34f7a9bc99c3a36c4e62bdbfb45",
+   "sha256": "3f7959e443f40f2465de55009d7c53524901dc7628db2b236d1239765b7bc20e"
+  },
+  {
+   "datei": "Ben_Yehoyada_Arbeitsanleitung_AKTUELL_Fassung1.5_20261005.txt",
+   "git_blob_sha": "e9f9b020e15c4b9d065bec795a58a686bb17ed08",
+   "sha256": "b1e4fdea8ad4b49c922dd53b5e96d20f118cb6133aa96d80cd3d4305aee7ff5b"
+  },
+  {
+   "datei": "Ben_Yehoyada_VERBINDLICHE_Uebersetzungsanweisung_EN_Fassung1.3_20260924.txt",
+   "git_blob_sha": "dee7ed31b94042495080ced1500673b7881d06eb",
+   "sha256": "f09b6474c6d93d034e39e42bcb309c0dee5599a613f2c0d9bf1173f354b01289"
+  },
+  {
+   "datei": "Rav_Pealim/Rav_Pealim_VERBINDLICHE_Uebersetzungsanweisung_EN_Fassung1.0_20261107.txt",
+   "git_blob_sha": "cb7cd5729c4a88d1a2f52fa451fbf7e5729b5fe3",
+   "sha256": "44bbf0edad0a47b7d411ce7fa24b43bfc7392097c3771d2050e5e9b001b2b205"
+  }
+ ],
+ "struktur": {
+  "abschnitte": 526,
+  "segmente": 5907,
+  "simanim": {
+   "Orach Chayim": 185,
+   "Yoreh Deah": 169,
+   "Even HaEzer": 72,
+   "Sod Yesharim": 64,
+   "Choshen Mishpat": 31
+  },
+  "leer": [
+   "Volume IV, Orach Chayim 36",
+   "Volume IV, Orach Chayim 37",
+   "Volume IV, Orach Chayim 38"
+  ],
+  "mafteach_zugeordnet": 487,
+  "mafteach_hinweise": 10,
+  "fehler": 0
+ },
+ "band": {
+  "baende": 10,
+  "seiten": [
+   578,
+   527,
+   507,
+   526,
+   492,
+   492,
+   492,
+   546,
+   540,
+   386
+  ],
+  "seiten_gesamt": 5086,
+  "seiten_bei_1_95": [
+   477,
+   435,
+   419,
+   434,
+   406,
+   406,
+   406,
+   451,
+   446,
+   319
+  ],
+  "segmente": 5907,
+  "he_zeichen": 4179080,
+  "master": [
+   {
+    "datei": "Rav_Pealim_Band_01_BILINGUAL.txt",
+    "sha256": "b04033c67fbcf2bae5c0413aa98dfe7244c69890233a1e3f9d3da6b57acddefd"
+   },
+   {
+    "datei": "Rav_Pealim_Band_02_BILINGUAL.txt",
+    "sha256": "d0aa40062ef7f71329f284b11054e469135a1285bba1b0a2123b56d598179b72"
+   },
+   {
+    "datei": "Rav_Pealim_Band_03_BILINGUAL.txt",
+    "sha256": "64dfafb8a33dd445845c716dc10b4aab94dadd9bcea1cdbc27bba6790e91451f"
+   },
+   {
+    "datei": "Rav_Pealim_Band_04_BILINGUAL.txt",
+    "sha256": "7c5934753dbf9f524240410f53e60860660a00218d2795e56bc7899786eadd30"
+   },
+   {
+    "datei": "Rav_Pealim_Band_05_BILINGUAL.txt",
+    "sha256": "6a03e9700cfda1ec121cf06412a4f2aab8b807f2cfa36ecf87e0ef653a2e14ff"
+   },
+   {
+    "datei": "Rav_Pealim_Band_06_BILINGUAL.txt",
+    "sha256": "7b18895c27d0849223ef7cedaa7b47b7c5c1c5e4efefec79b3ad0a7c69250fd2"
+   },
+   {
+    "datei": "Rav_Pealim_Band_07_BILINGUAL.txt",
+    "sha256": "eef49d93a4964995b53c9ad6c7660dd44b5e10708ced3c6d775e53551967691e"
+   },
+   {
+    "datei": "Rav_Pealim_Band_08_BILINGUAL.txt",
+    "sha256": "ea3614360f68c1f8d1b172358894301a5539116660f60e6e145f61b6257066c9"
+   },
+   {
+    "datei": "Rav_Pealim_Band_09_BILINGUAL.txt",
+    "sha256": "abb256f294d0320f42c3d9be88fa76b43ffcaf5895baad44adbf6a4a628a094a"
+   },
+   {
+    "datei": "Rav_Pealim_Band_10_BILINGUAL.txt",
+    "sha256": "a68ae542235170284687253dc66269fd281b67f042472305e82e640f9ff4e96a"
+   }
+  ]
+ },
+ "konkordanz": {
+  "zeilen": 526,
+  "querverweise": {
+   "OHNE_SIMAN": 17,
+   "ANGENOMMEN": 11,
+   "AUFGELOEST": 13,
+   "OHNE_TEIL": 1
+  }
+ },
+ "glossar": {
+  "treffer": 88838,
+  "aufgeloest": 68079,
+  "verschieden": 4519,
+  "neu": 2600,
+  "treffer_sy": 9583,
+  "neu_sy": 1755,
+  "glossar_eintraege": 315,
+  "glossar_sha256": "1b6a2a15cf9e18b0cd903e194659132eb7512d327eae94dea91a177039b643ed",
+  "kabbala_begriffe": 62,
+  "kabbala_treffer_sy": 4611
+ },
+ "werke": {
+  "werke": 53,
+  "zitiert": 51,
+  "treffer": 13186,
+  "zitatketten": {
+   "SY": 40,
+   "OC": 242,
+   "YD": 242,
+   "EH": 147,
+   "CM": 68
+  }
+ },
+ "abnahme": [
+  {
+   "datei": "Rav_Pealim_Band_01_BILINGUAL.txt",
+   "fehler": 0,
+   "pruefen": 0
+  },
+  {
+   "datei": "Rav_Pealim_Band_02_BILINGUAL.txt",
+   "fehler": 0,
+   "pruefen": 0
+  },
+  {
+   "datei": "Rav_Pealim_Band_03_BILINGUAL.txt",
+   "fehler": 0,
+   "pruefen": 0
+  },
+  {
+   "datei": "Rav_Pealim_Band_04_BILINGUAL.txt",
+   "fehler": 0,
+   "pruefen": 0
+  },
+  {
+   "datei": "Rav_Pealim_Band_05_BILINGUAL.txt",
+   "fehler": 0,
+   "pruefen": 0
+  },
+  {
+   "datei": "Rav_Pealim_Band_06_BILINGUAL.txt",
+   "fehler": 0,
+   "pruefen": 0
+  },
+  {
+   "datei": "Rav_Pealim_Band_07_BILINGUAL.txt",
+   "fehler": 0,
+   "pruefen": 0
+  },
+  {
+   "datei": "Rav_Pealim_Band_08_BILINGUAL.txt",
+   "fehler": 0,
+   "pruefen": 0
+  },
+  {
+   "datei": "Rav_Pealim_Band_09_BILINGUAL.txt",
+   "fehler": 0,
+   "pruefen": 0
+  },
+  {
+   "datei": "Rav_Pealim_Band_10_BILINGUAL.txt",
+   "fehler": 0,
+   "pruefen": 0
+  }
+ ],
+ "uebersetzung": [],
+ "indesign": [
+  {
+   "datei": "indesign/Rav_Pealim_Bilingual_Book_Manager_v1_0_0.jsx",
+   "sha256": "5964166d4ebf4866d8f4c9ddb7984afac909434c06d4b860a50c93fd250cd277",
+   "reproduzierbar": true,
+   "quelle": "Ben_Ish_Chai_Bilingual_Book_Manager_v1_0_17-Milestone.jsx",
+   "quelle_sha256": "a43579952a04d79ae0a40bc1134f0e409fd93fa56433a11dd1abe544f054a869"
+  },
+  {
+   "datei": "indesign/Rav_Pealim_Running_Header_Manager_v1_0_0.jsx",
+   "sha256": "9ab24579c9dec96f465f696d1b6af0a307cdffbb487a29a0561bc5163fc1d11b",
+   "reproduzierbar": true,
+   "quelle": "Ben_Ish_Chai_Running_Header_Manager_v1_0_3.jsx",
+   "quelle_sha256": "efd9fb6548406d9d60fcd896bd9a82c375abbc3972f322134e1aa60ac7462651"
+  },
+  {
+   "datei": "indesign/Rav_Pealim_Inhaltsverzeichnis_v1_0_0.jsx",
+   "sha256": "2f24b8fcf64faf9b331f146b860e48d4d5369d6c2ca1b199165a28fd6a4d0f99",
+   "reproduzierbar": true,
+   "quelle": "vorlage_Inhaltsverzeichnis.jsx",
+   "quelle_sha256": "3f7959e443f40f2465de55009d7c53524901dc7628db2b236d1239765b7bc20e"
+  }
+ ]
+}

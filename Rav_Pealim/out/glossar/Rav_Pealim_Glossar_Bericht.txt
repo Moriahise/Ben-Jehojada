@@ -1,0 +1,115 @@
+RAV PE’ALIM · GLOSSAR (BASIS: BEN JEHOJADA + RP-HALACHA + KABBALA + LESHON CHAKHAMIM)
+
+Glossar: glossary_he.json · 315 Eintraege · sha256 1b6a2a15cf9e18b0cd903e194659132eb7512d327eae94dea91a177039b643ed
+Pipeline: ben-yehoyada-pipeline v3.2.1 (by_parse.find_abbrs, by_glossary.Glossary)
+Ergaenzungen: glossar_halacha.json (79 Kuerzel) · glossar_kabbala.json (17 Kuerzel, 62 Begriffe) · LC: 36 SHEM-Formen, 59 geklaerte Kuerzel
+
+Kuerzel (Gershajim) gesamt: 88838 Treffer · 4519 verschiedene
+aufgeloest (BY, RP, Kabbala, LC, Kontext): 68079 Treffer = 76.6 %
+nach Mechanismus: UEBERNOMMEN 37228, NEU·RP 13532, ABGELEITET 13089, RP 10933, STELLENZAHL 6427, KONTEXT 3979, KABBALA 1395, GEKLAERT·LC 1104, SHEM 800, ZAHLWERT 351
+Sod Yesharim (Pilot): 9583 Treffer, davon offen (NEU·RP) 1755
+
+NEUE KUERZEL (NEU·RP), haeufigste 60 (Treffer offen · Reihen · erste Stelle):
+    843  ג"כ          CM 53 EH 146 OC 286 SY 77 YD 281 Volume I, Sod Yesharim 1:11
+    283  ביו"ט        CM 3 OC 239 SY 22 YD 19          Volume I, Sod Yesharim 6:1
+    240  יו"ט         CM 3 EH 15 OC 123 SY 59 YD 40    Volume I, Sod Yesharim 3:17
+    175  י"ח          CM 7 EH 24 OC 137 SY 21 YD 63    Volume I, Sod Yesharim 3:14
+    157  י"ב          CM 10 EH 61 OC 106 SY 47 YD 131  Volume I, Sod Yesharim 3:1
+    119  חק"ל         CM 21 EH 26 OC 24 SY 1 YD 47     Volume I, Sod Yesharim 3:17
+    115  יכב"ץ        CM 8 EH 90 OC 12 SY 2 YD 3       Volume I, Sod Yesharim 14:8
+    113  ח"ס          CM 2 EH 28 OC 32 YD 51           Volume I, Orach Chayim 30:9
+    112  מהר"א        CM 11 EH 21 OC 37 SY 14 YD 29    Volume I, Sod Yesharim 3:11
+     92  ויו"ט        OC 61 SY 25 YD 6                 Volume I, Sod Yesharim 4:7
+     92  וכנז"ל       CM 7 EH 27 OC 25 SY 4 YD 29      Volume I, Sod Yesharim 8:3
+     89  ביוה"כ       CM 2 OC 62 SY 10 YD 15           Volume I, Sod Yesharim 12:25
+     85  יוה"כ        OC 52 SY 14 YD 19                Volume I, Sod Yesharim 1:5
+     84  מ"ע          CM 14 OC 40 SY 18 YD 12          Volume I, Sod Yesharim 3:1
+     83  הגה"ט        CM 19 EH 43 OC 3 SY 1 YD 17      Volume II, Sod Yesharim 1:11
+     70  דו"ח         EH 70                            Volume I, Even HaEzer 3:12
+     69  ר"ז          CM 2 EH 5 OC 55 YD 18            Volume I, Orach Chayim 4:3
+     66  מש"ל         CM 11 EH 23 OC 17 YD 15          Volume I, Orach Chayim 4:6
+     66  פב"פ         EH 41 OC 5 SY 20                 Volume I, Sod Yesharim 5:33
+     64  ואח"ך        CM 3 EH 32 OC 5 SY 14 YD 10      Volume III, Sod Yesharim 10:9
+     62  י"ד          CM 18 EH 40 OC 72 SY 21 YD 72    Volume I, Sod Yesharim 8:5
+     61  אח"ך         CM 11 EH 21 OC 12 SY 10 YD 7     Volume IV, Sod Yesharim 2:3
+     59  מהריט"א      CM 8 EH 25 OC 10 SY 6 YD 10      Volume I, Sod Yesharim 3:17
+     54  ס"ב          CM 8 EH 23 OC 19 SY 3 YD 37      Volume II, Sod Yesharim 1:7
+     52  וסו"ד        CM 6 EH 13 OC 16 SY 1 YD 16      Volume II, Sod Yesharim 1:25
+     51  בפ"נ         EH 51                            Volume II, Even HaEzer 19:10
+     51  ובפ"נ        EH 51                            Volume II, Even HaEzer 19:10
+     51  ט"ל          CM 2 EH 26 OC 5 SY 4 YD 14       Volume I, Sod Yesharim 14:5
+     50  בהג"ה        CM 8 EH 15 OC 12 SY 1 YD 14      Volume IV, Sod Yesharim 9:1
+     48  בקב"ע        EH 48                            Volume I, Even HaEzer 10:5
+     48  תולמ"ה       OC 48                            Volume I, Orach Chayim 34:3
+     47  בע"ח         CM 19 EH 8 OC 2 SY 6 YD 12       Volume II, Sod Yesharim 6:3
+     47  כנז"ל        CM 4 EH 7 OC 12 SY 13 YD 11      Volume I, Sod Yesharim 3:5
+     47  סק"ב         CM 2 EH 9 OC 18 YD 18            Volume I, Preface 12
+     46  בזוה"ק       CM 1 EH 1 OC 6 SY 33 YD 5        Volume I, Sod Yesharim 5:18
+     46  י"ג          CM 6 EH 36 OC 66 SY 34 YD 52     Volume I, Sod Yesharim 3:1
+     45  בי"ב         CM 16 SY 8 YD 21                 Volume I, Sod Yesharim 13:3
+     42  סק"א         CM 3 EH 7 OC 22 YD 10            Volume I, Orach Chayim 4:2
+     42  רוה"ק        OC 13 SY 23 YD 6                 Volume I, Sod Yesharim 3:10
+     41  השפ"ד        YD 41                            Volume I, Yoreh Deah 9:39
+     41  תש"ר         OC 34 SY 7                       Volume I, Sod Yesharim 10:5
+     39  זא"ז         CM 4 EH 11 OC 13 SY 6 YD 5       Volume I, Sod Yesharim 12:1
+     39  סק"ה         EH 7 OC 9 SY 2 YD 21             Volume II, Sod Yesharim 1:29
+     38  התשב"ץ       CM 1 EH 14 OC 2 YD 21            Volume II, Orach Chayim 21:10
+     38  ט"ו          CM 10 EH 35 OC 72 SY 15 YD 53    Volume I, Sod Yesharim 5:9
+     38  פ"ב          CM 3 EH 24 OC 11 SY 15 YD 19     Volume I, Sod Yesharim 5:24
+     37  מוה"ר        EH 5 OC 1 SY 14 YD 17            Volume I, Sod Yesharim 4:7
+     37  נ"כ          OC 37                            Volume III, Orach Chayim 4:8
+     36  בחוה"מ       EH 3 OC 32 YD 1                  Volume I, Orach Chayim 32:1
+     36  דאל"כ        CM 2 EH 7 OC 12 YD 15            Volume I, Orach Chayim 8:6
+     36  הלק"ט        CM 8 EH 5 OC 18 YD 5             Volume I, Orach Chayim 4:11
+     36  ש"מ          CM 1 EH 8 OC 17 SY 3 YD 16       Volume I, Sod Yesharim 5:20
+     35  אע"ה         CM 2 OC 12 SY 18 YD 3            Volume II, Sod Yesharim 2:8
+     35  ש"ץ          CM 3 EH 3 OC 31 SY 1 YD 4        Volume III, Sod Yesharim 7:7
+     34  אי"ן         SY 34                            Volume IV, Sod Yesharim 1:2
+     34  בפה"ע        OC 34                            Volume II, Orach Chayim 27:1
+     34  מהרח"ף       CM 1 EH 9 OC 4 YD 20             Volume II, Orach Chayim 2:12
+     34  מעל"ע        OC 6 YD 28                       Volume II, Orach Chayim 38:6
+     33  גו"ר         CM 5 EH 10 OC 5 YD 13            Volume II, Orach Chayim 51:2
+     33  סק"ז         CM 4 EH 7 OC 12 YD 10            Volume I, Orach Chayim 25:13
+  … insgesamt 2600 neue Formen; vollstaendig in Rav_Pealim_Glossar_NEU.json
+
+KABBALISTISCHE BEGRIFFE IN SOD YESHARIM (glossar_kabbala.json, Umschrift nach Regel 30; * = auch Allgemeinsprache):
+    328   Zeir Anpin                                   זעיר אנפין / ז"א
+    300 * neshamah                                     נשמה / נשמות
+    254 * kavvanah / kavvanot                          כונה / כונות / כוונה / כוונות / הכונות
+    248 * tikkun / tikkunim                            תיקון / תיקונים / תקון
+    229   partzuf / partzufim                          פרצוף / פרצופים / פרצופי
+    202   Sefirah / Sefirot                            ספירה / ספירות / הספירות / ספירת
+    190   mochin                                       מוחין / המוחין
+    167   Atzilut                                      אצילות / האצילות / דאצילות
+    162   Ein Sof                                      אין סוף / א"ס / אין-סוף
+    146   zivvug (union)                               זווג / זיווג / הזווג / זווגים
+    123 * Malkhut                                      מלכות
+    123 * nefesh                                       נפש
+    119   the Name AB (72)                             ע"ב
+    104   Nukva                                        נוקבא / נוקבה
+    104   the four-letter Name (Havayah) – Hebrew form הוי"ה / הויה / הויות
+     90 * birur / birurim (sifting)                    בירור / בירורים / הבירורים / ברור
+     78   mayin nukvin                                 מיין נוקבין / מ"ן
+     78   he'arah (illumination)                       הארה / הארת / הארות
+     77   Atik Yomin                                   עתיק יומין / עתיק
+     74 * ibbur (impregnation of a soul)               עיבור / עבור
+     72 * Imma                                         אמא / אימא
+     68   Adam Kadmon                                  אדם קדמון / א"ק
+     67 * Da'at                                        דעת
+     63 * Chokhmah                                     חכמה / חו"ב
+     63 * kelim (vessels)                              כלים / הכלים
+     63   yichud / yichudim                            יחוד / יחודים / היחודים / ייחוד
+     61 * Keter                                        כתר
+     55 * ruach                                        רוח
+     54 * Abba                                         אבא
+     52 * Asiyah                                       עשיה / עשייה / דעשיה
+     51 * Beriah                                       בריאה / דבריאה
+     49 * Tiferet                                      תפארת
+     48 * shefa (bounty)                               שפע / השפע
+     41   kelipah / kelipot                            קליפה / קליפות / הקליפות
+     40 * gadlut                                       גדלות / הגדלות
+     40 * chayah                                       חיה
+     38 * Binah                                        בינה
+     38   or makif (surrounding light)                 אור מקיף / אורות מקיפים / מקיף
+     37 * Chesed                                       חסד
+     36 * Yetzirah                                     יצירה / דיצירה

@@ -1,0 +1,28 @@
+PROMPT · ÜBERSETZUNG RAV PE’ALIM (Stand 19.12.2026)
+=====================================================================
+Pilot: [NR] = 01, [REIHE] = sy (Sod Yesharim, 64 Simanim). Danach Orach Chayim
+(Bände 02–04, [REIHE] = oc), Yoreh Deah (05–07, yd), Even HaEzer (08–09, eh),
+Choshen Mishpat (10, cm). Band und Reihe stehen in der Kopfzeile <book … volume="…" reihe="…">.
+Ablauf und Bände: Rav_Pealim_Arbeitsplan.html.
+
+--- Prompt ------------------------------------------------------------
+
+Arbeite im Workmodus im Repository https://github.com/Moriahise/Ben-Jehojada im Projektordner Rav_Pealim. Übersetze die vollständige Datei out/band/Rav_Pealim_Band_[NR]_BILINGUAL.txt nach den verbindlichen Anleitungen Rav_Pealim_VERBINDLICHE_Uebersetzungsanweisung_EN_Fassung1.0_20261107.txt (im Projektordner) und Ben_Yehoyada_Arbeitsanleitung_AKTUELL_Fassung1.5_20261005.txt (Repository-Wurzel); wo die Rav-Pe’alim-Anweisung nichts Eigenes regelt, gelten die Stil- und Begriffsregeln von Ben_Yehoyada_VERBINDLICHE_Uebersetzungsanweisung_EN_Fassung1.3_20260924.txt, ergänzend RUNBOOK_Rav_Pealim.md und uebersetzung/KONVENTIONEN.md. Verwende out/glossar/Rav_Pealim_GLOSSAR.tsv und die dazugehörige bestehende Glossar-JSON out/glossar/Rav_Pealim_Glossar_NEU.json, dazu out/glossar/Rav_Pealim_Glossar_Kabbala.tsv (kabbalistische Begriffe), out/werke/Rav_Pealim_Werkverzeichnis.tsv (Werke und Autoritäten der Zitatketten) und out/konkordanz/Rav_Pealim_Querverweise.tsv (Verweise auf Rav Pe’alim mit Ziel in der Ausgabe). Ersetze [NR] und [REIHE] mit den tatsächlichen Angaben des aktuellen Bands; verwende keine Glossardateien eines Ben-Jehojada-Traktats oder eines anderen Werks (die Gottesnamen-Regeln aus Leshon Chakhamim sind in der Spalte status bereits enthalten). Wenn eine benötigte Datei fehlt oder nicht erreichbar ist, benenne sie konkret, bevor du eine unvollständige Ausgabe behauptest.
+
+Fülle ausschließlich die leeren <en>-Felder vollständig und präzise. Lasse alle IDs, Attribute, die Zeilen <book> und <planning>, <he>, <he_title>, die bereits gefüllten <en_title> (Titel der Ausgabe mit Siman-Zählung von Ausgabe und Druck), hebräische Inhalte, Tags, bereits gefüllte englische Felder sowie Reihenfolge und Zahl der Abschnitte und Segmente unverändert. Rav Pe’alim hat kein Kopfband (<band_he>/<band_en>), keine <lemma>- und keine <fn>-Tags; Kürzel werden im Fließtext aufgelöst nach der Spalte status der GLOSSAR.tsv (SHEM = Gottesnamen-/Kavvanot-Kombination, nicht auflösen; KABBALA in Sod Yesharim vor dem BY-Glossar, z. B. ת״ת = Tiferet; KONTEXT = je Stelle entscheiden; NEU·RP nur bei sicher belegtem Kontext, sonst transliterieren und melden). Kein Absatz des Englischen beginnt mit "[" und einer Zahl. Folge den Regeln der Anleitungen für Frage und Antwort (<b>Question.</b> / <b>Response.</b>), Begriffe (Regel 29/30), Gottesnamen (HaShem, G-d; nie YHWH/Yahweh/Jehovah/Adonai; Gottesnamen-Kombinationen hebräisch sichtbar, Regel 34), Quellen und vollständige Zitatketten (Regel 39) sowie Verweise auf Rav Pe’alim (Regel 40, bei Zielen in Sod Yesharim mit der Zählung der Ausgabe in eckigen Klammern). Heikle halachische Sachverhalte vollständig, sachlich und nüchtern (Regel 32).
+
+Ergänze das Glossar um alle im Band tatsächlich vorkommenden, bisher nicht aufgelösten Abkürzungen (status NEU·RP), soweit die Bedeutung im Kontext sicher belegt ist: trage sie in uebersetzung/glossar_geklaert.json ein ("he", "en", "status": GEKLAERT oder KONTEXT, "beleg": Segment-ID + Begründung) und schreibe GLOSSAR.tsv und Glossar_NEU.json konsistent fort, indem du python3 rp_glossar.py ausführst (nicht von Hand bearbeiten). Lege strittige Kürzel als Prüffälle offen (status OFFEN mit Begründung) und erfinde keine Auflösung; neue kabbalistische Begriffe als Vorschlag mit Beleg für glossar_kabbala.json im Bericht. Die Glossar- und JSON-Bearbeitung betrifft getrennte Dateien, die geschützten Felder der BILINGUAL-Datei bleiben unverändert.
+
+Gib die vollständige Banddatei als Rav_Pealim_Band_[NR]_BILINGUAL_EN_FERTIG.txt sowie die aktualisierte uebersetzung/glossar_geklaert.json, TSV, JSON und einen Änderungs-/Prüfbericht zurück. Vergleiche IDs, Attribute, <he>, <he_title> und alle <en_title> gegen den Ausgangsmaster, prüfe, dass alle <en> gefüllt sind, und führe den Validator aus: python3 rp_validate.py --in Rav_Pealim_Band_[NR]_BILINGUAL_EN_FERTIG.txt --gegen out/band/Rav_Pealim_Band_[NR]_BILINGUAL.txt --json pruefung.json (0 FEHLER ist Bedingung; jede PRUEFEN-Zeile ansehen). Melde verbleibende Fehler oder Unsicherheiten einzeln mit Segment-ID. Erstelle keine InDesign-Datei, bevor der geprüfte Master freigegeben ist.
+
+--- Hinweise ----------------------------------------------------------
+
+Größe: Band 01 hat 698 Segmente und rund 476.000 hebräische Zeichen (erwartet etwa 1,13 Mio.
+englische Zeichen). Bei Arbeit in mehreren Sitzungen die Übersetzung als Zeilen
+"@<Ref> = <Englisch>" (Prüffälle "!<Ref> = …") im Speicher uebersetzung/[REIHE]/ ablegen;
+python3 rp_uebersetzung.py liste --band [NR] liefert die nächsten offenen Absätze mit
+Mafteach-Inhaltsangabe und aufgelösten Verweisen, python3 rp_uebersetzung.py bauen führt den
+Speicher zur Datei …_EN_STAND.txt bzw. …_EN_FERTIG.txt zusammen, prüft sie gegen den Master und
+schreibt out/uebersetzung/Rav_Pealim_Uebersetzung_Pruefbericht.md.
+Alternative: Translation_Batches aus Rav_Pealim_Bilingual_Book_Manager_v1_0_0.jsx (Reiter 2,
+12 Segmente / 30.000 Zeichen), Prüfung je Batch mit rp_validate.py --gegen den Master.

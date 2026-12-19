@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rav Pe’alim · Arbeitsplan</title>
+<style>
+  :root {
+    --bg: #fbfaf7; --fg: #1f2328; --muted: #5d636b; --line: #e3e0d8; --card: #ffffff;
+    --accent: #7a4b16; --accent-soft: #f4ebdd; --ok: #1f7a3d; --ok-soft: #e3f3e8;
+    --work: #9a5b00; --work-soft: #fdf0d9; --todo: #5d636b; --todo-soft: #eeede9;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #17181a; --fg: #e8e6e1; --muted: #a3a6ab; --line: #34363a; --card: #1f2023;
+      --accent: #e0a964; --accent-soft: #3a2d1c; --ok: #6fd08f; --ok-soft: #1f3326;
+      --work: #f0b453; --work-soft: #3b2e17; --todo: #a3a6ab; --todo-soft: #2a2b2e;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg);
+         font: 16px/1.55 Georgia, "Times New Roman", serif; }
+  main { max-width: 980px; margin: 0 auto; padding: 32px 16px 64px; }
+  h1 { font-size: 2rem; margin: 0 0 4px; letter-spacing: .01em; }
+  h1 .he { font-weight: normal; color: var(--accent); }
+  .sub { color: var(--muted); margin: 0 0 28px; font-family: system-ui, sans-serif; font-size: .95rem; }
+  h2 { font-size: 1.35rem; margin: 40px 0 12px; padding-bottom: 6px; border-bottom: 2px solid var(--line); }
+  h3 { font-size: 1.08rem; margin: 22px 0 8px; }
+  p, li { max-width: 74ch; }
+  code { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: .86em;
+         background: var(--accent-soft); padding: 1px 5px; border-radius: 4px; overflow-wrap: anywhere; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; margin: 16px 0; }
+  .kpi { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+  .kpi b { display: block; font-size: 1.45rem; font-family: system-ui, sans-serif; }
+  .kpi span { color: var(--muted); font-size: .88rem; font-family: system-ui, sans-serif; }
+  .note { background: var(--accent-soft); border-left: 4px solid var(--accent); padding: 12px 16px; border-radius: 6px; margin: 16px 0; }
+  .note.warn { background: var(--work-soft); border-left-color: var(--work); }
+  ol.steps { counter-reset: s; list-style: none; padding: 0; margin: 0; }
+  ol.steps > li { counter-increment: s; position: relative; padding: 12px 14px 12px 54px; margin: 10px 0;
+                  background: var(--card); border: 1px solid var(--line); border-radius: 10px; max-width: none; }
+  ol.steps > li::before { content: counter(s); position: absolute; left: 14px; top: 12px; width: 28px; height: 28px;
+                          border-radius: 50%; background: var(--accent); color: var(--bg); text-align: center;
+                          font: 600 14px/28px system-ui, sans-serif; }
+  ol.steps > li p { margin: 4px 0; }
+  .phase { font-family: system-ui, sans-serif; font-size: .78rem; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); margin-top: 26px; }
+  .table-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 10px; background: var(--card); }
+  table { border-collapse: collapse; width: 100%; font-size: .93rem; min-width: 640px; }
+  th, td { text-align: left; padding: 9px 11px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { font-family: system-ui, sans-serif; font-size: .8rem; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
+  tr:last-child td { border-bottom: 0; }
+  td.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .badge { display: inline-block; font: 600 .75rem/1 system-ui, sans-serif; padding: 4px 8px; border-radius: 999px; white-space: nowrap; }
+  .ok { background: var(--ok-soft); color: var(--ok); }
+  .work { background: var(--work-soft); color: var(--work); }
+  .todo { background: var(--todo-soft); color: var(--todo); }
+  .band { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; margin: 12px 0; }
+  .band header { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: baseline; }
+  .band header h3 { margin: 0; }
+  .band .meta { color: var(--muted); font-family: system-ui, sans-serif; font-size: .88rem; }
+  .band p { margin: 8px 0 0; }
+  .he { direction: rtl; unicode-bidi: isolate; }
+  footer { margin-top: 48px; color: var(--muted); font-size: .85rem; font-family: system-ui, sans-serif; }
+</style>
+</head>
+<body>
+<main>
+
+<h1>Rav Pe’alim · Arbeitsplan <span class="he">שו״ת רב פעלים</span></h1>
+<p class="sub">Responsen des R. Yosef Chayim von Bagdad (Ben Ish Chai), vier Teile, Jerusalem 1901–1912 · Stand 19.12.2026 · Projektordner <code>Rav_Pealim/</code></p>
+
+<div class="grid">
+  <div class="kpi"><b>10</b><span>Bände in 5 Reihen</span></div>
+  <div class="kpi"><b>526</b><span>Abschnitte (Simanim, Hakdamot, Kuntres)</span></div>
+  <div class="kpi"><b>5.907</b><span>Absätze = Segmente</span></div>
+  <div class="kpi"><b>4,18 Mio.</b><span>hebräische Zeichen (ohne Nikud)</span></div>
+  <div class="kpi"><b>ca. 5.090</b><span>Seiten (A5, zweisprachig)</span></div>
+</div>
+
+<div class="note">
+  <b>Banddateien in Bandfolge:</b> Band 01 (Sod Yesharim) liegt als <code>Rav_Pealim/Rav_Pealim_Band_01_BILINGUAL.txt</code> vor;
+  Band 02 (Orach Chayim 1/3): <code>Rav_Pealim/Rav_Pealim_Band_02_BILINGUAL.txt</code>, 638 Segmente, 51 Abschnitte, 0 Fehler;
+  Band 03 (Orach Chayim 2/3): <code>Rav_Pealim/Rav_Pealim_Band_03_BILINGUAL.txt</code>, 603 Segmente, 63 Abschnitte, 0 Fehler;
+  Band 04 (Orach Chayim 3/3): <code>Rav_Pealim/Rav_Pealim_Band_04_BILINGUAL.txt</code>, 710 Segmente, 76 Abschnitte, 0 Fehler
+  (Reihe Orach Chayim vollständig);
+  Band 05 (Yoreh Deah 1/3): <code>Rav_Pealim/Rav_Pealim_Band_05_BILINGUAL.txt</code>, 512 Segmente, 42 Abschnitte, 0 Fehler;
+  Band 06 (Yoreh Deah 2/3): <code>Rav_Pealim/Rav_Pealim_Band_06_BILINGUAL.txt</code>, 500 Segmente, 63 Abschnitte, 0 Fehler;
+  Band 07 (Yoreh Deah 3/3): <code>Rav_Pealim/Rav_Pealim_Band_07_BILINGUAL.txt</code>, 628 Segmente, 64 Abschnitte, 0 Fehler
+  (Reihe Yoreh Deah vollständig);
+  Band 08 (Even HaEzer 1/2): <code>Rav_Pealim/Rav_Pealim_Band_08_BILINGUAL.txt</code>, 545 Segmente, 34 Abschnitte, 0 Fehler;
+  Band 09 (Even HaEzer 2/2): <code>Rav_Pealim/Rav_Pealim_Band_09_BILINGUAL.txt</code>, 664 Segmente, 38 Abschnitte, 0 Fehler
+  (Reihe Even HaEzer vollständig);
+  <b>Band 10 (Choshen Mishpat) ist am 19.12.2026 erzeugt</b>: <code>Rav_Pealim/Rav_Pealim_Band_10_BILINGUAL.txt</code>,
+  409 Segmente, 31 Abschnitte, Abnahme 0 Fehler.<br>
+  <b>Alle zehn Banddateien liegen vor</b> (5.907 Segmente, 526 Abschnitte, je 0 Fehler). Nächster Schritt: Übersetzung (Phase B), beginnend mit Band 01.<br>
+  Je Banddatei: <code>python3 produzieren.py</code> (bzw. <code>rp_bandplan.py</code>) → Abnahme mit <code>rp_validate.py</code>
+  (0 FEHLER) → Kopie nach <code>Rav_Pealim/</code> → Commit → Übergabe. Die Übersetzung ist ein eigener Schritt (Phase B, mit dem Prompt).
+</div>
+
+<h2>1 · Festgelegte Schritte</h2>
+
+<p class="phase">Phase A · Grundlage (erledigt)</p>
+<ol class="steps">
+  <li><b>Quelle sichern.</b> Sefaria-Datei „Responsa Rav Pealim – he – Rav Pealim, Jerusalem 1901–1912“, gemeinfrei, sha256 <code>9f93272b…</code>; <code>produzieren.py</code> bricht bei jeder Änderung ab.</li>
+  <li><b>Struktur prüfen</b> (<code>rp_struktur.py</code>): Teil › Abteilung › Siman › Absatz; Zählung 185 / 169 / 72 / 31 / 64 Simanim bestätigt; Mafteachot des Drucks als Inhaltsangabe je Siman (487 Simanim) übernommen, nicht gesetzt.</li>
+  <li><b>Bände planen und Master erzeugen</b> (<code>rp_bandplan.py</code>): Reihen nach Abteilungen, jede Reihe beginnt einen Band, gleichmäßige Teilung zwischen Simanim; Ziel 600 Seiten, Sperre 800; Master mit fertigen Titeln.</li>
+  <li><b>Konkordanz und Querverweise</b> (<code>rp_konkordanz.py</code>): Druck ↔ Ausgabe für jeden Siman; 42 Verweise des Autors auf Rav Pe’alim mit Ziel in der Ausgabe.</li>
+  <li><b>Glossare und Werkverzeichnis</b> (<code>rp_glossar.py</code>, <code>rp_werke.py</code>): halachische Kürzel (Ben-Jehojada-Pipeline + Responsen-Ergänzung), kabbalistische Begriffe, zitierte Werke der Zitatketten.</li>
+  <li><b>InDesign-Skripte</b> (<code>indesign/erzeuge_rp_jsx.py</code>): Buchmanager, Kolumnentitel-Manager, Inhaltsverzeichnis – reproduzierbar, ES3-geprüft.</li>
+</ol>
+
+<p class="phase">Phase B · Übersetzung eines Bandes (eigener Schritt, mit <code>PROMPT_Uebersetzung_Rav_Pealim.txt</code>)</p>
+<ol class="steps" start="7" style="counter-reset: s 6">
+  <li><b>Arbeitsportion ziehen.</b> <code>python3 rp_uebersetzung.py liste --band 1</code> liefert die nächsten offenen Absätze mit Inhaltsangabe des Mafteach und aufgelösten Verweisen. Portion = ein bis drei Simanim.</li>
+  <li><b>Übersetzen</b> nach <code>Rav_Pealim_VERBINDLICHE_Uebersetzungsanweisung_EN_Fassung1.0_20261107.txt</code>: jeder Absatz vollständig; <i>Question / Response</i>; Kürzel nach <code>out/glossar/Rav_Pealim_GLOSSAR.tsv</code>; kabbalistische Begriffe nach dem Kabbala-Glossar; Gottesnamen HaShem / G-d; Namen-Kombinationen hebräisch sichtbar.</li>
+  <li><b>Im Speicher ablegen:</b> <code>uebersetzung/sy/NNN_siXX-YY.txt</code>, je Absatz eine Zeile <code>@Volume I, Sod Yesharim 1:2 = …</code>; Unsicherheiten als <code>!Ref = …</code> mit Begründung.</li>
+  <li><b>Glossar fortschreiben:</b> sicher belegte neue Kürzel in <code>uebersetzung/glossar_geklaert.json</code>, danach <code>python3 rp_glossar.py</code>; strittige Kürzel als OFFEN.</li>
+  <li><b>Bauen und prüfen:</b> <code>python3 rp_uebersetzung.py bauen</code> → <code>…_EN_STAND.txt</code> (Zwischenstand) bzw. <code>…_EN_FERTIG.txt</code>; Prüfung gegen den Master muss 0 FEHLER ergeben; jede PRUEFEN-Zeile ansehen und mit <code>%Ref = …</code> bestätigen.</li>
+  <li><b>Sichern:</b> Commit je Portion. <b>Pushen</b> (durch dich) nach jeder Sitzung – nicht gepushte Commits gehen bei einem Containerwechsel verloren.</li>
+  <li><b>Pilot auswerten</b> (nach den ersten Simanim): tatsächliche Länge EN/HE messen; ist sie deutlich anders als der Planwert 2,375, wird <code>rp_common.EN_EXPANSION</code> angepasst und der Bandplan der übrigen Bände neu berechnet. Feste Wiedergaben in <code>uebersetzung/KONVENTIONEN.md</code>.</li>
+  <li><b>Abschluss des Bandes:</b> alle 698 Absätze übersetzt → <code>Rav_Pealim_Band_01_BILINGUAL_EN_FERTIG.txt</code>, Prüfbericht mit allen Unsicherheiten (Segment-ID), <code>python3 produzieren.py</code> ohne Fehler.</li>
+</ol>
+
+<p class="phase">Phase C · Satz in InDesign (durch dich)</p>
+<ol class="steps" start="15" style="counter-reset: s 14">
+  <li><b>Buchmanager</b> <code>Rav_Pealim_Bilingual_Book_Manager_v1_0_0.jsx</code>, Reiter 3 (InDesign-Band) mit der EN_FERTIG-Datei: Band anlegen, Layout, Übersatz beheben.</li>
+  <li><b>Kolumnentitel-Manager</b> <code>Rav_Pealim_Running_Header_Manager_v1_0_0.jsx</code>: Seitenregel „Abschnitt am Seitenanfang“, Vorlage „Siman-Überschrift“, erstellen, dann prüfen.</li>
+  <li><b>Inhaltsverzeichnis</b> <code>Rav_Pealim_Inhaltsverzeichnis_v1_0_0.jsx</code>: neues Dokument <code>&lt;Band&gt;_Inhalt.indd</code> mit Inhaltsangaben der Mafteachot.</li>
+</ol>
+
+<p class="phase">Phase D · Weitere Bände</p>
+<ol class="steps" start="18" style="counter-reset: s 17">
+  <li><b>Reihenfolge:</b> 01 → 02 → 03 → 04 (Orach Chayim) → 05–07 (Yoreh Deah) → 08–09 (Even HaEzer) → 10 (Choshen Mishpat); je Band Schritte 7–17, Speicher <code>oc/</code>, <code>yd/</code>, <code>eh/</code>, <code>cm/</code>.</li>
+</ol>
+
+<h2>2 · Die Bände</h2>
+
+<div class="table-wrap">
+<table>
+  <thead><tr><th>Band</th><th>Reihe</th><th>Inhalt (Zählung des Drucks)</th><th class="num">Abschn.</th><th class="num">Segmente</th><th class="num">Seiten</th><th>Stand</th></tr></thead>
+  <tbody>
+    <tr><td>01</td><td>Sod Yesharim</td><td>I 1–17 · II 1–14 · III 1–13 · IV 1–20 → Simanim 1–64</td><td class="num">64</td><td class="num">698</td><td class="num">578</td><td><span class="badge ok">Banddatei bereitgestellt</span></td></tr>
+    <tr><td>02</td><td>Orach Chayim 1/3</td><td>Hakdamot I–III, Petichah I · OC I 1–35 · OC II 1–12</td><td class="num">51</td><td class="num">638</td><td class="num">527</td><td><span class="badge ok">Banddatei erzeugt 19.12.</span></td></tr>
+    <tr><td>03</td><td>Orach Chayim 2/3</td><td>OC II 13–65 · OC III 1–10</td><td class="num">63</td><td class="num">603</td><td class="num">507</td><td><span class="badge ok">Banddatei erzeugt 19.12.</span></td></tr>
+    <tr><td>04</td><td>Orach Chayim 3/3</td><td>OC III 11–45 · OC IV 1–43 (36–38 leer in der Quelle) · Kuntres Beit Tefillah</td><td class="num">76</td><td class="num">710</td><td class="num">526</td><td><span class="badge ok">Banddatei erzeugt 19.12.</span></td></tr>
+    <tr><td>05</td><td>Yoreh Deah 1/3</td><td>YD I 1–42</td><td class="num">42</td><td class="num">512</td><td class="num">492</td><td><span class="badge ok">Banddatei erzeugt 19.12.</span></td></tr>
+    <tr><td>06</td><td>Yoreh Deah 2/3</td><td>YD I 43–57 · YD II 1–41 · YD III 1–7</td><td class="num">63</td><td class="num">500</td><td class="num">492</td><td><span class="badge ok">Banddatei erzeugt 19.12.</span></td></tr>
+    <tr><td>07</td><td>Yoreh Deah 3/3</td><td>YD III 8–32 · YD IV 1–39</td><td class="num">64</td><td class="num">628</td><td class="num">492</td><td><span class="badge ok">Banddatei erzeugt 19.12.</span></td></tr>
+    <tr><td>08</td><td>Even HaEzer 1/2</td><td>EH I 1–13 · EH II 1–21</td><td class="num">34</td><td class="num">545</td><td class="num">546</td><td><span class="badge ok">Banddatei erzeugt 19.12.</span></td></tr>
+    <tr><td>09</td><td>Even HaEzer 2/2</td><td>EH II 22–34 · EH III 1–12 · EH IV 1–13</td><td class="num">38</td><td class="num">664</td><td class="num">540</td><td><span class="badge ok">Banddatei erzeugt 19.12.</span></td></tr>
+    <tr><td>10</td><td>Choshen Mishpat</td><td>CM II 1–15 · CM III 1–8 · CM IV 1–8</td><td class="num">31</td><td class="num">409</td><td class="num">386</td><td><span class="badge ok">Banddatei erzeugt 19.12.</span></td></tr>
+  </tbody>
+</table>
+</div>
+<p class="sub" style="margin-top:8px">Seiten = geschätzt mit EN = 2,375 × HE + 12 Reserveseiten (mit dem Ben-Ish-Chai-Wert 1,95 zusammen ca. 4.200 Seiten). Jede Reihe beginnt einen neuen Band; Bandgrenzen liegen immer zwischen zwei Simanim.</p>
+
+<h3>Erklärung der Bände</h3>
+
+<div class="band"><header><h3>Band 01 · Sod Yesharim <span class="he">סוד ישרים</span></h3><span class="meta">Pilot · 64 Simanim · ca. 578 Seiten</span></header>
+<p>Jeder der vier Teile schließt mit dem kabbalistischen Anhang „Sod Yesharim“: Fragen zur Bedeutung von Versen, Gebeten und Kavvanot nach der Lehre des Arizal und des Rashash (Teil I Siman 1 z. B. zum Vers „Lasst uns den Menschen machen in unserem Bild“). Die Ausgabe zieht die 64 Responsen zu einem Band zusammen und zählt sie neu 1–64; jede Überschrift nennt auch die Zählung des Drucks („Sod Yesharim, Siman 18 (Part II, Siman 1)“). Als Pilot prüft er alles einmal von Anfang bis Ende: Neunummerierung und Konkordanz, das kabbalistische Glossar, den Planwert der englischen Länge und die drei InDesign-Skripte.</p></div>
+
+<div class="band"><header><h3>Bände 02–04 · Orach Chayim <span class="he">אורח חיים</span></h3><span class="meta">185 Simanim aus allen vier Teilen · 3 Bände</span></header>
+<p>Fragen des täglichen Lebens nach dem ersten Teil des Schulchan Aruch: Gebet und Segenssprüche, Tefillin und Tzitzit, Synagoge, Schabbat, Feiertage und Fasttage – das Gebiet, das den Alltagsfragen des Ben Ish Chai entspricht. Band 02 beginnt mit den Hakdamot des Autors zu Teil I–III und der Petichah von Teil I; Band 04 endet mit dem Kuntres Beit Tefillah (Teil III), der Ordnung zur Einweihung der Synagoge „Chesed El“ in Singapur. In Teil IV sind die Simanim 36–38 in der Quelle leer und werden nicht gesetzt.</p></div>
+
+<div class="band"><header><h3>Bände 05–07 · Yoreh Deah <span class="he">יורה דעה</span></h3><span class="meta">169 Simanim · 3 Bände</span></header>
+<p>Ritualgesetz nach dem zweiten Teil des Schulchan Aruch: Schächten und Untersuchung der Tiere, Speisegesetze und Mischungen von Verbotenem, Gelübde und Schwüre, Trauer und Begräbnis, Torarollen und weitere Gebiete. Teil I allein füllt fast zwei Bände; die Teilung liegt zwischen Teil I Siman 42 und 43 bzw. Teil III Siman 7 und 8.</p></div>
+
+<div class="band"><header><h3>Bände 08–09 · Even HaEzer <span class="he">אבן העזר</span></h3><span class="meta">72 Simanim · 2 Bände</span></header>
+<p>Eherecht nach dem dritten Teil des Schulchan Aruch: Eheschließung (Kiddushin), Ketubah, Scheidung (Get) und Fragen der Zeugenaussage. Viele Simanim sind lange Gutachten zu konkreten Fällen mit Namen und Umständen; die Übersetzung gibt sie vollständig und nüchtern wieder (Regel 32).</p></div>
+
+<div class="band"><header><h3>Band 10 · Choshen Mishpat <span class="he">חושן משפט</span></h3><span class="meta">31 Simanim aus Teil II–IV · ca. 386 Seiten</span></header>
+<p>Zivil- und Prozessrecht nach dem vierten Teil des Schulchan Aruch: Gericht und Zeugen, Darlehen und Schulden, Vollmachten, Teilhaberschaft und Schäden. Teil I hat keinen Choshen-Mishpat-Abschnitt. Der Band ist der kürzeste und hat viel Reserve.</p></div>
+
+<h2>3 · Dateien und Werkzeuge</h2>
+<div class="table-wrap">
+<table>
+  <thead><tr><th>Datei / Werkzeug</th><th>Zweck</th></tr></thead>
+  <tbody>
+    <tr><td><code>out/band/Rav_Pealim_Band_XX_BILINGUAL.txt</code></td><td>hebräischer Master je Band (unverändert), <code>&lt;en_title&gt;</code> gefüllt, <code>&lt;en&gt;</code> leer</td></tr>
+    <tr><td><code>uebersetzung/&lt;reihe&gt;/*.txt</code></td><td>Speicher der Übersetzung (je Absatz eine Zeile, geschlüsselt nach Sefaria-Stelle)</td></tr>
+    <tr><td><code>rp_uebersetzung.py liste | stand | bauen</code></td><td>Arbeitsliste, Fortschritt, Zusammenführen zu EN_STAND / EN_FERTIG mit Prüfung</td></tr>
+    <tr><td><code>rp_validate.py</code></td><td>Abnahmeprüfung: IDs, Hebräisch, Titel, Tags, Gottesnamen, Vollständigkeit</td></tr>
+    <tr><td><code>out/glossar/</code>, <code>glossar_halacha.json</code>, <code>glossar_kabbala.json</code></td><td>Kürzel (halachisch) und Begriffe (kabbalistisch) für die Übersetzung</td></tr>
+    <tr><td><code>out/konkordanz/</code>, <code>out/werke/</code></td><td>Druck ↔ Ausgabe, Verweise auf Rav Pe’alim, zitierte Werke</td></tr>
+    <tr><td><code>Rav_Pealim_VERBINDLICHE_Uebersetzungsanweisung_EN_Fassung1.0_20261107.txt</code>, <code>PROMPT_Uebersetzung_Rav_Pealim.txt</code></td><td>verbindliche Regeln und Prompt</td></tr>
+    <tr><td><code>produzieren.py</code>, <code>test_rp.py</code></td><td>Gesamtlauf bis zur Satzfreigabe (0 Fehler), 37 Regressionstests</td></tr>
+  </tbody>
+</table>
+</div>
+
+<h2>4 · Offene Entscheidungen</h2>
+<ul>
+  <li><b>Bandzahl:</b> 10 statt der geschätzten 9 – neun Bände gingen nur mit Bänden über Abteilungsgrenzen hinweg.</li>
+  <li><b>Hakdamot:</b> am Anfang von Orach Chayim (Band 02); im Pilotband lägen sie über dem Ziel von 600 Seiten.</li>
+  <li><b>Englische Länge:</b> Planwert 2,375 × HE – wird nach den ersten Simanim des Pilots gemessen.</li>
+  <li><b>Lizenz der Übersetzung:</b> von der Projektleitung festzulegen (Quelle gemeinfrei).</li>
+  <li><b>Gemeinsames Glossar:</b> die 13 am 04.11. aus Leshon Chakhamim übernommenen Einträge fehlen in der aktuellen <code>glossary_he.json</code>; Rav Pe’alim liest sie weiter aus <code>glossar_geklaert.json</code>.</li>
+</ul>
+
+<div class="note warn"><b>Sicherung:</b> Die Arbeit liegt lokal auf dem Branch <code>claude/intelligent-babbage-7dph1p</code>. Bitte nach jeder Sitzung pushen – die Commits vom November gingen verloren, weil sie nicht gepusht waren.</div>
+
+<footer>Erzeugt am 19.12.2026 · Rav_Pealim/Rav_Pealim_Arbeitsplan.html</footer>
+</main>
+</body>
+</html>

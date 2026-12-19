@@ -1,0 +1,8 @@
+{
+ "_meta": {
+  "werk": "Rav Pe’alim",
+  "zweck": "Waehrend der Uebersetzung geklaerte Kuerzel (Anweisung RP 1.0, Regel 43). rp_glossar.py uebernimmt GEKLAERT/KONTEXT vor allen anderen Quellen.",
+  "format": "\"<kuerzel>\": {\"he\": \"…\", \"en\": \"…\", \"status\": \"GEKLAERT|KONTEXT|SHEM|OFFEN\", \"beleg\": \"RPL-…: Begruendung\"}"
+ },
+ "eintraege": {}
+}

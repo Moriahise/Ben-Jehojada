@@ -1,0 +1,1 @@
+## Speicher sy – Zeilen "@<Ref> = <Englisch>", "!<Ref> = Prüffall", "%<Ref> = PRUEFEN gesehen" (siehe rp_uebersetzung.py)

@@ -1,0 +1,18 @@
+RAV PE’ALIM · IMPRESSUM / LIZENZ (Vorschlag)
+
+Hebräisch:
+  הטקסט העברי: שו״ת רב פעלים, ירושלים תרס״א–תרע״ב (1901–1912), דיגיטציה: ספריא (Sefaria) על פי עותק הספרייה הלאומית; נחלת הכלל.
+
+English:
+  Hebrew text: Responsa Rav Pe’alim, Jerusalem 1901–1912, digitized by Sefaria from the copy of the National Library of Israel (NNL_ALEPH001933708); public domain.
+  Changes: markup normalised for typesetting; the four parts are arranged by section (Sod Yesharim,
+  Orach Chayim, Yoreh Deah, Even HaEzer, Choshen Mishpat); the simanim of Sod Yesharim are numbered
+  consecutively 1–64 (the numbering of the print is given in each heading); the indexes of the print
+  are replaced by a new table of contents.
+
+English translation:
+  English translation © [year] [publisher]. Licence to be decided by the project lead
+  (the Hebrew source is in the public domain; no share-alike obligation arises from it).
+
+Quelle: https://www.sefaria.org/download/version/Responsa%20Rav%20Pealim%20-%20he%20-%20Rav%20Pealim%2C%20Jerusalem%201901-1912.json
+Vorlage: https://www.nli.org.il/he/books/NNL_ALEPH001933708&context=L

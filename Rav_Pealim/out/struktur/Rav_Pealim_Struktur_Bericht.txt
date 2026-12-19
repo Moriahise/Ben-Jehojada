@@ -1,0 +1,51 @@
+RAV PE’ALIM · STRUKTUR (TEIL › ABTEILUNG › SIMAN › ABSATZ)
+
+Quelle: Responsa Rav Pealim · Rav Pealim, Jerusalem 1901-1912 · Public Domain
+        sha256 9f93272b88795936ee47b15e449725d2968cdf70b44133a256f8c30a9ae32bbf
+
+Teil        Bereich                 Simanim  leer Absaetze HE-Zeichen
+Volume I    Orach Chayim                 35     0      455     304366
+Volume I    Yoreh Deah                   57     0      609     480501
+Volume I    Even HaEzer                  13     0      217     177312
+Volume I    Sod Yesharim                 17     0      215     149904
+Volume I    Introduction                  -     -        9       2099
+Volume I    Preface                       -     -       19      16641
+Volume II   Orach Chayim                 65     0      665     464701
+Volume II   Yoreh Deah                   41     0      351     292441
+Volume II   Even HaEzer                  34     0      418     339965
+Volume II   Choshen Mishpat              15     0      223     171931
+Volume II   Sod Yesharim                 14     0      199     147770
+Volume II   Introduction                  -     -        8       2107
+Volume III  Orach Chayim                 45     0      374     283420
+Volume III  Yoreh Deah                   32     0      231     167560
+Volume III  Even HaEzer                  12     0      211     163941
+Volume III  Choshen Mishpat               8     0       81      72118
+Volume III  Sod Yesharim                 13     0      161     113719
+Volume III  Introduction                  -     -        8       1841
+Volume III  Kuntres Beit Tefillah         -     -       50      19034
+Volume IV   Orach Chayim                 43     3      363     188407
+Volume IV   Yoreh Deah                   39     0      449     270999
+Volume IV   Even HaEzer                  13     0      363     212868
+Volume IV   Choshen Mishpat               8     0      105      70359
+Volume IV   Sod Yesharim                 20     0      123      65076
+
+Simanim (nicht leer) je Abteilung: Orach Chayim 185 · Yoreh Deah 169 · Even HaEzer 72 · Sod Yesharim 64 · Choshen Mishpat 31
+Leere Simanim der Quelle (nicht gesetzt): Volume IV, Orach Chayim 36, Volume IV, Orach Chayim 37, Volume IV, Orach Chayim 38
+HE-Zeichen gesamt (ohne Nikud): 4179080
+Ausgabe: 526 Abschnitte · 5907 Segmente (Absaetze) · Reihen SY 64, OC 190, YD 169, EH 72, CM 31
+Nicht gesetzt: Mafteachot (493 Eintraege, Inhaltsangaben in Rav_Pealim_Mafteach.tsv / Konkordanz)
+Absaetze ueber 30000 Zeichen: keine
+
+MAFTEACH-ABGLEICH: 487 Simanim mit Inhaltsangabe, 10 Hinweise
+  Volume III Orach Chayim: Eintrag "שאלה ה'," nach der Folge als Siman 8 gezaehlt
+  Volume III Choshen Mishpat: Eintrag "שאלה ה'," nach der Folge als Siman 8 gezaehlt
+  Volume III Sod Yesharim: Mafteach nur Sammelangabe ("י"ג תשובות על שאלות שונות בחכמת האמת:")
+  Volume IV Orach Chayim: Eintrag "שאלה ה'" nach der Folge als Siman 8 gezaehlt
+  Volume IV Orach Chayim: Eintrag "שאלה כ"ה" nach der Folge als Siman 28 gezaehlt
+  Volume IV Orach Chayim: 40 Mafteach-Eintraege fuer 43 Simanim
+  Volume IV Yoreh Deah: Mafteach-Liste ohne eigene Ueberschrift (Zaehlung beginnt neu in der vorigen Liste)
+  Volume IV Yoreh Deah: 1 Simanim ohne Mafteach-Eintrag (38)
+  Volume IV Yoreh Deah: 38 Mafteach-Eintraege fuer 39 Simanim
+  Volume IV Sod Yesharim: Mafteach nur Sammelangabe ("כמה שאלות ע"ד הסוד:")
+
+FEHLER: 0
