@@ -1,0 +1,31 @@
+ben-yehoyada-pipeline v3.2.1 · 05.10.2026
+==========================================
+
+Stand:       v3.1 (REPARIERT, 24.09.2026) + Korrektur 2026-10-05 (v3.2)
+             + Nachtrag Rosh Hashanah (v3.2.1)
+Freigabe:    05.10.2026 nach zweitem Korpustest über alle 32 Senlake-Traktate
+             mit Dicta-Datei (Gegenprüfung A–F überall ohne Befund; gegenüber
+             v3.2 genau die 115 erwarteten Segmente geändert; Berakhot
+             bytegleich). Ersetzt v3.2.
+Anleitung:   Ben_Yehoyada_Arbeitsanleitung_AKTUELL_Fassung1.5_20261005.txt
+Übersetzung: Ben_Yehoyada_VERBINDLICHE_Uebersetzungsanweisung_EN_Fassung1.3_20260924.txt
+             (ergänzt durch Arbeitsanleitung 1.5, Regeln 53c und 53d)
+Book Manager: Ben_Yehoyada_Bilingual_Book_Manager_Komplettband-Workflow_v2_0_18.jsx
+
+Änderungen gegenüber v3.1:  PATCH_2026-10-05.md
+Bedienung:                  RUNBOOK.md
+Quellkorrekturen:           quellkorrekturen/<Traktat>.json (RUNBOOK, Abschnitt „Quellkorrekturen“)
+
+Glossar
+  glossary_he.json in diesem Paket ist der Stand nach Rosh Hashanah (242 Einträge) und
+  nur ein Rückfall. Für jeden Lauf die neueste Fassung aus dem Projekt-Repository
+  angeben:  run_pipeline.py ... --glossary <Repo>/glossary_he.json
+
+Nicht mehr im Paket (überholt; maßgeblich sind die aktuellen Fassungen im Projekt):
+  Ben_Yehoyada_Arbeitsanleitung_AKTUELL_Fassung1.1.txt
+  Ben_Yehoyada_VERBINDLICHE_Uebersetzungsanweisung_EN_Fassung1.1.txt
+  Ben_Yehoyada_Bilingual_Book_Manager_v2_0_11.jsx
+
+Selbstprüfung nach dem Entpacken
+  python3 -m unittest test_pipeline_regressions     (23 Tests)
+  python3 by_sefaria.py --selftest

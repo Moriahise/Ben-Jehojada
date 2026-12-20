@@ -1,0 +1,12 @@
+{
+ "traktat": "Eruvin",
+ "quelle": "Ben Yehoyada on Eruvin - he - Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897.txt",
+ "korrekturen": [
+  {
+   "daf": "54a",
+   "n": 4,
+   "lemma_ende": "ִיךְ חַיִּין וְתִתְקַיֵּם בְּיָדָךְ.</b>",
+   "grund": "Das fette Stichwort \"קָרִי\" gehoert zum Kommentar (\"<b>קָרִי</b> המקרא <b>וְתָּנִי</b> המשנה\"), nicht zum Talmudzitat"
+  }
+ ]
+}

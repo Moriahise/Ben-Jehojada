@@ -1,0 +1,13 @@
+{
+ "traktat": "Pesachim",
+ "quelle": "Ben Yehoyada on Pesachim - he - Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897.txt",
+ "korrekturen": [
+  {
+   "daf": "39a",
+   "n": 1,
+   "alt": "<b>מַר<, וזה סוד",
+   "neu": "<b>מַר</b>, וזה סוד",
+   "grund": "kaputtes Schluss-Tag \"<\" statt \"</b>\" (einziger Fall im Senlake-Korpus); identisch mit der Reparatur von Pesachim Band 01 (BYH-0000032)"
+  }
+ ]
+}
