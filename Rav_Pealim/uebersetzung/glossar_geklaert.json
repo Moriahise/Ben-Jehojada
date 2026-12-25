@@ -6,10 +6,10 @@
  },
  "eintraege": {
   "א\"ד": {
-   "he": "ארעא דרבנן / או דלמא",
-   "en": "Ar'a DeRabbanan / or perhaps",
+   "he": "ארעא דרבנן / או דלמא | איכא דאמרי",
+   "en": "Ar'a DeRabbanan / or perhaps | there are those who say",
    "status": "KONTEXT",
-   "beleg": "RPL-0001423: „כי לב ח\"א דף קכ\"ז הביא דברי א\"ד הנז', והוכיח מן מהריק“ – je Stelle entscheiden"
+   "beleg": "RPL-0001423: „כי לב ח\"א דף קכ\"ז הביא דברי א\"ד הנז', והוכיח מן מהריק“ – je Stelle entscheiden · RPL-0003517: Kiddushin 41a – je Stelle entscheiden"
   },
   "א\"ז": {
    "he": "אור זרוע / אליה זוטא",
@@ -24,10 +24,10 @@
    "beleg": "RPL-0002077: „ץ, וכן נראה ממ\"ש הרי\"ף בפרק א\"צ וכו' ע\"כ ע\"ש, וכן מצאתי בתר“ – je Stelle entscheiden"
   },
   "א\"ש": {
-   "he": "אלהינו שבשמים / אתי שפיר",
-   "en": "“Our G-d Who is in Heaven” / it comes well",
+   "he": "אלהינו שבשמים / אתי שפיר | אש (בשם מהר\"מ א\"ש)",
+   "en": "“Our G-d Who is in Heaven” / it comes well | Ash (in the name Maharam Ash)",
    "status": "KONTEXT",
-   "beleg": "RPL-0001583: „יו הרש\"ש ז\"ל הכונה בסדר זה, א\"ש כתבנו בספר חיים טובים“ – je Stelle entscheiden"
+   "beleg": "RPL-0001583: „יו הרש\"ש ז\"ל הכונה בסדר זה, א\"ש כתבנו בספר חיים טובים“ – je Stelle entscheiden · RPL-0003422: R. Meir Eisenstadt – je Stelle entscheiden"
   },
   "אב\"א": {
    "he": "איבעית אימא",
@@ -276,10 +276,10 @@
    "beleg": "RPL-0002085: „רב ריח שדה סי' י\"ד איך בעיר אר\"ץ יע\"א באים אתרוגים בכל שנה מ“ – je Stelle entscheiden"
   },
   "אר\"ש": {
-   "he": "אמר רבי שמעון",
-   "en": "R. Shimon said",
+   "he": "אמר רבי שמעון | ארץ (חבקוק ג, ו)",
+   "en": "R. Shimon said | “the land” (Habakkuk 3:6)",
    "status": "KONTEXT",
-   "beleg": "RPL-0001814: „ממדרש תנחומא וז\"ל, ומה יעשה אר\"ש יביא עשרה בני אדם ויע“ – je Stelle entscheiden"
+   "beleg": "RPL-0001814: „ממדרש תנחומא וז\"ל, ומה יעשה אר\"ש יביא עשרה בני אדם ויע“ – je Stelle entscheiden · RPL-0003353: „עמד וימודד“ – je Stelle entscheiden"
   },
   "ארה\"ק": {
    "he": "ארון הקודש",
@@ -336,10 +336,10 @@
    "beleg": "RPL-0001713: „יעשה אם יברך השליח אין לברך ב\"כ וכו' כן נ\"ל עכ\"ל ע\"ש.“ – je Stelle entscheiden"
   },
   "ב\"מ": {
-   "he": "בבא מציעא / בית מאיר / במה מדליקין",
-   "en": "tractate Bava Metzia / Beit Me'ir / the chapter Bameh Madlikin",
+   "he": "בבא מציעא / בית מאיר / במה מדליקין | בר מינן",
+   "en": "tractate Bava Metzia / Beit Me'ir / the chapter Bameh Madlikin | Heaven forbid",
    "status": "KONTEXT",
-   "beleg": "RPL-0001575: „עננים ע\"כ, ונראה דנידון הרב ב\"מ שאני, שמוצאי יוה\"כ הו“ – je Stelle entscheiden"
+   "beleg": "RPL-0001575: „עננים ע\"כ, ונראה דנידון הרב ב\"מ שאני, שמוצאי יוה\"כ הו“ – je Stelle entscheiden · RPL-0003245: „לרעה ב\"מ“ – je Stelle entscheiden"
   },
   "ב\"ס": {
    "he": "בו סכנה",
@@ -402,10 +402,10 @@
    "beleg": "RPL-0001121: „כאן זה הגאר\"י שקורין אותו באי\"י סכ\"ל, אין אחר כיוצא“"
   },
   "באר\"ץ": {
-   "he": "",
-   "en": "",
-   "status": "OFFEN",
-   "beleg": "Schutzeintrag: kommt in Band 04 nicht vor; verhindert, dass ein Band-04-Eintrag nach Präfixabtrennung hier irrtümlich greift. Beim jeweiligen Band klären."
+   "he": "בארם צובא",
+   "en": "in Aram Tzova (Aleppo)",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003440: Druckort"
   },
   "באר\"ש": {
    "he": "בארץ",
@@ -528,10 +528,10 @@
    "beleg": "RPL-0001071: „ין דין המג\"א דסי' פ\"ח גבי בה\"כ ותפלה, לבין הך דיבמ“ – je Stelle entscheiden"
   },
   "בה\"ש": {
-   "he": "בהלכות שבת",
-   "en": "in the Laws of Shabbat",
-   "status": "GEKLAERT",
-   "beleg": "RPL-0000973: „ז\"ל בספר הנחמד אמרי בינה, בה\"ש סי' כ\"א, שכתב יש לה“"
+   "he": "בהלכות שבת | בהלכות שחיטה",
+   "en": "in the Laws of Shabbat | in the Laws of Slaughter",
+   "status": "KONTEXT",
+   "beleg": "RPL-0000973: „ז\"ל בספר הנחמד אמרי בינה, בה\"ש סי' כ\"א, שכתב יש לה“ · RPL-0003268: Rambam – je Stelle entscheiden"
   },
   "בהג\"א": {
    "he": "בהגהות אשרי",
@@ -582,10 +582,10 @@
    "beleg": "RPL-0000707: steht als eigener Absatz ohne Zusammenhang – Auflösung nicht belegt; transliteriert"
   },
   "בהפ\"מ": {
-   "he": "ב + הפרי מגדים",
-   "en": "the Peri Megadim",
-   "status": "GEKLAERT",
-   "beleg": "Schutzeintrag: bisherige Auflösung bleibt erhalten (sonst durch Präfixabtrennung eines Band-03-Eintrags verändert)"
+   "he": "הפרי מגדים | בהפסד מרובה",
+   "en": "the Peri Megadim | with a great loss",
+   "status": "KONTEXT",
+   "beleg": "Schutzeintrag: bisherige Auflösung bleibt erhalten (sonst durch Präfixabtrennung eines Band-03-Eintrags verändert) · RPL-0003311: YD, Verlustregel – je Stelle entscheiden"
   },
   "בהרא\"ם": {
    "he": "ב + רַבִּי אֵלִיָּהוּ מִזְרָחִי",
@@ -696,10 +696,10 @@
    "beleg": "RPL-0001466: „וממכר, וכבר ערער על זה רש\"ל ביש\"ש, הביאו המג\"א ס\"ק ט\"ו,“"
   },
   "בכ\"מ": {
-   "he": "בְּכַמָּה מְקוֹמוֹת",
-   "en": "in several places",
-   "status": "GEKLAERT",
-   "beleg": "Schutzeintrag, unverändert aus dem Bestand (UEBERNOMMEN): verhindert die falsche Präfixauflösung über כ\"מ"
+   "he": "בְּכַמָּה מְקוֹמוֹת | בכסף משנה",
+   "en": "in several places | in Kesef Mishneh",
+   "status": "KONTEXT",
+   "beleg": "Schutzeintrag, unverändert aus dem Bestand (UEBERNOMMEN): verhindert die falsche Präfixauflösung über כ\"מ · RPL-0003430: Rambam-Kommentar – je Stelle entscheiden"
   },
   "בכ\"ר": {
    "he": "בן כבוד רבי",
@@ -1068,16 +1068,16 @@
    "beleg": "RPL-0002119: „כיון שכבר קבל הישראל דראה\"ן געל\"ט (תחלת פרעון) אע\"ג דבדיניהם “"
   },
   "ד\"א": {
-   "he": "ד׳ אמות",
-   "en": "four cubits",
-   "status": "GEKLAERT",
-   "beleg": "RPL-0001047: „יא מרה\"י לרה\"ר, וגם מעביר ד\"א ברה\"ר, ומאחר דהאשה“"
+   "he": "ד׳ אמות | דבר אחר",
+   "en": "four cubits | another thing",
+   "status": "KONTEXT",
+   "beleg": "RPL-0001047: „יא מרה\"י לרה\"ר, וגם מעביר ד\"א ברה\"ר, ומאחר דהאשה“ · RPL-0003288: „או ד\"א“ – je Stelle entscheiden"
   },
   "ד\"ח": {
-   "he": "דברי חיים",
-   "en": "Divrei Chayim (of Tzanz)",
+   "he": "דברי חיים | דברי חכמים",
+   "en": "Divrei Chayim (of Tzanz) | the words of the Sages",
    "status": "KONTEXT",
-   "beleg": "RPL-0001433: „בתשובת הגאון מהר\"ח צאנז ז\"ל בד\"ח ח\"ב או\"ח סי' י\"ד, שנש“ – je Stelle entscheiden"
+   "beleg": "RPL-0001433: „בתשובת הגאון מהר\"ח צאנז ז\"ל בד\"ח ח\"ב או\"ח סי' י\"ד, שנש“ – je Stelle entscheiden · RPL-0003594: „עברו על ד\"ח“ – je Stelle entscheiden"
   },
   "ד\"ט": {
    "he": "ד׳ טפחים",
@@ -1128,10 +1128,10 @@
    "beleg": "RPL-0001416: „מנחי ס\"ת על התיבה בלא תיק, דאלת\"ה מאי רבותא איכא באע\"פ“"
   },
   "דאר\"ש": {
-   "he": "",
-   "en": "",
-   "status": "OFFEN",
-   "beleg": "Schutzeintrag: kommt in Band 03 nicht vor; verhindert, dass ein Band-03-Eintrag nach Präfixabtrennung hier irrtümlich greift. Beim jeweiligen Band klären."
+   "he": "דאמר רבי שמעון",
+   "en": "that R. Shimon said",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003236: Zohar Emor"
   },
   "דבהמ\"ז": {
    "he": "בִּרְכַּת הַמָּזוֹן",
@@ -1434,10 +1434,10 @@
    "beleg": "RPL-0000808: „י כפירה ואיבוד נפש, ואמנם ה\"ר חיים ויטאל לבדו יעס“"
   },
   "הא\"ד": {
-   "he": "",
-   "en": "",
-   "status": "OFFEN",
-   "beleg": "Schutzeintrag: kommt in Band 03 nicht vor; verhindert, dass ein Band-03-Eintrag nach Präfixabtrennung hier irrtümlich greift. Beim jeweiligen Band klären."
+   "he": "האיכא דאמרי",
+   "en": "this of “there are those who say”",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003517: Kiddushin 41a איכא דאמרי"
   },
   "הא\"ם": {
    "he": "האין סוף",
@@ -1473,7 +1473,7 @@
    "he": "",
    "en": "",
    "status": "OFFEN",
-   "beleg": "Schutzeintrag: kommt in Band 03 nicht vor; verhindert, dass ein Band-03-Eintrag nach Präfixabtrennung hier irrtümlich greift. Beim jeweiligen Band klären."
+   "beleg": "RPL-0003243: Wortspiel oder Kürzel"
   },
   "הב\"ע": {
    "he": "הכא במאי עסקינן",
@@ -1488,10 +1488,10 @@
    "beleg": "RPL-0000958: „פת שבת ועדות ביעקב שהביאו הבאה\"ט, ועיין שבות יעקב ונ“"
   },
   "הבה\"ב": {
-   "he": "",
-   "en": "",
-   "status": "OFFEN",
-   "beleg": "Schutzeintrag: kommt in Band 03 nicht vor; verhindert, dass ein Band-03-Eintrag nach Präfixabtrennung hier irrtümlich greift. Beim jeweiligen Band klären."
+   "he": "הבעל הבית",
+   "en": "the householder",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003515: Shakh CM 382, Vater als Mohel"
   },
   "הבי\"ן": {
    "he": "(ערבית) הקפה הטחון",
@@ -1572,10 +1572,10 @@
    "beleg": "Schutzeintrag, unverändert aus dem Bestand (ABGELEITET): verhindert die falsche Präfixauflösung über דל\"ת"
   },
   "הה\"ד": {
-   "he": "הוא הדין",
-   "en": "the same is the law",
+   "he": "הוא הדין | הדא הוא דכתיב",
+   "en": "the same is the law | this is what is written",
    "status": "KONTEXT",
-   "beleg": "RPL-0002495: „בל אפי' בערב ט\"ב ע\"ש ועל כן הה\"ד אם הוא שמש מטתו ודרכו תמיד “ – je Stelle entscheiden"
+   "beleg": "RPL-0002495: „בל אפי' בערב ט\"ב ע\"ש ועל כן הה\"ד אם הוא שמש מטתו ודרכו תמיד “ – je Stelle entscheiden · RPL-0003604: Midrash Naso – je Stelle entscheiden"
   },
   "הו\"ל": {
    "he": "הוה ליה",
@@ -1602,10 +1602,10 @@
    "beleg": "RPL-0001083: „מן תפילין, דהו\"ל מ\"ע שאין הז\"ג ונשים חייבות, ופירש“"
   },
   "הז\"ן": {
-   "he": "",
-   "en": "",
-   "status": "OFFEN",
-   "beleg": "Schutzeintrag: kommt in Band 04 nicht vor; verhindert, dass ein Band-04-Eintrag nach Präfixabtrennung hier irrtümlich greift. Beim jeweiligen Band klären."
+   "he": "השבעה נקיים",
+   "en": "the seven clean days",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003350: „לבדוק בסוף הז\"ן“"
   },
   "הח\"פ": {
    "he": "החתום פה",
@@ -1872,10 +1872,10 @@
    "beleg": "RPL-0000961: „ספת שבת, ולפ\"ז מותר להדיח הערינ\"ג אפילו במים חמין, כי“"
   },
   "הפ\"מ": {
-   "he": "הפרי מגדים",
-   "en": "the Peri Megadim",
-   "status": "GEKLAERT",
-   "beleg": "Schutzeintrag: bisherige Auflösung bleibt erhalten (sonst durch Präfixabtrennung eines Band-03-Eintrags verändert)"
+   "he": "הפרי מגדים | הפסד מרובה",
+   "en": "the Peri Megadim | a great loss",
+   "status": "KONTEXT",
+   "beleg": "Schutzeintrag: bisherige Auflösung bleibt erhalten (sonst durch Präfixabtrennung eines Band-03-Eintrags verändert) · RPL-0003310: YD, Verlustregel – je Stelle entscheiden"
   },
   "הפוליס\"ה": {
    "he": "(Fremdwort)",
@@ -2166,10 +2166,10 @@
    "beleg": "RPL-0002004: „בשבת ולא חייש לטלטול מוקצה, ואר\"ע מקום שחייבין על זדונו כרת ו“"
   },
   "ובא\"ד": {
-   "he": "",
-   "en": "",
-   "status": "OFFEN",
-   "beleg": "Schutzeintrag: kommt in Band 03 nicht vor; verhindert, dass ein Band-03-Eintrag nach Präfixabtrennung hier irrtümlich greift. Beim jeweiligen Band klären."
+   "he": "ובתוך הדברים (באמצע דבריו)",
+   "en": "and within his words",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003241: leitet Zitat aus demselben Brief ein"
   },
   "ובבהמ\"ק": {
    "he": "וב + בֵּית הַמִּקְדָּשׁ",
@@ -2202,10 +2202,10 @@
    "beleg": "Schutzeintrag, unverändert aus dem Bestand (ABGELEITET): verhindert die falsche Präfixauflösung über בי\"ד"
   },
   "ובכ\"מ": {
-   "he": "ו + בְּכַמָּה מְקוֹמוֹת",
-   "en": "in several places",
-   "status": "GEKLAERT",
-   "beleg": "Schutzeintrag, unverändert aus dem Bestand (ABGELEITET): verhindert die falsche Präfixauflösung über בכ\"מ"
+   "he": "בְּכַמָּה מְקוֹמוֹת | ובכסף משנה",
+   "en": "in several places | and in Kesef Mishneh",
+   "status": "KONTEXT",
+   "beleg": "Schutzeintrag, unverändert aus dem Bestand (ABGELEITET): verhindert die falsche Präfixauflösung über בכ\"מ · RPL-0003430: Rambam-Kommentar – je Stelle entscheiden"
   },
   "ובמש\"ז": {
    "he": "וב + משבצות זהב",
@@ -2358,10 +2358,10 @@
    "beleg": "RPL-0002084: „\"ט ראשון של חג בא גוי רץ מן ויריי\"א לשלנוקי ששלחוהו בעד אתרוג, “"
   },
   "וכ\"מ": {
-   "he": "וכן משמע",
-   "en": "and so it appears",
-   "status": "GEKLAERT",
-   "beleg": "RPL-0000823: „יטלו משם, ומניח מיד תש\"י, וכ\"מ בסי' כ\"ה עכ\"ל. ולפ\"“"
+   "he": "וכן משמע | וכסף משנה",
+   "en": "and so it appears | and Kesef Mishneh",
+   "status": "KONTEXT",
+   "beleg": "RPL-0000823: „יטלו משם, ומניח מיד תש\"י, וכ\"מ בסי' כ\"ה עכ\"ל. ולפ\"“ · RPL-0003430: Rambam-Kommentar – je Stelle entscheiden"
   },
   "וכ\"פ": {
    "he": "וכן פסק",
@@ -2418,10 +2418,10 @@
    "beleg": "Schutzeintrag: kommt in Band 03 nicht vor; verhindert, dass ein Band-03-Eintrag nach Präfixabtrennung hier irrtümlich greift. Beim jeweiligen Band klären."
   },
   "ול\"ש": {
-   "he": "",
-   "en": "",
-   "status": "OFFEN",
-   "beleg": "Schutzeintrag: kommt in Band 03 nicht vor; verhindert, dass ein Band-03-Eintrag nach Präfixabtrennung hier irrtümlich greift. Beim jeweiligen Band klären."
+   "he": "ולא שנא",
+   "en": "and there is no difference",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003364: „לא שנא … ול\"ש“"
   },
   "ולהב\"ח": {
    "he": "ולהבית חדש",
@@ -2718,10 +2718,10 @@
    "beleg": "RPL-0001531: „והיינו משום דאין עושין מצות ח\"ח, וס\"ל כנגד כלל זה לא“ – je Stelle entscheiden"
   },
   "ח\"י": {
-   "he": "חק יעקב / מספר 18",
-   "en": "Chok Yaakov / 18",
+   "he": "חק יעקב / מספר 18 | חות יאיר / חיים ביד",
+   "en": "Chok Yaakov / 18 | Chavot Yair",
    "status": "KONTEXT",
-   "beleg": "RPL-0001412: „לפ\"ז מ\"ש הגאון נו\"ב מ\"ב סי' ח\"י, בענין הריסת כותל המז“ – je Stelle entscheiden"
+   "beleg": "RPL-0001412: „לפ\"ז מ\"ש הגאון נו\"ב מ\"ב סי' ח\"י, בענין הריסת כותל המז“ – je Stelle entscheiden · RPL-0003481: Los des Chavot Yair – je Stelle entscheiden"
   },
   "ח\"כ": {
    "he": "א״כ (ט״ס)",
@@ -2796,10 +2796,10 @@
    "beleg": "RPL-0002204: „\"א והט\"ז דכן עיקר, וכ\"כ הרב חמ\"י וכ\"כ א\"ח דף ס\"ח, וגם המרדכי“"
   },
   "חס\"ל": {
-   "he": "חסד לאלפים",
-   "en": "Chesed LaAlafim",
-   "status": "GEKLAERT",
-   "beleg": "RPL-0001347: „גין ותועיל לנפטר, וכמ\"ש הרב חס\"ל דף ל\"ג, מצוה להניח לא“"
+   "he": "חסד לאלפים | חסד לאברהם (תאומים / אלקלעי)",
+   "en": "Chesed LaAlafim | Chesed LeAvraham (Te'omim / Alkalai)",
+   "status": "KONTEXT",
+   "beleg": "RPL-0001347: „גין ותועיל לנפטר, וכמ\"ש הרב חס\"ל דף ל\"ג, מצוה להניח לא“ · RPL-0003294: II 16:4 ausgeschrieben – je Stelle entscheiden"
   },
   "חק\"ל": {
    "he": "חקרי לב",
@@ -3384,10 +3384,10 @@
    "beleg": "RPL-0001420: „וראיתי להגר\"א מווילנא ז\"ל ביו\"ד ס\"ק“"
   },
   "להר\"ב": {
-   "he": "להרב",
-   "en": "the Rav",
-   "status": "GEKLAERT",
-   "beleg": "RPL-0003034: „ראיתי להר\"ב בש\"מ“"
+   "he": "להרב | לר' בצלאל (אשכנזי)",
+   "en": "the Rav | R. Betzalel (Ashkenazi)",
+   "status": "KONTEXT",
+   "beleg": "RPL-0003034: „ראיתי להר\"ב בש\"מ“ · RPL-0003525: Verfasser der Shitah Mekubetzet – je Stelle entscheiden"
   },
   "להרא\"ם": {
    "he": "ל + רַבִּי אֵלִיָּהוּ מִזְרָחִי",
@@ -3522,10 +3522,10 @@
    "beleg": "RPL-0001384: „בזה, דאיכא דס\"ל אע\"ג דליכא לפ\"ע מן התורה, איכא איסור“"
   },
   "לפו\"ד": {
-   "he": "לפום דינא",
-   "en": "according to the law",
+   "he": "לפום דינא | לפי עניות דעתי",
+   "en": "according to the law | in my poor opinion",
    "status": "KONTEXT",
-   "beleg": "RPL-0001376: „בו חילוק זה וכו', ולכך העלה לפו\"ד וכתב וז\"ל, כלל העולה“ – je Stelle entscheiden"
+   "beleg": "RPL-0001376: „בו חילוק זה וכו', ולכך העלה לפו\"ד וכתב וז\"ל, כלל העולה“ – je Stelle entscheiden · RPL-0003296: Bescheidenheitsformel – je Stelle entscheiden"
   },
   "לפי\"ד": {
    "he": "לפי דבריו / לפי דעת",
@@ -3654,10 +3654,10 @@
    "beleg": "RPL-0002310: „רה צדק שבעיר שמעתי מפי קדוש מ\"ר הרב הגדול מ\"ז אור הירח ז\"ל “ – je Stelle entscheiden"
   },
   "מא\"ז": {
-   "he": "",
-   "en": "",
-   "status": "OFFEN",
-   "beleg": "Schutzeintrag: kommt in Band 03 nicht vor; verhindert, dass ein Band-03-Eintrag nach Präfixabtrennung hier irrtümlich greift. Beim jeweiligen Band klären."
+   "he": "מאור זרוע",
+   "en": "from the Or Zarua",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003285: Hagahot in Sha'arei Dura"
   },
   "מאג\"ר": {
    "he": "(שם מקום) מאגאר",
@@ -3720,10 +3720,10 @@
    "beleg": "RPL-0001409: „יניא, ופרכינן פשיטה, ושנינן מה\"ד הני לאו לכבוד עבידי ל“"
   },
   "מה\"מ": {
-   "he": "מלאך המות",
-   "en": "the angel of death",
-   "status": "GEKLAERT",
-   "beleg": "RPL-0001200: „בות דף ע\"ז, שבקש ריב\"ל מן מה\"מ שיראהו מקומו בג\"ע,“"
+   "he": "מלאך המות | מהלכות מלכים",
+   "en": "the angel of death | of the Laws of Kings",
+   "status": "KONTEXT",
+   "beleg": "RPL-0001200: „בות דף ע\"ז, שבקש ריב\"ל מן מה\"מ שיראהו מקומו בג\"ע,“ · RPL-0003624: „הרמב\"ם בפ\"ט מה\"מ“ – je Stelle entscheiden"
   },
   "מה\"ק": {
    "he": "",
@@ -3870,10 +3870,10 @@
    "beleg": "RPL-0001288: „נים לנעול משום עונש, כמ\"ש מהרי\"ץ כיון דהחטא גרם כתונ“ – je Stelle entscheiden"
   },
   "מהרי\"ק": {
-   "he": "מורנו הרב רבי יוסף קולון",
-   "en": "the Maharik",
-   "status": "GEKLAERT",
-   "beleg": "RPL-0000825: „ם יועיל, והביא ראיה מדברי מהרי\"ק ז\"ל וקצת גדולי הדור“"
+   "he": "מורנו הרב רבי יוסף קולון | מורנו הרב ר' יוסף קורקוס",
+   "en": "the Maharik | our teacher the Rav R. Y. Corcos",
+   "status": "KONTEXT",
+   "beleg": "RPL-0000825: „ם יועיל, והביא ראיה מדברי מהרי\"ק ז\"ל וקצת גדולי הדור“ · RPL-0003431: Kommentar zu Hilkhot Kelim – je Stelle entscheiden"
   },
   "מהריב\"ש": {
    "he": "מהריב״ש",
@@ -4770,10 +4770,10 @@
    "beleg": "RPL-0002196: „כוכבים בעבור תיקון חטא האשה פב\"פ שחטאה בעין שופך דם האדם באד“ – je Stelle entscheiden"
   },
   "פה\"א": {
-   "he": "פרי האדמה",
-   "en": "(the berakhah over) the fruit of the ground / Peri HaAdamah (work)",
+   "he": "פרי האדמה | פרי הארץ",
+   "en": "(the berakhah over) the fruit of the ground / Peri HaAdamah (work) | Peri HaAretz",
    "status": "KONTEXT",
-   "beleg": "RPL-0001487: „שיש בו ספק, אם הוא פה\"ע או פה\"א, שיברך תחלה פה\"ע על ה“ – je Stelle entscheiden"
+   "beleg": "RPL-0001487: „שיש בו ספק, אם הוא פה\"ע או פה\"א, שיברך תחלה פה\"ע על ה“ – je Stelle entscheiden · RPL-0003480: Responsenwerk – je Stelle entscheiden"
   },
   "פה\"ג": {
    "he": "פרי הגפן",
@@ -4884,10 +4884,10 @@
    "beleg": "RPL-0001675: „ל כתב, על כן מי שרוצה להיות הפצל\"ש עמו, דהיינו הריז\"ה, א“"
   },
   "פר\"ת": {
-   "he": "פרי חדש (פר\"ח)",
-   "en": "the Peri Chadash (misprint for פר\"ח)",
-   "status": "GEKLAERT",
-   "beleg": "RPL-0001372: „, בהכי איירי, ומה שפקפק הרב פר\"ת בזה וכתב למה לא פירש“"
+   "he": "פרי חדש (פר\"ח) | פרי תואר",
+   "en": "the Peri Chadash (misprint for פר\"ח) | Peri To'ar",
+   "status": "KONTEXT",
+   "beleg": "RPL-0001372: „, בהכי איירי, ומה שפקפק הרב פר\"ת בזה וכתב למה לא פירש“ · RPL-0003637: dort von פר\"ח unterschieden; III 6:5 ausgeschrieben – je Stelle entscheiden"
   },
   "פרתק\"אל": {
    "he": "פרתקאל",
@@ -5304,10 +5304,10 @@
    "beleg": "RPL-0000822: „, רבי אחא בר פפא בעי קומי ר\"ז אפילו הקדים תש\"ר לת“ – je Stelle entscheiden"
   },
   "ר\"ט": {
-   "he": "מספר 209",
-   "en": "209 (number / place)",
+   "he": "מספר 209 | רייכסטאלר",
+   "en": "209 (number / place) | Reichsthaler",
    "status": "KONTEXT",
-   "beleg": "RPL-0001215: „\"ז כנז' בזוהר פ' ויקהל דף ר\"ט שנעשה מאש ומים עלאי“ – in Band 02 nur Stellenzahl (1 Treffer)"
+   "beleg": "RPL-0001215: „\"ז כנז' בזוהר פ' ויקהל דף ר\"ט שנעשה מאש ומים עלאי“ – in Band 02 nur Stellenzahl (1 Treffer) · RPL-0003481: Währung im Los – je Stelle entscheiden"
   },
   "רא\"א": {
    "he": "רבי אליעזר / אלעזר אומר",
@@ -5646,10 +5646,10 @@
    "beleg": "RPL-0000769: שער ג׳; sonst Stellenzahl 303 – je Stelle entscheiden"
   },
   "ש\"ד": {
-   "he": "304",
-   "en": "304 (chapter)",
+   "he": "304 | שערי דורא",
+   "en": "304 (chapter) | Sha'arei Dura",
    "status": "KONTEXT",
-   "beleg": "RPL-0002021: „י' ש\"ז, ועיין מ\"ש בב\"י בסי' ש\"ד בשם הרב המגיד ז\"ל. ועל כן ג“ – je Stelle entscheiden"
+   "beleg": "RPL-0002021: „י' ש\"ז, ועיין מ\"ש בב\"י בסי' ש\"ד בשם הרב המגיד ז\"ל. ועל כן ג“ – je Stelle entscheiden · RPL-0003285: „הגהות ש\"ד“ – je Stelle entscheiden"
   },
   "ש\"ה": {
    "he": "מספר 305",
@@ -5658,16 +5658,16 @@
    "beleg": "RPL-0001047: „שבות דרבנן, וכדאיתא בסי' ש\"ה סעיף כ\"ב, מ\"מ הכא א“ – in Band 02 nur Stellenzahl (4 Treffer)"
   },
   "ש\"ז": {
-   "he": "מספר 307",
-   "en": "307 (number / place)",
+   "he": "מספר 307 | שכבת זרע / ר' שניאור זלמן",
+   "en": "307 (number / place) | seed / R. Sh. Z. (R. Shneur Zalman)",
    "status": "KONTEXT",
-   "beleg": "RPL-0000956: „ע\"י גוי משום פסידא, ובסי' ש\"ז סוף ס\"ק ז' כתב וז\"ל“ – in Band 02 nur Stellenzahl (6 Treffer)"
+   "beleg": "RPL-0000956: „ע\"י גוי משום פסידא, ובסי' ש\"ז סוף ס\"ק ז' כתב וז\"ל“ – in Band 02 nur Stellenzahl (6 Treffer) · RPL-0003360: II 26:8 Shulchan Arukh des R. Sh. Z. – je Stelle entscheiden"
   },
   "ש\"ח": {
-   "he": "שמלה חדשה | 308",
-   "en": "Simlah Chadashah | 308",
+   "he": "שמלה חדשה | 308 | שאלת חלום",
+   "en": "Simlah Chadashah | 308 | a dream question",
    "status": "KONTEXT",
-   "beleg": "RPL-0001104: „הנז', שכתב מרן בשה\"ט סי' ש\"ח סעיף ג', בכלי שמלאכ“ – je Stelle entscheiden"
+   "beleg": "RPL-0001104: „הנז', שכתב מרן בשה\"ט סי' ש\"ח סעיף ג', בכלי שמלאכ“ – je Stelle entscheiden · RPL-0003489: Traumfrage – je Stelle entscheiden"
   },
   "ש\"ט": {
    "he": "מספר 309",
@@ -5676,10 +5676,10 @@
    "beleg": "RPL-0000993: „דברי הגאון מג\"א ז\"ל בסי' ש\"ט ס\"ק י\"ז, גבי מקבץ ד“"
   },
   "ש\"י": {
-   "he": "שב יעקב | (תפלין) של יד | 310",
-   "en": "Shav Yaakov | (the tefillin) of the hand | 310",
+   "he": "שב יעקב | (תפלין) של יד | 310 | שבות יעקב",
+   "en": "Shav Yaakov | (the tefillin) of the hand | 310 | Shevut Yaakov",
    "status": "KONTEXT",
-   "beleg": "RPL-0002661: „הגאון ש\"י הנז'“ (Shav Yaakov); Tefillin RPL-0000823"
+   "beleg": "RPL-0002661: „הגאון ש\"י הנז'“ (Shav Yaakov); Tefillin RPL-0000823 · RPL-0003204: Zusammenhang der Trauergesetze – je Stelle entscheiden"
   },
   "ש\"מ": {
    "he": "שמע מינה | 340",
@@ -6234,10 +6234,10 @@
    "beleg": "RPL-0000859: „דכי הנז', מצינו בש\"ע בסי' תרל\"ט סעיף וא\"ו, היה אוכל“"
   },
   "תרמ\"א": {
-   "he": "641 (צ״ל תרע״א)",
-   "en": "641 (read: 671)",
+   "he": "641 (צ״ל תרע״א) | טרמה (ערבית)",
+   "en": "641 (read: 671) | tarma (an open portico)",
    "status": "KONTEXT",
-   "beleg": "RPL-0002501: „\"ש מרן הקדוש בשה\"ט בא\"ח סי' תרמ\"א ס\"ג נר שיש לו ב' פיות עולה “ – je Stelle entscheiden"
+   "beleg": "RPL-0002501: „\"ש מרן הקדוש בשה\"ט בא\"ח סי' תרמ\"א ס\"ג נר שיש לו ב' פיות עולה “ – je Stelle entscheiden · RPL-0003546: „שקורין בערבי תרמ\"א“ – je Stelle entscheiden"
   },
   "תרנ\"א": {
    "he": "651",
@@ -8068,6 +8068,834 @@
    "en": "",
    "status": "OFFEN",
    "beleg": "Volume IV, Even HaEzer 1:73: Schutzeintrag, Auflösung aus Band 05 passt hier nicht; beim jeweiligen Band klären"
+  },
+  "תש\"ן": {
+   "he": "מספר 750",
+   "en": "750 (number)",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003166: drei Teile zu je 250 Qirsh"
+  },
+  "תת\"ק": {
+   "he": "מספר 900",
+   "en": "900 (number)",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003166: Rechnung des Segments"
+  },
+  "הש\"ת": {
+   "he": "השם יתברך",
+   "en": "the Blessed Name",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003176: „יחשוב לו הש\"ת כאלו“"
+  },
+  "עד\"ר": {
+   "he": "על דעת רבים",
+   "en": "on the mind of the many",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003185: Gelübde על דעת רבים, Fachausdruck"
+  },
+  "סכ\"א": {
+   "he": "סעיף כ\"א",
+   "en": "se'if 21",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003193: „בש\"ע סכ\"א“"
+  },
+  "בעוב\"י": {
+   "he": "בעיר ואם בישראל",
+   "en": "in the city and mother in Israel",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003199: Ehrentitel vor קושטא"
+  },
+  "באה\"ט": {
+   "he": "באר היטב / בהגהות הטור",
+   "en": "Ba'er Hetev / in the glosses on the Tur",
+   "status": "KONTEXT",
+   "beleg": "RPL-0003213: Kommentar zum Shulchan Arukh, neben Shakh; bei Knesset HaGedolah die Glossen zum Tur"
+  },
+  "שמו\"ת": {
+   "he": "שנים מקרא ואחד תרגום",
+   "en": "twice the verse and once the Targum",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003215: im selben Segment ausgeschrieben"
+  },
+  "בשמו\"ת": {
+   "he": "בשנים מקרא ואחד תרגום",
+   "en": "with twice the verse and once the Targum",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003215: im selben Segment ausgeschrieben"
+  },
+  "דמהרש\"ל": {
+   "he": "ד + מהרש\"ל (ר' שלמה לוריא)",
+   "en": "the Maharshal",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003215: Präfixform von מהרש\"ל"
+  },
+  "והרח\"ש": {
+   "he": "והרא\"ש (טעות דפוס)",
+   "en": "the Rosh (misprint for והרא\"ש)",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003219: 54:4 druckt והרא\"ש für dieselbe Aufzählung"
+  },
+  "והר\"ך": {
+   "he": "והר\"ן (טעות דפוס)",
+   "en": "the Ran (misprint for והר\"ן)",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003219: Druck verwechselt ך und ן"
+  },
+  "ואהמ\"ר": {
+   "he": "ואחרי המחילה רבה",
+   "en": "and after the great pardon",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003220: „ואהמ\"ר מכבוד תורתו“"
+  },
+  "ארבב\"ח": {
+   "he": "אמר רבה בר בר חנה",
+   "en": "Rabbah bar bar Chanah said",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003238: Talmudstelle Yoma 66b"
+  },
+  "אבד\"ק": {
+   "he": "אב בית דין קהילת קודש",
+   "en": "head of the beit din of the holy congregation",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003240: Titel vor צאנז"
+  },
+  "האבד\"ק": {
+   "he": "האב בית דין קהילת קודש",
+   "en": "the head of the beit din of the holy congregation",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003241: Titel vor צאנז"
+  },
+  "אחדש\"ו": {
+   "he": "אחרי דרישת שלומו וטובו",
+   "en": "after inquiring of his peace and welfare",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003241: Briefeingang"
+  },
+  "חכמז\"ל": {
+   "he": "חכמינו זכרונם לברכה",
+   "en": "our Sages, of blessed memory",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003241: „בדברי חכמז\"ל“"
+  },
+  "ואז\"ל": {
+   "he": "ואנשי/וחכמינו ז\"ל",
+   "en": "and our Sages, of blessed memory",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003241: sinngemäß, Auflösung im Einzelnen nicht gesichert"
+  },
+  "גמלמ\"א": {
+   "he": "ג'מג'מה (ערבית: גולגולת)",
+   "en": "jumjumah (Arabic: skull)",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003250: für גולגלתא gesetzt"
+  },
+  "חו\"י": {
+   "he": "חות יאיר",
+   "en": "Chavot Yair",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003253: „הגאון חו\"י סי' ר\"י“"
+  },
+  "צע\"ג": {
+   "he": "צריך עיון גדול",
+   "en": "it requires great study",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003259: Standardkürzel"
+  },
+  "אחז\"ל": {
+   "he": "אמרו חכמינו ז\"ל",
+   "en": "our Sages, of blessed memory, said",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003265: „וכבר אחז\"ל“"
+  },
+  "עמשכ\"ב": {
+   "he": "על מה שכתוב בתורה",
+   "en": "against what is written in the Torah",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003265: „מתנה עמשכ\"ב ותנאו בטל“"
+  },
+  "ריצב\"א": {
+   "he": "רבי יצחק בן אברהם",
+   "en": "the Ritzba",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003268: Tosafist, neben Behag und Rashbatz"
+  },
+  "מהרע\"ס": {
+   "he": "מורנו הרב ר' עבדאללה סומך",
+   "en": "our teacher R. Abdallah Somekh",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003272: „פה עירינו“, Zivchei Tzedek"
+  },
+  "דמ\"ס": {
+   "he": "דמר סבר",
+   "en": "that one master thinks",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003272: Gegenüberstellung דמ\"ס … ומ\"ס"
+  },
+  "ומ\"ס": {
+   "he": "ומר סבר",
+   "en": "and one master thinks",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003272: Gegenüberstellung דמ\"ס … ומ\"ס"
+  },
+  "עשב\"א": {
+   "he": "עשבה (ערבית)",
+   "en": "ushbah (a medicinal herb drink)",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003287: arabischer Name"
+  },
+  "הקימ\"א": {
+   "he": "אלכימיה",
+   "en": "alchemy",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003289: „בעלי הקימ\"א“"
+  },
+  "אלוי\"ן": {
+   "he": "אלוין (צריף)",
+   "en": "alum",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003290: „בצריף שקורין האלוי\"ן“"
+  },
+  "האלוי\"ן": {
+   "he": "אלוין (צריף)",
+   "en": "alum",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003290: „בצריף שקורין האלוי\"ן“"
+  },
+  "בהאלוי\"ן": {
+   "he": "באלוין (צריף)",
+   "en": "with alum",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003291: wie 4:4"
+  },
+  "בהאליו\"ן": {
+   "he": "באלוין (צריף)",
+   "en": "with alum",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003290: Druckvariante von האלוי\"ן"
+  },
+  "חי\"ד": {
+   "he": "חלק יורה דעה",
+   "en": "the part of Yoreh Deah",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003294: „מעשה אברהם חי\"ד סי' למ\"ד“"
+  },
+  "בחיו\"ד": {
+   "he": "בחלק יורה דעה",
+   "en": "in the part of Yoreh Deah",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003294: Chesed LeAvraham"
+  },
+  "מהרהח\"ף": {
+   "he": "מורנו הרב ר' חיים פלאג'י",
+   "en": "our teacher the Rav R. Ch. Palagi",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003294: Zitat aus Ruach Chayim"
+  },
+  "התו\"ח": {
+   "he": "התורת חטאת",
+   "en": "the Torat Chatat",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003298: Werk des Rema"
+  },
+  "דהתו\"ח": {
+   "he": "דהתורת חטאת",
+   "en": "that the Torat Chatat",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003297: Werk des Rema"
+  },
+  "קה\"י": {
+   "he": "קהלת יהודה",
+   "en": "Kohelet Yehudah",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003310: wie Band 05"
+  },
+  "סס\"י": {
+   "he": "סוף סימן",
+   "en": "the end of the chapter",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003310: „וכדלקמן סס\"י ק\"ג“"
+  },
+  "חנ\"נ": {
+   "he": "חתיכה נעשית נבלה",
+   "en": "the piece itself becomes nevelah",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003311: Fachausdruck"
+  },
+  "נטל\"פ": {
+   "he": "נותן טעם לפגם",
+   "en": "it gives a taste for spoiling",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003318: Fachausdruck"
+  },
+  "דנטל\"פ": {
+   "he": "דנותן טעם לפגם",
+   "en": "that it gives a taste for spoiling",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003318: Fachausdruck"
+  },
+  "דבב\"ח": {
+   "he": "דבשר בחלב",
+   "en": "that meat in milk",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003318: Thema des Siman"
+  },
+  "בבב\"ח": {
+   "he": "בבשר בחלב",
+   "en": "with meat in milk",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003318: Thema des Siman"
+  },
+  "לבב\"ח": {
+   "he": "לבשר בחלב",
+   "en": "to meat in milk",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003637: Thema des Siman"
+  },
+  "גו\"ש": {
+   "he": "גמור ושלם",
+   "en": "complete and full",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003342: „שטר חיוב גו\"ש“"
+  },
+  "ריב\"ן": {
+   "he": "רבי יהודה בר נתן / רבי יוחנן בן נורי",
+   "en": "the Rivan / R. Yochanan ben Nuri",
+   "status": "KONTEXT",
+   "beleg": "RPL-0003351: in Hagahot Maimoniyot; in CM vermutlich R. Yochanan ben Nuri"
+  },
+  "ז\"נ": {
+   "he": "שבעה נקיים",
+   "en": "seven clean days",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003354: „התחילה למנות ז\"נ“"
+  },
+  "פמ\"א": {
+   "he": "פרח מטה אהרן",
+   "en": "Perach Matteh Aharon",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003386: im Siman ausgeschrieben"
+  },
+  "כ\"ס": {
+   "he": "כתב סופר / האותיות כ\"ס",
+   "en": "Ketav Sofer / the letters kaf samekh",
+   "status": "KONTEXT",
+   "beleg": "RPL-0003390: im Siman ausgeschrieben; Band 07 Buchstaben"
+  },
+  "דלהרמב\"ם": {
+   "he": "דלהרמב\"ם",
+   "en": "that according to the Rambam",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003394: Präfixform von הרמב\"ם"
+  },
+  "ורמש\"א": {
+   "he": "ורמ\"א (טעות דפוס)",
+   "en": "and the Rema (misprint for ורמ\"א)",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003397: Tur, Rashal und Rema"
+  },
+  "נוב\"י": {
+   "he": "נודע ביהודה",
+   "en": "Noda BiYehudah",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003400: „נוב\"י קמא“"
+  },
+  "בהנה\"ה": {
+   "he": "בהגה\"ה (טעות דפוס)",
+   "en": "in the gloss (misprint for בהגה\"ה)",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003406: Glosse des Rema"
+  },
+  "ומט\"י": {
+   "he": "ומטה יוסף",
+   "en": "and Matteh Yosef",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003413: neben Magen Avraham zum Radbaz"
+  },
+  "ט\"א": {
+   "he": "טומאת אוכלין",
+   "en": "(the Laws of) Impurity of Foods",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003416: „הרמב\"ם … בפ\"א מה' ט\"א“"
+  },
+  "מה\"כ": {
+   "he": "מהלכות כלים",
+   "en": "of the Laws of Vessels",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003430: „רמב\"ם בפ\"ט מה\"כ“"
+  },
+  "כשפ\"ה": {
+   "he": "כשפופרת הנוד",
+   "en": "as the tube of a skin-bottle",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003448: Maß der Mikveh-Öffnung"
+  },
+  "עג\"ק": {
+   "he": "על גבי קרקע",
+   "en": "upon the ground",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003448: „להעמיד התיבה עג\"ק“"
+  },
+  "עמ\"ל": {
+   "he": "על מנת להטפיח",
+   "en": "(damp enough) to make damp",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003451: „בטופח עמ\"ל“"
+  },
+  "פתיל\"י": {
+   "he": "פתילי (ערבית)",
+   "en": "fatili (wicks)",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003456: arabischer Name"
+  },
+  "וכ\"נ": {
+   "he": "וכן נראה",
+   "en": "and so it appears",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003466: „וכ\"נ ע\"ש“"
+  },
+  "ותי\"ג": {
+   "he": "ומספר 413",
+   "en": "413 (number)",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003466: Responsen des Rashba 166, 413, 825"
+  },
+  "ותתכ\"ה": {
+   "he": "ומספר 825",
+   "en": "825 (number)",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003466: Responsen des Rashba 166, 413, 825"
+  },
+  "קו\"ל": {
+   "he": "קיימא לן (טעות דפוס)",
+   "en": "we hold (misprint for קי\"ל)",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003475: „דלעולם קו\"ל כרב ששת“"
+  },
+  "נצי\"ב": {
+   "he": "יא נציב (ערבית)",
+   "en": "(ya) nasib (a lottery)",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003480: „גורל שקורין י\"א נצי\"ב“"
+  },
+  "דאמ\"א": {
+   "he": "דאמה",
+   "en": "dama (draughts)",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003486: Name eines Brettspiels"
+  },
+  "קמ\"אר": {
+   "he": "קמאר (ערבית)",
+   "en": "qumar (gambling)",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003487: arabischer Name"
+  },
+  "מהסט\"א": {
+   "he": "מהסטרא אחרא",
+   "en": "from the Sitra Achra",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003487: „קליפית אחוזות מהסט\"א“"
+  },
+  "יעש\"ב": {
+   "he": "יעויין שם באריכות",
+   "en": "see there at length",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003487: Verweisformel"
+  },
+  "השד\"ר": {
+   "he": "השלוח דרבנן",
+   "en": "the emissary of the Rabbis",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003491: „החכם השד\"ר“"
+  },
+  "בעת\"ק": {
+   "he": "בעיר הקודש",
+   "en": "in the holy city",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003510: vor ירושלים"
+  },
+  "מהר\"ף": {
+   "he": "מורנו הרב ר' פנחס",
+   "en": "our teacher the Rav R. P. (Pinchas Horowitz)",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003516: Verfasser von ספר המקנה"
+  },
+  "בסי\"ד": {
+   "he": "בסוף דבריו (טעות דפוס)",
+   "en": "at the end of his words (misprint for בסו\"ד)",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003516: „וכתב בסי\"ד וז\"ל“"
+  },
+  "מט\"מ": {
+   "he": "מטה משה",
+   "en": "Matteh Moshe",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003521: Quelle des Magen Avraham 658"
+  },
+  "ע\"ת": {
+   "he": "מספר 470 (ת\"ע)",
+   "en": "470 (chapter, letters transposed)",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003539: Fasten der Erstgeborenen, OC 470"
+  },
+  "כי\"ף": {
+   "he": "כרתי ופלתי (טעות דפוס)",
+   "en": "Kereti UPeleti (misprint for כו\"ף)",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003541: 35:2 druckt כו\"ף"
+  },
+  "הירי\"ד": {
+   "he": "היריד",
+   "en": "the fair",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003562: „משך ימי הירי\"ד“"
+  },
+  "תיר\"א": {
+   "he": "תיריא",
+   "en": "Tirya (city)",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003569: Knesset HaGedolah, „פה תיר\"א“"
+  },
+  "מהרד\"ח": {
+   "he": "מורנו הרב ר' דוד חזן",
+   "en": "our teacher the Rav R. D. Chazan",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003578: Verfasser von ישרי לב und נדיב לב (Band 07, 08)"
+  },
+  "בלי\"ק": {
+   "he": "בלק (חותמת)",
+   "en": "with lak (sealing wax)",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003581: neben שעוה"
+  },
+  "בפכ\"א": {
+   "he": "בפרק כ\"א",
+   "en": "in chapter 21",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003587: Maggid Mishneh, Issurei Biah 21"
+  },
+  "במכ\"ש": {
+   "he": "במכל שכן",
+   "en": "all the more so",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003600: „במכ\"ש ודוק“"
+  },
+  "ארשב\"ן": {
+   "he": "אמר רבי שמואל בר נחמני",
+   "en": "R. Shmuel bar Nachman said",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003603: Shabbat 55b"
+  },
+  "אצפ\"ר": {
+   "he": "אצפר (ערבית)",
+   "en": "asfar (yellow)",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003617: „בערבי אצפ\"ר“"
+  },
+  "דמיי\"ן": {
+   "he": "דמיין",
+   "en": "(Frankfurt) am Main",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003622: Chatam Sofer, „בפ\"פ דמיי\"ן“"
+  },
+  "צאבו\"ן": {
+   "he": "צאבון (ערבית: סבון)",
+   "en": "sabun (soap)",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003627: „מעשה הבורית שקורין צאבו\"ן“"
+  },
+  "קל\"י": {
+   "he": "קלי (ערבית)",
+   "en": "kali (an alkaline ash)",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003628: „בערבי קל\"י“, Zutat der Seife"
+  },
+  "הקל\"י": {
+   "he": "הקלי (ערבית)",
+   "en": "the kali (an alkaline ash)",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003628: „בערבי קל\"י“, Zutat der Seife"
+  },
+  "דכשהיס\"ב": {
+   "he": "דכשהיד סולדת בו",
+   "en": "that when the hand recoils from it",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003638: Siftei Da'at"
+  },
+  "לק\"מ": {
+   "he": "לא קשיא מידי",
+   "en": "there is no difficulty at all",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003318: Widerlegungsformel, keine Zahl"
+  },
+  "ולק\"מ": {
+   "he": "ולא קשיא מידי",
+   "en": "and there is no difficulty at all",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003542: Widerlegungsformel, keine Zahl"
+  },
+  "דלק\"מ": {
+   "he": "דלא קשיא מידי",
+   "en": "that there is no difficulty at all",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003297: Widerlegungsformel, keine Zahl"
+  },
+  "המק\"ט": {
+   "he": "המקבל טומאה",
+   "en": "that which receives impurity",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003420: Mikveh-Leitung"
+  },
+  "ומק\"ט": {
+   "he": "ומקבל טומאה",
+   "en": "and receives impurity",
+   "status": "GEKLAERT",
+   "beleg": "RPL-0003421: Mikveh-Leitung"
+  },
+  "הג\"מ": {
+   "he": "",
+   "en": "",
+   "status": "OFFEN",
+   "beleg": "RPL-0003199: Initialen H. G. M. in „זכר דבר הג\"מ“ nicht aufgelöst; II 35:6 Hagahot Maimoniyot"
+  },
+  "ה\"אם": {
+   "he": "",
+   "en": "",
+   "status": "OFFEN",
+   "beleg": "RPL-0003200: Abteilungsangabe in Zakhor LeAvraham"
+  },
+  "עס\"י": {
+   "he": "",
+   "en": "",
+   "status": "OFFEN",
+   "beleg": "RPL-0003225: vermutlich עיין סוף סימן"
+  },
+  "ועס\"י": {
+   "he": "",
+   "en": "",
+   "status": "OFFEN",
+   "beleg": "RPL-0003225: vermutlich ועיין סוף סימן"
+  },
+  "א\"ע": {
+   "he": "",
+   "en": "",
+   "status": "OFFEN",
+   "beleg": "RPL-0003241: Rashba, „בפ\"ע א\"ע“"
+  },
+  "הרומ\"ז": {
+   "he": "",
+   "en": "",
+   "status": "OFFEN",
+   "beleg": "RPL-0003243: Wortspiel oder Kürzel"
+  },
+  "מוהר\"ג": {
+   "he": "",
+   "en": "",
+   "status": "OFFEN",
+   "beleg": "RPL-0003352: in Sidrei Taharah zitierter Gaon"
+  },
+  "מהרל\"ף": {
+   "he": "",
+   "en": "",
+   "status": "OFFEN",
+   "beleg": "RPL-0003390: neben R. Nissan genannt, Person nicht bestimmt"
+  },
+  "גאוו\"ן": {
+   "he": "",
+   "en": "",
+   "status": "OFFEN",
+   "beleg": "RPL-0003470: altdeutsches Wort im Sefer Chasidim"
+  },
+  "מ\"ץ": {
+   "he": "",
+   "en": "",
+   "status": "OFFEN",
+   "beleg": "RPL-0003487: Werk, „ספר מ\"ץ ח\"ב“"
+  },
+  "מהרר\"ף": {
+   "he": "",
+   "en": "",
+   "status": "OFFEN",
+   "beleg": "RPL-0003570: zitiert von R. A. Palagi in Chikrei Lev"
+  },
+  "י\"כו": {
+   "he": "",
+   "en": "",
+   "status": "OFFEN",
+   "beleg": "RPL-0003576: Zahl verderbt, 10 oder 26"
+  },
+  "רל\"ס": {
+   "he": "",
+   "en": "",
+   "status": "OFFEN",
+   "beleg": "RPL-0003649: zitiert in Minchat Yaakov"
+  },
+  "מהר\"ע": {
+   "he": "מורנו הרב ר' ע' (מפאנו: ר' מנחם עזריה)",
+   "en": "our teacher the Rav R. A. (of Fano)",
+   "status": "KONTEXT",
+   "beleg": "RPL-0003172: „מהר\"ע מפאנו“ – je Stelle entscheiden"
+  },
+  "בת\"ה": {
+   "he": "תרומת הדשן | בתורת האדם (להרמב\"ן)",
+   "en": "Terumat HaDeshen | in Torat HaAdam (of the Ramban)",
+   "status": "KONTEXT",
+   "beleg": "RPL-0003202: Ramban, Trauergesetze – je Stelle entscheiden"
+  },
+  "בש\"ץ": {
+   "he": "שליח צבור / שאלת צרכיו | (ספר) שלמי צבור / ברכה שאינה צריכה",
+   "en": "the prayer leader / the asking of one's needs | (in) Shalmei Tzibbur / a berakhah that is not needed",
+   "status": "KONTEXT",
+   "beleg": "RPL-0003272: I 54:11 Shalmei Tzibbur; II 2:9–14 Berakhah – je Stelle entscheiden"
+  },
+  "מהרא\"ש": {
+   "he": "רַבֵּנוּ אָשֵׁר | מורנו הרב ר' א' ש'",
+   "en": "the Rosh (Rabbenu Asher) | our teacher R. A. Sh.",
+   "status": "KONTEXT",
+   "beleg": "RPL-0003220: Verfasser von Divrei Shalom – je Stelle entscheiden"
+  },
+  "מהרי\"ט": {
+   "he": "מורנו הרב רבי יוסף טראני | מורנו הרב ר' יצחק טייב",
+   "en": "the Maharit | our teacher R. Yitzchak Tayeb",
+   "status": "KONTEXT",
+   "beleg": "RPL-0003227: Verfasser von Erekh HaShulchan – je Stelle entscheiden"
+  },
+  "דבהפ\"מ": {
+   "he": "הפרי מגדים | דבהפסד מרובה",
+   "en": "the Peri Megadim | that with a great loss",
+   "status": "KONTEXT",
+   "beleg": "RPL-0003310: YD, Verlustregel – je Stelle entscheiden"
+  },
+  "בב\"ח": {
+   "he": "בַּיִת חָדָשׁ | בשר בחלב",
+   "en": "the Bah (Bayit Hadash, R. Yoel Sirkes) | meat in milk",
+   "status": "KONTEXT",
+   "beleg": "RPL-0003300: YD 87 – je Stelle entscheiden"
+  },
+  "מ\"א": {
+   "he": "מַיִם אַחֲרוֹנִים | 41 | מורי אבי (?) | מאכלות אסורות",
+   "en": "mayim acharonim | 41 | my master and father (?) | Forbidden Foods (Laws of)",
+   "status": "KONTEXT",
+   "beleg": "RPL-0003318: „מה' מ\"א“ – je Stelle entscheiden"
+  },
+  "כר\"ח": {
+   "he": "רֹאשׁ חֹדֶשׁ | רַבִּי חִיָּא | כרבי חנינא",
+   "en": "Rosh Chodesh | Rabbi Chiyya | like R. Chanina",
+   "status": "KONTEXT",
+   "beleg": "RPL-0003351: Nidah 68b – je Stelle entscheiden"
+  },
+  "בפ\"פ": {
+   "he": "פתחון פה | בפרנקפורט",
+   "en": "an opening of the mouth | in Frankfurt",
+   "status": "KONTEXT",
+   "beleg": "RPL-0003622: „בפ\"פ דמיי\"ן“ – je Stelle entscheiden"
+  },
+  "מק\"ט": {
+   "he": "מספר 109 | מקבל טומאה",
+   "en": "109 (number / place) | receives impurity",
+   "status": "KONTEXT",
+   "beleg": "RPL-0003422: Mikveh-Leitung – je Stelle entscheiden"
+  },
+  "ורו\"מ": {
+   "he": "רום מעלתו | ורום מעלתם",
+   "en": "his exalted honour | and your eminences",
+   "status": "KONTEXT",
+   "beleg": "RPL-0003446: „ודברי ורו\"מ“ (Anrede in der Mehrzahl) – je Stelle entscheiden"
+  },
+  "מד\"ה": {
+   "he": "דִּבּוּר הַמַּתְחִיל | מדרכי האמורי",
+   "en": "s.v. (the comment beginning) | of the ways of the Amorite",
+   "status": "KONTEXT",
+   "beleg": "RPL-0003466: Aberglaube, Shabbat 67 – je Stelle entscheiden"
+  },
+  "במ\"א": {
+   "he": "מַיִם אַחֲרוֹנִים | 41 | מורי אבי (?) | במקום אחר",
+   "en": "mayim acharonim | 41 | my master and father (?) | in another place",
+   "status": "KONTEXT",
+   "beleg": "RPL-0003222: Selbstverweis – je Stelle entscheiden"
+  },
+  "ות\"ש": {
+   "he": "תא שמע | ותבואות שור",
+   "en": "come and hear | and Tevuot Shor",
+   "status": "KONTEXT",
+   "beleg": "RPL-0003515: neben Simlah Chadashah – je Stelle entscheiden"
+  },
+  "הר\"מ": {
+   "he": "רַבִּי מֵאִיר | רבינו מאיר (הלוי)",
+   "en": "Rabbi Meir | Rabbenu Meir (HaLevi)",
+   "status": "KONTEXT",
+   "beleg": "RPL-0003525: Ritva zu Makkot – je Stelle entscheiden"
+  },
+  "הפר\"ת": {
+   "he": "פרי חדש (פר\"ח) | פרי תואר",
+   "en": "the Peri Chadash (misprint for פר\"ח) | Peri To'ar",
+   "status": "KONTEXT",
+   "beleg": "RPL-0003640: YD 105 – je Stelle entscheiden"
+  },
+  "ופר\"ת": {
+   "he": "פרי חדש (פר\"ח) | ופרי תואר",
+   "en": "the Peri Chadash (misprint for פר\"ח) | and Peri To'ar",
+   "status": "KONTEXT",
+   "beleg": "RPL-0003311: neben ופר\"ח genannt – je Stelle entscheiden"
+  },
+  "בא\"י": {
+   "he": "בארץ ישראל | ברוך אתה ה׳ | באיסיקל",
+   "en": "in the Land of Israel | Blessed are You, HaShem (in a berakhah) | bicycle",
+   "status": "KONTEXT",
+   "beleg": "RPL-0003599: „בא\"י סכ\"ל“ – je Stelle entscheiden"
+  },
+  "בל\"א": {
+   "he": "מספר 31 | בלשון אשכנז",
+   "en": "31 (number / place) | in the language of Ashkenaz",
+   "status": "KONTEXT",
+   "beleg": "RPL-0003620: Rema YD 188 – je Stelle entscheiden"
+  },
+  "וק\"ו": {
+   "he": "מספר 106 | וקל וחומר",
+   "en": "106 (number / place) | and from minor to major",
+   "status": "KONTEXT",
+   "beleg": "RPL-0003614: „כ\"ש וק\"ו“ – je Stelle entscheiden"
+  },
+  "ומה\"ט": {
+   "he": "הלכה ט׳ | ומהאי טעמא",
+   "en": "halakhah 9 | and for this reason",
+   "status": "KONTEXT",
+   "beleg": "RPL-0003542: Chatam Sofer – je Stelle entscheiden"
+  },
+  "וע\"מ": {
+   "he": "על מנת | ועם מה (?)",
+   "en": "on condition (that) | and with this (reading uncertain)",
+   "status": "KONTEXT",
+   "beleg": "RPL-0003277: Lesung unsicher – je Stelle entscheiden"
+  },
+  "ממ\"א": {
+   "he": "ממקום אחר",
+   "en": "from another place",
+   "status": "GEKLAERT",
+   "beleg": "Schutzeintrag: bisherige Auflösung, damit במ\"א/מ\"א hier nicht durchschlagen"
+  },
+  "בכומ\"ס": {
+   "he": "",
+   "en": "",
+   "status": "OFFEN",
+   "beleg": "Schutzeintrag, beim jeweiligen Band klären (Band 10, vermutlich כתיבה ומסירה)"
+  },
+  "והדמ\"ס": {
+   "he": "",
+   "en": "",
+   "status": "OFFEN",
+   "beleg": "Schutzeintrag, beim jeweiligen Band klären (Band 09, vermutlich והדר מסבלי)"
+  },
+  "ולע\"ת": {
+   "he": "",
+   "en": "",
+   "status": "OFFEN",
+   "beleg": "Schutzeintrag, beim jeweiligen Band klären (Band 09)"
+  },
+  "מוהר\"מ": {
+   "he": "",
+   "en": "",
+   "status": "OFFEN",
+   "beleg": "Schutzeintrag, beim jeweiligen Band klären (Band 10)"
   }
  }
 }
